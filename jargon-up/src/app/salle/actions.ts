@@ -1,6 +1,7 @@
 "use server";
 
 import { revalidatePath } from "next/cache";
+import { redirect } from "next/navigation";
 import { z } from "zod";
 import { requireProfile } from "@/lib/auth/session";
 import { awardXp, xpEarnedToday } from "@/lib/game/engine";
@@ -173,6 +174,39 @@ export async function launchRoom(id: string): Promise<LaunchRoomResult> {
     console.error("launchRoom :", e);
     return { ok: false, reason: "error" };
   }
+}
+
+export type DestroyRoomResult = { ok: false; reason: "too_late" | "error" };
+
+/**
+ * L'hôte détruit sa salle tant que la partie n'est pas lancée. La condition est portée par la
+ * suppression elle-même : un lancement simultané ne peut pas effacer une partie en cours, ni les
+ * scores et XP des joueurs. Les joueurs de la salle d'attente tombent sur « salle supprimée » à
+ * leur prochain rafraîchissement. En cas de succès, renvoie l'hôte vers le classement.
+ */
+export async function destroyRoom(id: string): Promise<DestroyRoomResult> {
+  if (!z.uuid().safeParse(id).success) return { ok: false, reason: "error" };
+  try {
+    const profile = await requireProfile();
+    const { data, error } = await createAdminClient()
+      .from("challenge_rooms")
+      .delete()
+      .eq("id", id)
+      .eq("creator_id", profile.id)
+      .is("started_at", null)
+      .select("id");
+    if (error) throw new Error(error.message);
+    if (data.length === 0) return { ok: false, reason: "too_late" };
+  } catch (e) {
+    console.error("destroyRoom :", e);
+    return { ok: false, reason: "error" };
+  }
+
+  revalidatePath("/leaderboard");
+  revalidatePath("/profile");
+  revalidatePath(`/salle/${id}`);
+  // Hors du try : redirect() fonctionne en levant une exception.
+  redirect("/leaderboard");
 }
 
 const submitSchema = z.object({

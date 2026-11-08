@@ -209,7 +209,7 @@ export const fr = {
     shareText:
       "Je t'invite dans ma salle Tri express sur Hopi ! 12 mots anglais à classer à toute vitesse : on verra qui est le plus rapide. Installe l'appli gratuitement et rejoins la salle :",
     limit: (max: number) =>
-      `Tu as déjà ${max} salles en attente. Lance une partie ou attends qu'une salle se ferme.`,
+      `Tu as déjà ${max} salles en attente. Lance une partie, détruis une salle ou attends qu'elle se ferme.`,
     noField: "Choisis d'abord ta filière pour créer une salle.",
     noContent: "Pas encore assez de leçons dans ta filière pour créer une salle.",
     error: "La salle n'a pas pu être créée. Réessaie.",
@@ -284,6 +284,12 @@ export const fr = {
     clearYes: "Oui, vider",
     clearNo: "Annuler",
     clearError: "L'historique n'a pas pu être vidé. Réessaie.",
+    destroy: "Détruire la salle",
+    destroyConfirm:
+      "Détruire cette salle ? Elle disparaît pour tout le monde, les joueurs présents sont exclus et le lien ne marchera plus.",
+    destroyYes: "Oui, détruire",
+    destroyError: "La salle n'a pas pu être détruite. Réessaie.",
+    destroyTooLate: "La partie a déjà commencé : cette salle ne peut plus être détruite.",
   },
   badgePage: {
     invite: "Un ami a débloqué ce badge sur Hopi",

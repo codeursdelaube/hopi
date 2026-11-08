@@ -4,6 +4,7 @@ import { useState, useTransition } from "react";
 import { useRouter } from "next/navigation";
 import { Check, Crown, Hourglass, Play } from "lucide-react";
 import { launchRoom, setRoomReady } from "@/app/salle/actions";
+import { DestroyRoomButton } from "@/components/rooms/DestroyRoomButton";
 import { PlayerAvatar } from "@/components/rooms/PlayerAvatar";
 import { ShareButton } from "@/components/share/ShareDialog";
 import { lobbyStatus, type LobbyPlayer } from "@/lib/rooms/room";
@@ -165,6 +166,7 @@ export function Lobby({ roomId, meId, hostId, hostName, players }: Props) {
         label={t.inviteMore}
         className="btn w-full btn-outline"
       />
+      {isHost && <DestroyRoomButton roomId={roomId} />}
     </div>
   );
 }

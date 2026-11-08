@@ -79,6 +79,14 @@ describe("Lobby", () => {
     await waitFor(() => expect(setRoomReady).toHaveBeenCalledWith("room-1", false));
   });
 
+  it("seul l'hôte peut détruire la salle, même seul dans la salle d'attente", () => {
+    const { unmount } = renderLobby("hote", [player("hote", true)]);
+    expect(screen.getByRole("button", { name: /Détruire la salle/ })).toBeTruthy();
+    unmount();
+    renderLobby("ama", [player("hote", true), player("ama", true)]);
+    expect(screen.queryByRole("button", { name: /Détruire la salle/ })).toBeNull();
+  });
+
   it("lancement refusé par le serveur : message clair", async () => {
     launchRoom.mockResolvedValue({ ok: false, reason: "not_enough" });
     renderLobby("hote", [player("hote", true), player("ama", true)]);
