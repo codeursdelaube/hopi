@@ -157,12 +157,27 @@ export const fr = {
   },
   leaderboard: {
     title: "Classement de la semaine",
-    subtitle: "Les XP gagnés depuis lundi. Le classement repart à zéro chaque semaine !",
+    subtitle:
+      "Les XP gagnés depuis lundi. Dimanche à 18 h, le premier devient Maître Hopi de la semaine !",
     empty: "Personne n'a encore gagné d'XP cette semaine. Sois le premier !",
     you: "Toi",
     anonymous: "Apprenant·e",
     xp: (n: number) => `${n} XP`,
     rank: (n: number) => `${n}e place`,
+  },
+  champion: {
+    title: "Maître Hopi de la semaine",
+    week: (label: string) => `Semaine ${label}`,
+    frozen: "Classement figé depuis dimanche 18 h. Nouveau départ lundi !",
+    frozenEyebrow: "Dimanche 18 h : le classement est figé !",
+    celebrateTitle: (name: string) => `Bravo ${name} !`,
+    celebrateText: "Tu as tenu la première place jusqu'au bout. Cette carte est à toi !",
+    continue: "Continuer",
+    share: "Partager ma carte",
+    shareTitle: "Partage ta carte de Maître Hopi",
+    shareText: (xp: number) =>
+      `Je suis Maître Hopi de la semaine avec ${xp} XP ! J'apprends l'anglais de mon métier en jouant, 5 minutes par jour. Installe l'appli gratuitement et viens me détrôner :`,
+    cardsTitle: "Mes cartes de Maître Hopi",
   },
   share: {
     button: "Partager",

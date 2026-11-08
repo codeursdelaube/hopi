@@ -25,7 +25,7 @@ function seen(action: "get" | "set") {
 
 /** Une autre fenêtre (ex. installation) est-elle déjà ouverte ? */
 function otherModalOpen() {
-  return document.querySelector(".modal-open") !== null;
+  return document.querySelector(".modal-open, [data-celebration]") !== null;
 }
 
 /**

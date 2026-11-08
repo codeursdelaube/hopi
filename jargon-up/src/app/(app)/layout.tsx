@@ -1,6 +1,7 @@
 import { Suspense } from "react";
 import Link from "next/link";
 import { BottomNav } from "@/components/BottomNav";
+import { ChampionGate } from "@/components/champion/ChampionGate";
 import { PresencePing } from "@/components/PresencePing";
 import { NotificationPrompt } from "@/components/pwa/NotificationPrompt";
 import { StatsBar, StatsBarSkeleton } from "@/components/game/StatsBar";
@@ -28,6 +29,9 @@ export default function AppLayout({ children }: LayoutProps<"/">) {
       <BottomNav />
       <PresencePing />
       <NotificationPrompt />
+      <Suspense fallback={null}>
+        <ChampionGate />
+      </Suspense>
     </div>
   );
 }

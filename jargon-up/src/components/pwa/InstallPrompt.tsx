@@ -84,6 +84,8 @@ export function InstallPrompt() {
       if (storage("get") || QUIET_PATHS.some((p) => window.location.pathname.startsWith(p))) {
         return;
       }
+      // Pendant la fête du Maître Hopi, on proposera l'installation à la prochaine visite.
+      if (document.querySelector("[data-celebration]")) return;
       storage("set");
       setOpen(true);
     }, 2500);

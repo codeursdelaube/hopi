@@ -1,7 +1,17 @@
 import { Suspense } from "react";
 import type { Metadata } from "next";
 import Link from "next/link";
-import { BookOpen, Flame, History, Medal, MessageSquareText, Settings, Star } from "lucide-react";
+import {
+  BookOpen,
+  Crown,
+  Flame,
+  History,
+  Medal,
+  MessageSquareText,
+  Settings,
+  Star,
+} from "lucide-react";
+import { ChampionCard } from "@/components/champion/ChampionCard";
 import { Mascot } from "@/components/game/Mascot";
 import { ClearHistoryButton } from "@/components/rooms/ClearHistoryButton";
 import { ShareButton } from "@/components/share/ShareDialog";
@@ -9,6 +19,7 @@ import { BadgeIcon, LockIcon } from "@/components/ui/icons";
 import { requireProfile } from "@/lib/auth/session";
 import { can } from "@/lib/features";
 import { getHeaderStats } from "@/lib/game/stats";
+import { loadMyChampionCards, type ChampionCardData } from "@/lib/leaderboard/champions";
 import { firstName } from "@/lib/push/reminder";
 import { loadRoomHistory } from "@/lib/rooms/load";
 import { isRoomJoinable } from "@/lib/rooms/room";
@@ -26,6 +37,39 @@ export default function ProfilePage() {
         <ProfileContent />
       </Suspense>
     </main>
+  );
+}
+
+/** Cartes gagnées en finissant premier du classement (rien tant qu'il n'y en a pas). */
+async function ChampionCards({ userId }: { userId: string }) {
+  let cards: ChampionCardData[] = [];
+  try {
+    cards = await loadMyChampionCards(userId);
+  } catch (e) {
+    console.error("ChampionCards :", e);
+  }
+  if (cards.length === 0) return null;
+
+  return (
+    <section className="flex flex-col gap-3">
+      <h2 className="flex items-center gap-2 font-display text-xl font-bold">
+        <Crown className="size-6 text-warning" aria-hidden /> {fr.champion.cardsTitle}
+      </h2>
+      <ul className="grid justify-items-center gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        {cards.map((card) => (
+          <li key={card.weekStart} className="flex w-full max-w-xs flex-col gap-2">
+            <ChampionCard name={card.name} weeklyXp={card.weeklyXp} weekStart={card.weekStart} />
+            <ShareButton
+              title={fr.champion.shareTitle}
+              text={fr.champion.shareText(card.weeklyXp)}
+              path="/"
+              label={fr.champion.share}
+              className="btn w-full btn-outline btn-sm"
+            />
+          </li>
+        ))}
+      </ul>
+    </section>
   );
 }
 
@@ -185,6 +229,10 @@ async function ProfileContent() {
           })}
         </ul>
       </section>
+
+      <Suspense fallback={null}>
+        <ChampionCards userId={profile.id} />
+      </Suspense>
 
       <Suspense fallback={<div className="h-32 w-full skeleton" />}>
         <RoomHistory userId={profile.id} />

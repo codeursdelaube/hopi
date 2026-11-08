@@ -168,6 +168,17 @@ export type Database = {
         },
         "creator_id" | "field_id" | "puzzle" | "ends_at"
       >;
+      weekly_champions: Table<
+        {
+          week_start: string;
+          user_id: string;
+          display_name: string | null;
+          weekly_xp: number;
+          crowned_at: string;
+          celebrated_at: string | null;
+        },
+        "week_start" | "user_id" | "weekly_xp"
+      >;
       ai_explanations: Table<{ id: number; user_id: string; created_at: string }, "user_id">;
       challenge_room_hidden: Table<
         { user_id: string; room_id: string; hidden_at: string },
@@ -191,6 +202,7 @@ export type Database = {
     };
     Views: Record<never, never>;
     Functions: {
+      crown_weekly_champion: { Args: { p_now?: string }; Returns: undefined };
       launch_challenge_room: {
         Args: { p_room_id: string; p_host_id: string; p_countdown_seconds: number };
         Returns: string;

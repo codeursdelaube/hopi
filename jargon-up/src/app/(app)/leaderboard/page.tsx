@@ -9,7 +9,10 @@ import { minutesLeft } from "@/lib/rooms/room";
 import { firstName } from "@/lib/push/reminder";
 import { createClient } from "@/lib/supabase/server";
 import { fr } from "@/lib/i18n/fr";
-import { Medal, Rabbit, Swords, Trophy } from "lucide-react";
+import { ChampionStrip } from "@/components/champion/ChampionCard";
+import { loadLatestChampion, type ChampionCardData } from "@/lib/leaderboard/champions";
+import { isWeekFrozen } from "@/lib/leaderboard/week";
+import { Medal, Rabbit, Snowflake, Swords, Trophy } from "lucide-react";
 
 const t = fr.leaderboard;
 const r = fr.room;
@@ -28,6 +31,9 @@ export default function LeaderboardPage() {
           <p className="text-sm text-base-content/60">{t.subtitle}</p>
         </div>
       </div>
+      <Suspense fallback={null}>
+        <ChampionBanner />
+      </Suspense>
       {/* Grande tablette : défis entre amis à gauche (restent visibles), classement à droite. */}
       <div className="flex flex-col gap-4 lg:grid lg:grid-cols-[minmax(0,2fr)_minmax(0,3fr)] lg:items-start lg:gap-6">
         <section className="flex flex-col gap-3 rounded-box border-2 border-secondary/50 bg-secondary/5 p-4 lg:sticky lg:top-20">
@@ -53,6 +59,42 @@ export default function LeaderboardPage() {
         </Suspense>
       </div>
     </main>
+  );
+}
+
+/** Dernier Maître Hopi élu, et rappel que le classement est figé jusqu'à lundi. */
+async function ChampionBanner() {
+  const profile = await requireProfile();
+  const now = new Date();
+  let champion: ChampionCardData | null = null;
+  try {
+    champion = await loadLatestChampion(now);
+  } catch (e) {
+    // Le classement doit rester accessible, même sans le bandeau.
+    console.error("ChampionBanner :", e);
+  }
+  const frozen = isWeekFrozen(now);
+  if (!champion && !frozen) return null;
+
+  return (
+    <div className="flex flex-col gap-2">
+      {frozen && (
+        <p
+          role="status"
+          className="flex items-center gap-2 rounded-box bg-info/15 px-3 py-2 text-sm font-semibold"
+        >
+          <Snowflake className="size-5 shrink-0 text-info" aria-hidden /> {fr.champion.frozen}
+        </p>
+      )}
+      {champion && (
+        <ChampionStrip
+          name={champion.name}
+          weeklyXp={champion.weeklyXp}
+          weekStart={champion.weekStart}
+          mine={champion.userId === profile.id}
+        />
+      )}
+    </div>
   );
 }
 
