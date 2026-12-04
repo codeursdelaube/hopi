@@ -155,7 +155,10 @@ export const fr = {
       current: "à faire maintenant",
       available: "disponible",
       locked: "verrouillée",
+      premium: "réservée à Hopi Premium",
     },
+    premium: "Premium",
+    unlock: "Débloquer ce cours",
     lessonAria: (title: string, state: string) => `Leçon ${title}, ${state}`,
     noContent: "Le parcours de cette filière est en préparation. Reviens bientôt !",
     changeSettings: "Modifier mes choix",
@@ -339,8 +342,9 @@ export const fr = {
     saved: "Réglages enregistrés",
     error: "L'enregistrement a échoué. Vérifie les champs et réessaie.",
     premium: "Hopi Premium",
-    premiumText: "Des fonctionnalités en plus arrivent bientôt. Tout reste gratuit en attendant !",
-    premiumCta: "En savoir plus",
+    premiumText:
+      "Débloque les cours avancés et les derniers cours intermédiaires, à vie, en un seul paiement.",
+    premiumCta: "Voir les offres",
     account: "Compte",
   },
   notifications: {
@@ -433,17 +437,44 @@ export const fr = {
   },
   upgrade: {
     title: "Hopi Premium",
-    soon: "Bientôt",
     intro:
-      "Hopi est 100 % gratuit aujourd'hui. Une offre Premium arrivera plus tard pour soutenir le projet, avec des bonus en plus — le cœur de l'appli restera gratuit.",
+      "Débloque les cours les plus poussés et maîtrise le jargon pro de A à Z. Un seul paiement, accès à vie.",
     perks: [
-      "Toutes les filières : droit, communication, compta/gestion, économie",
-      "Mode hors-ligne avancé",
-      "Révisions personnalisées",
-      "Badges exclusifs, réservés aux plus motivés",
-      "Paiement par mobile money ou carte",
+      "Tous les cours avancés (B2) de toutes les filières",
+      "Les 2 derniers cours intermédiaires (B1) de chaque filière",
+      "Badges exclusifs : Légende, Maître du jargon, Diplômé…",
+      "Paiement unique par mobile money ou carte, sans abonnement",
     ],
+    price: (amount: number) => `${amount.toLocaleString("fr-FR")} FCFA`,
+    once: "une seule fois, accès à vie",
+    buy: "Débloquer maintenant",
+    redirecting: "Ouverture du paiement…",
+    active: "Tu as débloqué tous les cours. Merci pour ton soutien !",
+    unavailable: "Le paiement n'est pas encore disponible. Réessaie plus tard.",
+    inProgress:
+      "Ton paiement est déjà en cours d'ouverture. Patiente quelques secondes puis réessaie.",
+    tooMany: "Trop de tentatives de paiement. Attends un peu avant de réessayer.",
+    error: "Impossible d'ouvrir le paiement. Vérifie ta connexion et réessaie.",
+    secure:
+      "Paiement sécurisé par GeniusPay. Hopi ne voit jamais ton code mobile money ni ta carte.",
     back: "Retour aux réglages",
+    result: {
+      checking: "Vérification du paiement…",
+      successTitle: "Bienvenue dans Hopi Premium !",
+      successText: "Tous les cours sont débloqués, pour toujours. Bon apprentissage !",
+      pendingTitle: "Paiement en cours de confirmation",
+      pendingText:
+        "Ton opérateur n'a pas encore confirmé le paiement. Cela prend parfois une minute : actualise la page. Si tu as été débité, tes cours se débloqueront tout seuls.",
+      refresh: "Actualiser",
+      failedTitle: "Paiement non abouti",
+      failedText: "Le paiement a échoué ou a été annulé. Tu peux réessayer quand tu veux.",
+      retry: "Réessayer",
+      notFoundTitle: "Paiement introuvable",
+      notFoundText: "Ce lien de paiement ne correspond à aucun achat de ton compte.",
+      checkError:
+        "Impossible de vérifier le paiement pour l'instant. Réessaie dans un moment : s'il est payé, tes cours se débloqueront.",
+      continue: "Voir mes cours",
+    },
   },
   offline: {
     title: "Pas de connexion",
@@ -475,6 +506,8 @@ export const fr = {
   },
   lesson: {
     backToPath: "Retour au parcours",
+    premium: "Cette leçon fait partie des cours Hopi Premium. Débloque-les en un seul paiement !",
+    unlock: "Débloquer les cours",
     quit: "Quitter la leçon",
     quitConfirm: "Quitter la leçon ? Ta progression dans cette leçon sera perdue.",
     check: "Vérifier",

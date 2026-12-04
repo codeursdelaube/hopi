@@ -1,4 +1,5 @@
 import "server-only";
+import { premiumUnitIds } from "@/lib/learn/path";
 import { createAdminClient } from "@/lib/supabase/admin";
 import { createClient } from "@/lib/supabase/server";
 import {
@@ -11,11 +12,21 @@ import {
   type RoomResult,
 } from "@/lib/rooms/room";
 
-/** Leçons d'une filière avec leurs termes (via les exercices, qui relient terme et leçon). */
+/**
+ * Leçons GRATUITES d'une filière avec leurs termes (via les exercices, qui relient terme et
+ * leçon). La grille d'une salle est montrée à tous les joueurs, comptes gratuits compris : les
+ * cours Premium n'y entrent jamais, même quand l'hôte les a débloqués.
+ */
 export async function lessonsWithTerms(fieldId: string): Promise<LessonTerms[]> {
   const supabase = await createClient();
-  const { data: units, error } = await supabase.from("units").select("id").eq("field_id", fieldId);
+  const { data: allUnits, error } = await supabase
+    .from("units")
+    .select("id, level")
+    .eq("field_id", fieldId)
+    .order("position");
   if (error) throw new Error(`Chargement des unités : ${error.message}`);
+  const paid = premiumUnitIds(allUnits);
+  const units = allUnits.filter((u) => !paid.has(u.id));
   if (units.length === 0) return [];
 
   const { data: lessons, error: lessonsError } = await supabase

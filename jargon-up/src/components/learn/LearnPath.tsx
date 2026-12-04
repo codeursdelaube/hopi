@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import * as m from "motion/react-m";
+import { Crown } from "lucide-react";
 import { Mascot } from "@/components/game/Mascot";
 import { CheckIcon, LockIcon, StarIcon } from "@/components/ui/icons";
 import type { LessonState, PathLesson, PathUnit } from "@/lib/learn/path";
@@ -24,6 +25,7 @@ const NODE_STYLES: Record<LessonState, string> = {
   current: "bg-primary text-primary-content [--btn-color:var(--color-primary)]",
   available: "bg-secondary text-secondary-content [--btn-color:var(--color-secondary)]",
   locked: "bg-base-300 text-base-content/40 [--btn-color:var(--color-base-300)]",
+  premium: "bg-base-300 text-warning [--btn-color:var(--color-base-300)]",
 };
 
 export function LearnPath({ units }: { units: PathUnit[] }) {
@@ -51,6 +53,7 @@ export function LearnPath({ units }: { units: PathUnit[] }) {
             <p className="text-sm font-bold uppercase opacity-80">
               {t.unit(unitIndex + 1)} · {unit.level}
               {unit.skipped && ` · ${t.optional}`}
+              {unit.paywalled && ` · ${t.premium}`}
             </p>
             <h2 id={`unit-${unit.id}`} className="font-display text-xl font-bold">
               {unit.title_fr}
@@ -58,6 +61,11 @@ export function LearnPath({ units }: { units: PathUnit[] }) {
             <p className="text-sm opacity-80">
               {unit.title_en} — {t.lessonsDone(unit.completedCount, unit.lessons.length)}
             </p>
+            {unit.paywalled && (
+              <Link href="/upgrade" className="btn mt-3 btn-sm btn-warning">
+                <Crown className="size-4" aria-hidden /> {t.unlock}
+              </Link>
+            )}
           </header>
 
           {/* pt-4 : laisse la place à la bulle « Commencer » au-dessus de la première pastille */}
@@ -85,6 +93,8 @@ function LessonNode({ lesson }: { lesson: PathLesson }) {
       <CheckIcon className="size-9" />
     ) : lesson.state === "locked" ? (
       <LockIcon className="size-8" />
+    ) : lesson.state === "premium" ? (
+      <Crown className="size-8" aria-hidden />
     ) : (
       <StarIcon className="size-9" />
     );
@@ -112,7 +122,7 @@ function LessonNode({ lesson }: { lesson: PathLesson }) {
         </span>
       ) : (
         <Link
-          href={`/lesson/${lesson.id}`}
+          href={lesson.state === "premium" ? "/upgrade" : `/lesson/${lesson.id}`}
           aria-label={label}
           className={`${circle} focus-visible:outline-4 focus-visible:outline-offset-4 focus-visible:outline-primary ${
             lesson.state === "current" ? "ring-8 ring-primary/25" : ""
@@ -124,7 +134,7 @@ function LessonNode({ lesson }: { lesson: PathLesson }) {
 
       <span
         className={`mt-2 max-w-32 text-center text-sm font-semibold ${
-          lesson.state === "locked" ? "text-base-content/40" : ""
+          lesson.state === "locked" || lesson.state === "premium" ? "text-base-content/40" : ""
         }`}
       >
         {lesson.title_en}

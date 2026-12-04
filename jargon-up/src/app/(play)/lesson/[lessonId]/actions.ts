@@ -48,7 +48,7 @@ export async function completeLesson(lessonId: string, raw: FinishInput): Promis
         .maybeSingle(),
     ]);
     const lesson = path.flatMap((u) => u.lessons).find((l) => l.id === lessonId);
-    if (!lesson || lesson.state === "locked") return { ok: false };
+    if (!lesson || lesson.state === "locked" || lesson.state === "premium") return { ok: false };
     if (exercisesRes.error) throw new Error(exercisesRes.error.message);
     const exercises = toPlayable(exercisesRes.data);
 

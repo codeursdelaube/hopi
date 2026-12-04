@@ -3,7 +3,10 @@ import { createClient } from "@/lib/supabase/server";
 import { buildPath, type PathUnit } from "@/lib/learn/path";
 import type { Profile } from "@/lib/auth/session";
 
-/** Charge le parcours complet de la filière de l'utilisateur, avec l'état de chaque leçon. */
+/**
+ * Charge le parcours complet de la filière de l'utilisateur, avec l'état de chaque leçon
+ * (cours payants verrouillés tant que le compte n'est pas Premium).
+ */
 export async function loadPath(profile: Profile): Promise<PathUnit[]> {
   if (!profile.field_id) return [];
   const supabase = await createClient();
@@ -43,5 +46,6 @@ export async function loadPath(profile: Profile): Promise<PathUnit[]> {
     })),
     new Set(progressRes.data.map((p) => p.lesson_id)),
     profile.level,
+    profile.plan === "premium",
   );
 }

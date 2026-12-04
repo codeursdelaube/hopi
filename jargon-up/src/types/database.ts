@@ -199,9 +199,25 @@ export type Database = {
         },
         "room_id" | "user_id"
       >;
+      payments: Table<
+        {
+          id: string;
+          user_id: string;
+          amount: number;
+          currency: string;
+          reference: string | null;
+          checkout_url: string | null;
+          status: "pending" | "completed" | "failed";
+          environment: string | null;
+          created_at: string;
+          completed_at: string | null;
+        },
+        "user_id" | "amount"
+      >;
     };
     Views: Record<never, never>;
     Functions: {
+      complete_payment: { Args: { p_reference: string }; Returns: boolean };
       crown_weekly_champion: { Args: { p_now?: string }; Returns: undefined };
       launch_challenge_room: {
         Args: { p_room_id: string; p_host_id: string; p_countdown_seconds: number };

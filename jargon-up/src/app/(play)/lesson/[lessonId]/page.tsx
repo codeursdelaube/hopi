@@ -32,6 +32,15 @@ async function LessonLoader({ params }: Pick<PageProps<"/lesson/[lessonId]">, "p
   const lesson = path.flatMap((u) => u.lessons).find((l) => l.id === lessonId);
   if (!lesson) notFound();
   if (lesson.state === "locked") return <Message text={fr.lesson.locked} />;
+  if (lesson.state === "premium") {
+    return (
+      <Message text={fr.lesson.premium}>
+        <Link href="/upgrade" className="btn btn-pop btn-warning">
+          {fr.lesson.unlock}
+        </Link>
+      </Message>
+    );
+  }
 
   const supabase = await createClient();
   const { data, error } = await supabase
@@ -54,11 +63,12 @@ async function LessonLoader({ params }: Pick<PageProps<"/lesson/[lessonId]">, "p
   );
 }
 
-function Message({ text }: { text: string }) {
+function Message({ text, children }: { text: string; children?: React.ReactNode }) {
   return (
     <div className="flex flex-1 flex-col items-center justify-center gap-4 text-center">
       <Mascot mood="sad" size={140} />
       <p>{text}</p>
+      {children}
       <Link href="/learn" className="btn btn-pop btn-primary">
         {fr.lesson.backToPath}
       </Link>

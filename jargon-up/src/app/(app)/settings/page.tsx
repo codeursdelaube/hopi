@@ -42,7 +42,7 @@ export default function SettingsPage() {
       <section className="flex flex-col gap-2 rounded-box border-2 border-warning bg-warning/10 p-4">
         <h2 className="font-display text-xl font-bold">
           <Sparkles className="mr-1 inline size-5 text-warning" aria-hidden />
-          {t.premium} <span className="badge badge-warning">{fr.upgrade.soon}</span>
+          {t.premium}
         </h2>
         <p className="text-sm">{t.premiumText}</p>
         <Link href="/upgrade" className="btn self-start btn-sm btn-warning">

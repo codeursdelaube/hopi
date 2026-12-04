@@ -1,0 +1,124 @@
+"use server";
+
+import { headers } from "next/headers";
+import { redirect, unstable_rethrow } from "next/navigation";
+import { requireProfile } from "@/lib/auth/session";
+import { createPayment, isGeniusPayConfigured } from "@/lib/payments/geniuspay";
+import { PREMIUM_PRICE, reusablePending } from "@/lib/payments/premium";
+import { syncPayment } from "@/lib/payments/sync";
+import { SITE_URL } from "@/lib/site";
+import { createAdminClient } from "@/lib/supabase/admin";
+
+export type CheckoutResult = {
+  ok: false;
+  reason: "unavailable" | "already" | "in_progress" | "too_many" | "error";
+};
+
+/** Paiements commencés par heure et par compte, au-delà on demande d'attendre (anti-abus). */
+const MAX_CHECKOUTS_PER_HOUR = 5;
+
+/** Code Postgres d'une violation d'unicité (ici : un paiement est déjà en attente). */
+const UNIQUE_VIOLATION = "23505";
+
+/** Origine du site pour les URL de retour : celle de la requête (local, aperçu), sinon SITE_URL. */
+async function siteOrigin(): Promise<string> {
+  const h = await headers();
+  const host = h.get("x-forwarded-host") ?? h.get("host");
+  if (!host) return SITE_URL;
+  const proto = h.get("x-forwarded-proto") ?? (host.startsWith("localhost") ? "http" : "https");
+  return `${proto}://${host}`;
+}
+
+/**
+ * Commence l'achat de Hopi Premium (paiement unique) puis renvoie vers la page de paiement
+ * GeniusPay (mobile money ou carte). Le Premium n'est activé qu'après vérification du statut
+ * auprès de GeniusPay (voir /upgrade/retour et le webhook).
+ *
+ * Idempotent : au plus un paiement en attente par compte (index unique en base). S'il en existe
+ * déjà un, on relit son statut : payé → Premium activé ; toujours en attente → on renvoie vers
+ * SA page de paiement au lieu d'en créer une seconde ; échoué ou expiré → on en crée un nouveau.
+ */
+export async function startCheckout(): Promise<CheckoutResult> {
+  if (!isGeniusPayConfigured()) return { ok: false, reason: "unavailable" };
+
+  let target: string;
+  try {
+    const profile = await requireProfile();
+    if (profile.plan === "premium") return { ok: false, reason: "already" };
+    const admin = createAdminClient();
+
+    const { data: pending, error: pendingError } = await admin
+      .from("payments")
+      .select("id, reference, amount, status, checkout_url, created_at")
+      .eq("user_id", profile.id)
+      .eq("status", "pending")
+      .maybeSingle();
+    if (pendingError) throw new Error(pendingError.message);
+
+    if (pending) {
+      const decision = reusablePending(pending, new Date());
+      if (decision === "wait") return { ok: false, reason: "in_progress" };
+      if (decision === "check") {
+        const outcome = await syncPayment(pending);
+        if (outcome === "completed") return redirect(`/upgrade/retour?paiement=${pending.id}`);
+        if (outcome === "pending" && pending.checkout_url) return redirect(pending.checkout_url);
+      }
+      // Paiement échoué (déjà marqué par syncPayment) ou expiré : on le clôt et on recommence.
+      await admin
+        .from("payments")
+        .update({ status: "failed" })
+        .eq("id", pending.id)
+        .eq("status", "pending");
+    }
+
+    const since = new Date(Date.now() - 60 * 60 * 1000).toISOString();
+    const { count, error: countError } = await admin
+      .from("payments")
+      .select("id", { count: "exact", head: true })
+      .eq("user_id", profile.id)
+      .gte("created_at", since);
+    if (countError) throw new Error(countError.message);
+    if ((count ?? 0) >= MAX_CHECKOUTS_PER_HOUR) return { ok: false, reason: "too_many" };
+
+    const { data: payment, error } = await admin
+      .from("payments")
+      .insert({ user_id: profile.id, amount: PREMIUM_PRICE })
+      .select("id")
+      .single();
+    // Un autre clic vient de créer le paiement en attente : on ne crée pas de doublon.
+    if (error?.code === UNIQUE_VIOLATION) return { ok: false, reason: "in_progress" };
+    if (error) throw new Error(error.message);
+
+    try {
+      const returnUrl = `${await siteOrigin()}/upgrade/retour?paiement=${payment.id}`;
+      const created = await createPayment({
+        amount: PREMIUM_PRICE,
+        description: "Hopi Premium — accès à vie aux cours avancés",
+        customer: { name: profile.display_name },
+        successUrl: returnUrl,
+        errorUrl: returnUrl,
+        metadata: { payment_id: payment.id },
+      });
+      const { error: updateError } = await admin
+        .from("payments")
+        .update({
+          reference: created.reference,
+          checkout_url: created.redirectUrl,
+          environment: created.environment,
+        })
+        .eq("id", payment.id);
+      if (updateError) throw new Error(updateError.message);
+      target = created.redirectUrl;
+    } catch (err) {
+      // Création refusée par GeniusPay : ce paiement ne doit pas bloquer les essais suivants.
+      await admin.from("payments").update({ status: "failed" }).eq("id", payment.id);
+      throw err;
+    }
+  } catch (error) {
+    // redirect() fonctionne en levant une exception : la laisser passer.
+    unstable_rethrow(error);
+    console.error("Paiement Premium :", error);
+    return { ok: false, reason: "error" };
+  }
+  redirect(target);
+}
