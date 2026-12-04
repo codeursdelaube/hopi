@@ -30,6 +30,8 @@ const { syncPayment } = await import("./sync");
 
 const row = { reference: "MTX-1", amount: 5000, status: "pending" };
 
+process.env.GENIUSPAY_API_KEY = "sk_sandbox_test";
+
 describe("syncPayment", () => {
   beforeEach(() => {
     getPayment.mockReset();
@@ -43,6 +45,7 @@ describe("syncPayment", () => {
       reference: "MTX-1",
       amount: 5000,
       currency: "XOF",
+      environment: "sandbox",
       status: "completed",
     });
     expect(await syncPayment(row)).toBe("completed");
@@ -60,6 +63,7 @@ describe("syncPayment", () => {
       reference: "MTX-1",
       amount: 200,
       currency: "XOF",
+      environment: "sandbox",
       status: "completed",
     });
     expect(await syncPayment(row)).toBe("failed");
@@ -71,6 +75,7 @@ describe("syncPayment", () => {
       reference: "MTX-1",
       amount: 5000,
       currency: "XOF",
+      environment: "sandbox",
       status: "failed",
     });
     expect(await syncPayment(row)).toBe("failed");
@@ -82,10 +87,44 @@ describe("syncPayment", () => {
       reference: "MTX-1",
       amount: 5000,
       currency: "XOF",
+      environment: "sandbox",
       status: "pending",
     });
     expect(await syncPayment(row)).toBe("pending");
     expect(rpc).not.toHaveBeenCalled();
     expect(updates).toEqual([]);
+  });
+
+  it("clés live : un paiement simulé (sandbox) ne débloque rien", async () => {
+    process.env.GENIUSPAY_API_KEY = "sk_live_test";
+    getPayment.mockResolvedValue({
+      reference: "MTX-1",
+      amount: 5000,
+      currency: "XOF",
+      status: "completed",
+      environment: "sandbox",
+    });
+    try {
+      expect(await syncPayment(row)).toBe("failed");
+      expect(rpc).not.toHaveBeenCalled();
+    } finally {
+      process.env.GENIUSPAY_API_KEY = "sk_sandbox_test";
+    }
+  });
+
+  it("clés live : un vrai paiement live débloque", async () => {
+    process.env.GENIUSPAY_API_KEY = "sk_live_test";
+    getPayment.mockResolvedValue({
+      reference: "MTX-1",
+      amount: 5000,
+      currency: "XOF",
+      status: "completed",
+      environment: "live",
+    });
+    try {
+      expect(await syncPayment(row)).toBe("completed");
+    } finally {
+      process.env.GENIUSPAY_API_KEY = "sk_sandbox_test";
+    }
   });
 });

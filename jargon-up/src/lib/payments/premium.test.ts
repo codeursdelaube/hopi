@@ -1,6 +1,6 @@
 import { createHmac } from "node:crypto";
 import { describe, expect, it } from "vitest";
-import { paymentOutcome, reusablePending, verifyWebhookSignature } from "./premium";
+import { paymentMode, paymentOutcome, reusablePending, verifyWebhookSignature } from "./premium";
 
 describe("paymentOutcome", () => {
   it("seul un paiement réussi active le Premium", () => {
@@ -89,5 +89,14 @@ describe("reusablePending", () => {
         now,
       ),
     ).toBe("expire");
+  });
+});
+
+describe("paymentMode", () => {
+  it("clé live → production, tout le reste → sandbox", () => {
+    expect(paymentMode("sk_live_abc")).toBe("live");
+    expect(paymentMode("gp_live_abc")).toBe("live");
+    expect(paymentMode("sk_sandbox_abc")).toBe("sandbox");
+    expect(paymentMode(undefined)).toBe("sandbox");
   });
 });

@@ -8,6 +8,16 @@ export const PREMIUM_PRICE = 2500;
 
 export type PaymentOutcome = "completed" | "failed" | "pending";
 
+export type PaymentMode = "live" | "sandbox";
+
+/**
+ * Mode GeniusPay déduit de la clé API : une clé de production contient `_live_`
+ * (sk_live_…, gp_live_…), tout le reste est traité comme sandbox.
+ */
+export function paymentMode(apiKey: string | undefined): PaymentMode {
+  return apiKey && apiKey.includes("_live_") ? "live" : "sandbox";
+}
+
 /**
  * Traduit un statut GeniusPay. Seul un paiement réussi active le Premium ; un statut inconnu
  * ou absent reste « en attente » (on revérifiera), jamais « payé ».

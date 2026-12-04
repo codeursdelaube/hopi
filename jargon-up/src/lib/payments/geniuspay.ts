@@ -64,7 +64,7 @@ export type CreatedPayment = { reference: string; redirectUrl: string; environme
 export async function createPayment(input: {
   amount: number;
   description: string;
-  customer: { name?: string | null; email?: string | null };
+  customer: { name?: string | null; email?: string | null; country?: string };
   successUrl: string;
   errorUrl: string;
   metadata: Record<string, string>;
@@ -96,6 +96,7 @@ const statusSchema = z.object({
     amount: z.coerce.number(),
     currency: z.string().nullish(),
     status: z.string().nullish(),
+    environment: z.string().nullish(),
   }),
 });
 

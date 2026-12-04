@@ -1,6 +1,6 @@
 import "server-only";
 import { getPayment } from "@/lib/payments/geniuspay";
-import { paymentOutcome, type PaymentOutcome } from "@/lib/payments/premium";
+import { paymentMode, paymentOutcome, type PaymentOutcome } from "@/lib/payments/premium";
 import { createAdminClient } from "@/lib/supabase/admin";
 
 type PaymentRow = { reference: string | null; amount: number; status: string };
@@ -16,10 +16,13 @@ export async function syncPayment(payment: PaymentRow): Promise<PaymentOutcome> 
 
   const remote = await getPayment(payment.reference);
   let outcome = paymentOutcome(remote.status);
-  // Un montant ou une devise qui ne correspondent pas à l'achat n'activent rien.
+  // N'activent rien : un montant ou une devise qui ne correspondent pas à l'achat, ni un paiement
+  // simulé (sandbox) quand le site est en production avec des clés live.
   if (
     outcome === "completed" &&
-    (remote.amount !== payment.amount || (remote.currency ?? "XOF") !== "XOF")
+    (remote.amount !== payment.amount ||
+      (remote.currency ?? "XOF") !== "XOF" ||
+      (remote.environment ?? null) !== paymentMode(process.env.GENIUSPAY_API_KEY))
   ) {
     outcome = "failed";
   }

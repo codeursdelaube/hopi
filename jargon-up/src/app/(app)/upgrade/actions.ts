@@ -94,7 +94,8 @@ export async function startCheckout(): Promise<CheckoutResult> {
       const created = await createPayment({
         amount: PREMIUM_PRICE,
         description: "Hopi Premium — accès à vie aux cours avancés",
-        customer: { name: profile.display_name },
+        // Togo : la page de paiement propose les opérateurs locaux (Moov…).
+        customer: { name: profile.display_name, country: "TG" },
         successUrl: returnUrl,
         errorUrl: returnUrl,
         metadata: { payment_id: payment.id },
