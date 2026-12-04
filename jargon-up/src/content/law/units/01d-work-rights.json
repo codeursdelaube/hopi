@@ -1,0 +1,326 @@
+{
+  "level": "A2",
+  "title_en": "Work rights basics",
+  "title_fr": "Droits au travail : les bases",
+  "lessons": [
+    {
+      "title_en": "Your rights at work",
+      "terms": [
+        {
+          "term": "labour code",
+          "pos": "noun",
+          "translation_fr": "code du travail",
+          "definition_en": "The set of laws about work and employment.",
+          "explanation_fr": "Très courant. Le « labour code » fixe durée du travail, salaire minimum, congés, licenciement…",
+          "example_en": "The labour code limits working hours.",
+          "example_fr": "Le code du travail limite le temps de travail.",
+          "accept": ["labor code"]
+        },
+        {
+          "term": "minimum wage",
+          "pos": "noun",
+          "translation_fr": "salaire minimum (SMIG)",
+          "definition_en": "The lowest pay that the law allows.",
+          "explanation_fr": "Très courant. Le « minimum wage » (SMIG) est fixé par l'État ; aucun contrat ne peut prévoir moins.",
+          "example_en": "No one can be paid below the minimum wage.",
+          "example_fr": "Personne ne peut être payé en dessous du salaire minimum."
+        },
+        {
+          "term": "payslip",
+          "pos": "noun",
+          "translation_fr": "bulletin de paie (fiche de paie)",
+          "definition_en": "A document that shows your pay and deductions.",
+          "explanation_fr": "Très courant. Le « payslip » est une preuve de ton emploi et de tes droits.",
+          "example_en": "Keep every payslip in a safe place.",
+          "example_fr": "Garde chaque bulletin de paie en lieu sûr.",
+          "accept": ["pay slip"]
+        },
+        {
+          "term": "overtime",
+          "pos": "noun",
+          "translation_fr": "heures supplémentaires",
+          "definition_en": "Extra hours worked beyond normal hours.",
+          "explanation_fr": "Très courant. L'« overtime » doit être payé à un taux majoré.",
+          "example_en": "Overtime must be paid at a higher rate.",
+          "example_fr": "Les heures supplémentaires doivent être payées à un taux majoré."
+        },
+        {
+          "term": "paid leave",
+          "pos": "noun",
+          "translation_fr": "congés payés",
+          "definition_en": "Holidays during which you still receive your salary.",
+          "explanation_fr": "Très courant. Le « paid leave » : souvent 2,5 jours par mois travaillé.",
+          "example_en": "I have 30 days of paid leave per year.",
+          "example_fr": "J'ai 30 jours de congés payés par an."
+        },
+        {
+          "term": "sick leave",
+          "pos": "noun",
+          "translation_fr": "congé maladie",
+          "definition_en": "Time off work because of illness.",
+          "explanation_fr": "Très courant. Le « sick leave » nécessite généralement un certificat médical.",
+          "example_en": "She is on sick leave this week.",
+          "example_fr": "Elle est en congé maladie cette semaine."
+        },
+        {
+          "term": "maternity leave",
+          "pos": "noun",
+          "translation_fr": "congé de maternité",
+          "definition_en": "Time off work for a mother before and after giving birth.",
+          "explanation_fr": "Très courant. Le « maternity leave » est protégé : on ne peut pas licencier une femme enceinte pour ce motif.",
+          "example_en": "Maternity leave is 14 weeks.",
+          "example_fr": "Le congé de maternité est de 14 semaines."
+        },
+        {
+          "term": "public holiday",
+          "pos": "noun",
+          "translation_fr": "jour férié",
+          "definition_en": "An official national day off.",
+          "explanation_fr": "Très courant. Le « public holiday » travaillé donne souvent droit à une majoration.",
+          "example_en": "The office is closed on the public holiday.",
+          "example_fr": "Le bureau est fermé le jour férié."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Know your rights at work",
+          "fr": "Connais tes droits au travail"
+        },
+        {
+          "en": "I need my payslip for the bank",
+          "fr": "J'ai besoin de mon bulletin de paie pour la banque"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Extra hours",
+          "lines": [
+            {
+              "speaker": "Colleague",
+              "text": "The boss asked us to work Saturdays but won't pay more."
+            }
+          ],
+          "options": [
+            "That's overtime. The labour code says it must be paid at a higher rate. Let's ask politely for it in writing.",
+            "Just accept it.",
+            "Stop coming to work."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "Rappeler la règle du code du travail et demander un écrit : la bonne démarche."
+        }
+      ]
+    },
+    {
+      "title_en": "Problems at work",
+      "terms": [
+        {
+          "term": "harassment",
+          "pos": "noun",
+          "translation_fr": "harcèlement",
+          "definition_en": "Repeated behaviour that offends, threatens or humiliates someone.",
+          "explanation_fr": "Très courant. Le « harassment » moral ou sexuel est interdit et doit être signalé.",
+          "example_en": "She reported harassment to human resources.",
+          "example_fr": "Elle a signalé du harcèlement aux ressources humaines."
+        },
+        {
+          "term": "workplace accident",
+          "pos": "noun",
+          "translation_fr": "accident du travail",
+          "definition_en": "An accident that happens while working.",
+          "explanation_fr": "Très courant. Le « workplace accident » doit être déclaré à la caisse de sécurité sociale.",
+          "example_en": "The workplace accident was declared within 48 hours.",
+          "example_fr": "L'accident du travail a été déclaré sous 48 heures."
+        },
+        {
+          "term": "labour inspector",
+          "pos": "noun",
+          "translation_fr": "inspecteur du travail",
+          "definition_en": "An official who checks that employers follow labour law.",
+          "explanation_fr": "Plus rare, mais utile. Le « labour inspector » peut être saisi gratuitement par un salarié.",
+          "example_en": "The workers asked the labour inspector for help.",
+          "example_fr": "Les travailleurs ont demandé l'aide de l'inspecteur du travail.",
+          "accept": ["labor inspector"]
+        },
+        {
+          "term": "unfair dismissal",
+          "pos": "noun",
+          "translation_fr": "licenciement abusif",
+          "definition_en": "Being fired without a valid reason or proper procedure.",
+          "explanation_fr": "Très courant. L'« unfair dismissal » donne droit à des indemnités devant le tribunal du travail.",
+          "example_en": "He won his case for unfair dismissal.",
+          "example_fr": "Il a gagné son procès pour licenciement abusif."
+        },
+        {
+          "term": "written warning",
+          "pos": "noun",
+          "translation_fr": "avertissement écrit",
+          "definition_en": "A formal letter telling an employee about a problem with their work.",
+          "explanation_fr": "Très courant. Le « written warning » est une sanction légère, souvent avant des mesures plus graves.",
+          "example_en": "She received a written warning for lateness.",
+          "example_fr": "Elle a reçu un avertissement écrit pour ses retards."
+        },
+        {
+          "term": "misconduct",
+          "pos": "noun",
+          "translation_fr": "faute (professionnelle)",
+          "definition_en": "Bad or unacceptable behaviour at work.",
+          "explanation_fr": "Très courant. La « misconduct » grave (vol, violence) peut justifier un licenciement immédiat.",
+          "example_en": "Theft is serious misconduct.",
+          "example_fr": "Le vol est une faute grave."
+        },
+        {
+          "term": "disciplinary hearing",
+          "pos": "noun",
+          "translation_fr": "entretien disciplinaire (préalable)",
+          "definition_en": "A meeting to discuss an employee's alleged misconduct.",
+          "explanation_fr": "Plus rare, mais utile. La « disciplinary hearing » permet au salarié de s'expliquer avant toute sanction.",
+          "example_en": "You have the right to bring a colleague to the disciplinary hearing.",
+          "example_fr": "Tu as le droit de venir accompagné à l'entretien disciplinaire."
+        },
+        {
+          "term": "whistleblower",
+          "pos": "noun",
+          "translation_fr": "lanceur d'alerte",
+          "definition_en": "A person who reports wrongdoing inside an organisation.",
+          "explanation_fr": "Plus rare, mais utile. Le « whistleblower » signale fraudes ou dangers ; la loi doit le protéger des représailles.",
+          "example_en": "The whistleblower revealed the fraud.",
+          "example_fr": "Le lanceur d'alerte a révélé la fraude."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "I want to report a problem",
+          "fr": "Je veux signaler un problème"
+        },
+        {
+          "en": "Keep a written record of everything",
+          "fr": "Garde une trace écrite de tout"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Sudden firing",
+          "lines": [
+            {
+              "speaker": "Friend",
+              "text": "My boss fired me by phone, with no letter and no reason."
+            }
+          ],
+          "options": [
+            "That may be unfair dismissal. Ask for written reasons and contact the labour inspector. It's free.",
+            "Accept it and say nothing.",
+            "Go and shout at him."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "Demander un écrit et saisir l'inspection du travail : les premiers réflexes face à un licenciement irrégulier."
+        }
+      ]
+    },
+    {
+      "title_en": "Unions & contracts",
+      "terms": [
+        {
+          "term": "trade union",
+          "pos": "noun",
+          "translation_fr": "syndicat",
+          "definition_en": "An organisation that defends workers' rights.",
+          "explanation_fr": "Très courant. Le « trade union » (US : labor union) négocie et défend les salariés.",
+          "example_en": "She joined a trade union.",
+          "example_fr": "Elle a adhéré à un syndicat.",
+          "accept": ["labor union"]
+        },
+        {
+          "term": "union representative",
+          "pos": "noun",
+          "translation_fr": "délégué syndical (délégué du personnel)",
+          "definition_en": "A worker elected to speak for colleagues.",
+          "explanation_fr": "Plus rare, mais utile. L'« union representative » est protégé contre le licenciement abusif.",
+          "example_en": "Talk to your union representative first.",
+          "example_fr": "Parle d'abord à ton délégué syndical."
+        },
+        {
+          "term": "collective agreement",
+          "pos": "noun",
+          "translation_fr": "convention collective",
+          "definition_en": "An agreement between employers and unions on pay and conditions in a sector.",
+          "explanation_fr": "Très courant. La « collective agreement » peut accorder plus de droits que le code du travail.",
+          "example_en": "The collective agreement sets a 13th month salary.",
+          "example_fr": "La convention collective prévoit un 13e mois."
+        },
+        {
+          "term": "strike",
+          "pos": "noun",
+          "translation_fr": "grève",
+          "definition_en": "When workers stop working to protest or demand something.",
+          "explanation_fr": "Très courant. La « strike » est un droit, encadré par un préavis.",
+          "example_en": "Teachers are on strike.",
+          "example_fr": "Les enseignants sont en grève."
+        },
+        {
+          "term": "lockout",
+          "pos": "noun",
+          "translation_fr": "lock-out",
+          "definition_en": "When an employer closes the workplace to put pressure on workers.",
+          "explanation_fr": "Plus rare, mais utile. Le « lockout » est la « grève patronale » : l'employeur ferme l'entreprise.",
+          "example_en": "The factory owner announced a lockout.",
+          "example_fr": "Le patron de l'usine a annoncé un lock-out."
+        },
+        {
+          "term": "works council",
+          "pos": "noun",
+          "translation_fr": "comité d'entreprise (CSE)",
+          "definition_en": "A group of employee representatives consulted by management.",
+          "explanation_fr": "Plus rare, mais utile. Le « works council » est informé et consulté sur la marche de l'entreprise.",
+          "example_en": "The works council was consulted about the move.",
+          "example_fr": "Le comité d'entreprise a été consulté sur le déménagement."
+        },
+        {
+          "term": "fixed-term contract",
+          "pos": "noun",
+          "translation_fr": "contrat à durée déterminée (CDD)",
+          "definition_en": "A work contract with a set end date.",
+          "explanation_fr": "Très courant. Le « fixed-term contract » ne peut pas être renouvelé indéfiniment.",
+          "example_en": "I'm on a six-month fixed-term contract.",
+          "example_fr": "J'ai un CDD de six mois."
+        },
+        {
+          "term": "permanent contract",
+          "pos": "noun",
+          "translation_fr": "contrat à durée indéterminée (CDI)",
+          "definition_en": "A work contract with no end date.",
+          "explanation_fr": "Très courant. Le « permanent contract » (CDI) est la forme normale d'emploi.",
+          "example_en": "She finally got a permanent contract.",
+          "example_fr": "Elle a enfin obtenu un CDI."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Workers have the right to organise",
+          "fr": "Les travailleurs ont le droit de s'organiser"
+        },
+        {
+          "en": "My contract ends in June",
+          "fr": "Mon contrat se termine en juin"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Contract renewal",
+          "lines": [
+            {
+              "speaker": "HR",
+              "text": "We'll renew your fixed-term contract for the fifth time."
+            }
+          ],
+          "options": [
+            "Thank you, but after several renewals for the same job, shouldn't it become a permanent contract under the labour code?",
+            "Great, renew it forever.",
+            "I refuse to work."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "Les CDD successifs sur un poste permanent peuvent devoir être requalifiés en CDI."
+        }
+      ]
+    }
+  ]
+}

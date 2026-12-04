@@ -1,0 +1,323 @@
+{
+  "level": "B2",
+  "title_en": "Strategic & corporate communication",
+  "title_fr": "Communication stratégique et corporate",
+  "lessons": [
+    {
+      "title_en": "Communication strategy",
+      "terms": [
+        {
+          "term": "communication strategy",
+          "pos": "noun",
+          "translation_fr": "stratégie de communication",
+          "definition_en": "A long-term plan defining goals, audiences, messages and channels.",
+          "explanation_fr": "Très courant. La « communication strategy » relie la communication aux objectifs de l'organisation.",
+          "example_en": "Our communication strategy supports the expansion to Ghana.",
+          "example_fr": "Notre stratégie de communication soutient l'expansion au Ghana."
+        },
+        {
+          "term": "corporate communication",
+          "pos": "noun",
+          "translation_fr": "communication institutionnelle (corporate)",
+          "definition_en": "Communication about the company itself, not its products.",
+          "explanation_fr": "Très courant. La « corporate communication » porte sur l'entreprise : valeurs, résultats, engagements.",
+          "example_en": "Corporate communication protects the company's reputation.",
+          "example_fr": "La communication institutionnelle protège la réputation de l'entreprise."
+        },
+        {
+          "term": "communication plan",
+          "pos": "noun",
+          "translation_fr": "plan de communication",
+          "definition_en": "A detailed schedule of actions, channels and dates.",
+          "explanation_fr": "Très courant. Le « communication plan » traduit la stratégie en actions datées et budgétées.",
+          "example_en": "The communication plan covers the next six months.",
+          "example_fr": "Le plan de communication couvre les six prochains mois."
+        },
+        {
+          "term": "key audience",
+          "pos": "noun",
+          "translation_fr": "cible prioritaire",
+          "definition_en": "A group of people a message must reach above all.",
+          "explanation_fr": "Très courant. La « key audience » : clients, employés, autorités, investisseurs… chacune avec son message.",
+          "example_en": "Farmers are our key audience for this campaign.",
+          "example_fr": "Les agriculteurs sont notre cible prioritaire pour cette campagne."
+        },
+        {
+          "term": "messaging framework",
+          "pos": "noun",
+          "translation_fr": "plateforme de messages",
+          "definition_en": "A document that sets out the main message and supporting messages for every audience.",
+          "explanation_fr": "Plus rare, mais utile. Le « messaging framework » garantit que tout le monde dit la même chose, avec les bons mots.",
+          "example_en": "The messaging framework keeps all speakers consistent.",
+          "example_fr": "La plateforme de messages garde tous les porte-parole cohérents."
+        },
+        {
+          "term": "proof point",
+          "pos": "noun",
+          "translation_fr": "preuve (élément probant)",
+          "definition_en": "A fact or figure that supports a key message.",
+          "explanation_fr": "Plus rare, mais utile. Le « proof point » rend un message crédible : chiffre, certification, témoignage.",
+          "example_en": "Each key message needs a strong proof point.",
+          "example_fr": "Chaque message clé a besoin d'une preuve solide."
+        },
+        {
+          "term": "boilerplate",
+          "pos": "noun",
+          "translation_fr": "paragraphe de présentation standard",
+          "definition_en": "A standard paragraph describing the company, at the end of press releases.",
+          "explanation_fr": "Très courant. Le « boilerplate » (« À propos de… ») clôt chaque communiqué de presse.",
+          "example_en": "Update the boilerplate with our new figures.",
+          "example_fr": "Mets à jour le paragraphe de présentation avec nos nouveaux chiffres."
+        },
+        {
+          "term": "thought leadership",
+          "pos": "noun",
+          "translation_fr": "leadership d'opinion",
+          "definition_en": "Sharing expert ideas publicly to be seen as a reference in a field.",
+          "explanation_fr": "Plus rare, mais utile. Le « thought leadership » positionne un dirigeant comme expert : tribunes, conférences, études.",
+          "example_en": "Our CEO's articles build thought leadership in fintech.",
+          "example_fr": "Les articles de notre PDG construisent un leadership d'opinion dans la fintech."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Every message needs proof",
+          "fr": "Chaque message a besoin d'une preuve"
+        },
+        {
+          "en": "Speak with one voice",
+          "fr": "Parlez d'une seule voix"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Strategy meeting",
+          "lines": [
+            {
+              "speaker": "CEO",
+              "text": "Let's post on every social network every day about everything."
+            }
+          ],
+          "options": [
+            "Before that, let's define our key audiences and three key messages, then choose the right channels for each one.",
+            "Great, let's start now without a plan.",
+            "Let's stop communicating."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "Audiences, messages, puis canaux : l'ordre d'une stratégie de communication."
+        }
+      ]
+    },
+    {
+      "title_en": "Public affairs & CSR",
+      "terms": [
+        {
+          "term": "public affairs",
+          "pos": "noun",
+          "translation_fr": "affaires publiques",
+          "definition_en": "Building relationships with governments and public bodies.",
+          "explanation_fr": "Très courant. Les « public affairs » gèrent le dialogue avec les autorités et les élus.",
+          "example_en": "Our public affairs team meets the ministry every month.",
+          "example_fr": "Notre équipe affaires publiques rencontre le ministère chaque mois."
+        },
+        {
+          "term": "advocacy",
+          "pos": "noun",
+          "translation_fr": "plaidoyer",
+          "definition_en": "Public support for a cause or a policy.",
+          "explanation_fr": "Très courant. L'« advocacy » (plaidoyer) défend une cause auprès des décideurs et du public.",
+          "example_en": "The NGO leads advocacy for girls' education.",
+          "example_fr": "L'ONG mène un plaidoyer pour l'éducation des filles."
+        },
+        {
+          "term": "CSR",
+          "pos": "noun",
+          "translation_fr": "RSE (responsabilité sociétale des entreprises)",
+          "definition_en": "Corporate Social Responsibility: a company's actions for society and the environment.",
+          "explanation_fr": "Très courant. La « CSR » (RSE) doit être sincère : les actions comptent plus que les communiqués.",
+          "example_en": "Our CSR programme trains 500 young people a year.",
+          "example_fr": "Notre programme RSE forme 500 jeunes par an."
+        },
+        {
+          "term": "community relations",
+          "pos": "noun",
+          "translation_fr": "relations avec les communautés",
+          "definition_en": "Building good relations with the people living near a company's activities.",
+          "explanation_fr": "Très courant. Les « community relations » sont vitales pour une mine, une usine ou un port.",
+          "example_en": "Good community relations prevented conflict around the mine.",
+          "example_fr": "De bonnes relations avec les communautés ont évité un conflit autour de la mine."
+        },
+        {
+          "term": "corporate citizenship",
+          "pos": "noun",
+          "translation_fr": "citoyenneté d'entreprise",
+          "definition_en": "The idea that a company has duties to society, like a citizen.",
+          "explanation_fr": "Plus rare, mais utile. La « corporate citizenship » : l'entreprise agit en membre responsable de la société.",
+          "example_en": "Paying taxes fairly is part of corporate citizenship.",
+          "example_fr": "Payer ses impôts équitablement fait partie de la citoyenneté d'entreprise."
+        },
+        {
+          "term": "licence to operate",
+          "pos": "noun",
+          "translation_fr": "acceptabilité sociale (permis social d'opérer)",
+          "definition_en": "The acceptance of a company's activity by local people and society.",
+          "explanation_fr": "Plus rare, mais utile. Le « licence to operate » ne s'obtient pas par décret : il se gagne auprès des populations.",
+          "example_en": "Without community support, we lose our licence to operate.",
+          "example_fr": "Sans le soutien des communautés, nous perdons notre acceptabilité sociale.",
+          "accept": ["license to operate"]
+        },
+        {
+          "term": "lobbying",
+          "pos": "noun",
+          "translation_fr": "lobbying (représentation d'intérêts)",
+          "definition_en": "Trying to influence laws and public decisions.",
+          "explanation_fr": "Très courant. Le « lobbying » est légal s'il est transparent ; il devient un problème quand il est caché.",
+          "example_en": "Lobbying must be transparent.",
+          "example_fr": "Le lobbying doit être transparent."
+        },
+        {
+          "term": "sustainability",
+          "pos": "noun",
+          "translation_fr": "durabilité (développement durable)",
+          "definition_en": "Meeting today's needs without harming the future.",
+          "explanation_fr": "Très courant. La « sustainability » couvre environnement, social et économie à long terme.",
+          "example_en": "Investors ask about our sustainability goals.",
+          "example_fr": "Les investisseurs nous interrogent sur nos objectifs de durabilité."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Actions speak louder than words",
+          "fr": "Les actes valent mieux que les paroles"
+        },
+        {
+          "en": "Listen to the local community",
+          "fr": "Écoute la communauté locale"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "New factory",
+          "lines": [
+            {
+              "speaker": "Community leader",
+              "text": "Your factory will bring noise and trucks to our village. What do we gain?"
+            }
+          ],
+          "options": [
+            "We will hold monthly meetings with you, hire locally first, and repair the road. Our goal is to earn our licence to operate.",
+            "You gain nothing, the government approved us.",
+            "We will pay you privately."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "Écoute, engagements concrets et dialogue régulier : la base des relations avec les communautés."
+        }
+      ]
+    },
+    {
+      "title_en": "Reputation management",
+      "terms": [
+        {
+          "term": "reputation risk",
+          "pos": "noun",
+          "translation_fr": "risque de réputation",
+          "definition_en": "The danger that an event damages how people see a company.",
+          "explanation_fr": "Très courant. Le « reputation risk » peut coûter plus cher qu'une amende : clients, talents et investisseurs s'éloignent.",
+          "example_en": "A bad supplier creates reputation risk for us.",
+          "example_fr": "Un mauvais fournisseur crée un risque de réputation pour nous."
+        },
+        {
+          "term": "social listening",
+          "pos": "noun",
+          "translation_fr": "écoute sociale (veille des réseaux)",
+          "definition_en": "Monitoring what people say about a brand online.",
+          "explanation_fr": "Très courant. Le « social listening » repère tôt les critiques, les tendances et les crises.",
+          "example_en": "Social listening detected the complaint before it spread.",
+          "example_fr": "L'écoute sociale a détecté la plainte avant qu'elle ne se propage."
+        },
+        {
+          "term": "issue management",
+          "pos": "noun",
+          "translation_fr": "gestion des enjeux sensibles",
+          "definition_en": "Identifying and handling sensitive topics before they become crises.",
+          "explanation_fr": "Plus rare, mais utile. L'« issue management » traite un sujet sensible avant qu'il ne devienne une crise.",
+          "example_en": "Good issue management avoids many crises.",
+          "example_fr": "Une bonne gestion des enjeux sensibles évite beaucoup de crises."
+        },
+        {
+          "term": "stakeholder mapping",
+          "pos": "noun",
+          "translation_fr": "cartographie des parties prenantes",
+          "definition_en": "Listing stakeholders by their influence and interest.",
+          "explanation_fr": "Plus rare, mais utile. La « stakeholder mapping » classe les parties prenantes : qui informer, qui consulter, qui impliquer.",
+          "example_en": "Stakeholder mapping showed the mayor is key.",
+          "example_fr": "La cartographie des parties prenantes a montré que le maire est central."
+        },
+        {
+          "term": "sentiment analysis",
+          "pos": "noun",
+          "translation_fr": "analyse de sentiment",
+          "definition_en": "Measuring whether online comments are positive, negative or neutral.",
+          "explanation_fr": "Plus rare, mais utile. La « sentiment analysis » mesure la tonalité des conversations, souvent avec l'IA.",
+          "example_en": "Sentiment analysis shows 70 percent positive comments.",
+          "example_fr": "L'analyse de sentiment montre 70 pour cent de commentaires positifs."
+        },
+        {
+          "term": "early warning signal",
+          "pos": "noun",
+          "translation_fr": "signal d'alerte précoce",
+          "definition_en": "A first sign that a problem may grow.",
+          "explanation_fr": "Très courant. L'« early warning signal » (pic de plaintes, article isolé) permet d'agir avant la crise.",
+          "example_en": "Three angry posts in one hour are an early warning signal.",
+          "example_fr": "Trois publications en colère en une heure sont un signal d'alerte précoce."
+        },
+        {
+          "term": "credibility",
+          "pos": "noun",
+          "translation_fr": "crédibilité",
+          "definition_en": "The quality of being believed and trusted.",
+          "explanation_fr": "Très courant. La « credibility » se gagne lentement et se perd en un jour.",
+          "example_en": "One false statement can destroy our credibility.",
+          "example_fr": "Une seule fausse déclaration peut détruire notre crédibilité."
+        },
+        {
+          "term": "public opinion",
+          "pos": "noun",
+          "translation_fr": "opinion publique",
+          "definition_en": "What most people in a society think about a topic.",
+          "explanation_fr": "Très courant. La « public opinion » influence décideurs, clients et médias.",
+          "example_en": "Public opinion turned against the project.",
+          "example_fr": "L'opinion publique s'est retournée contre le projet."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Trust takes years to build",
+          "fr": "La confiance met des années à se construire"
+        },
+        {
+          "en": "Watch what people say about us",
+          "fr": "Surveille ce que les gens disent de nous"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Weak signal",
+          "lines": [
+            {
+              "speaker": "Community manager",
+              "text": "A few customers complain online that our juice tastes strange."
+            }
+          ],
+          "options": [
+            "That is an early warning signal. Let's alert quality control now and answer each customer before it spreads.",
+            "Ignore them, they are just a few.",
+            "Delete their comments."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "Traiter un signal faible tout de suite évite qu'il ne devienne une crise publique."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,323 @@
+{
+  "level": "B2",
+  "title_en": "OHADA & business law in Africa",
+  "title_fr": "OHADA et droit des affaires en Afrique",
+  "lessons": [
+    {
+      "title_en": "The OHADA system",
+      "terms": [
+        {
+          "term": "OHADA",
+          "pos": "noun",
+          "translation_fr": "OHADA",
+          "definition_en": "The Organisation for the Harmonisation of Business Law in Africa, with 17 member states.",
+          "explanation_fr": "Très courant. L'« OHADA » unifie le droit des affaires de 17 pays d'Afrique, surtout francophones.",
+          "example_en": "Togo is a member of OHADA.",
+          "example_fr": "Le Togo est membre de l'OHADA."
+        },
+        {
+          "term": "Uniform Act",
+          "pos": "noun",
+          "translation_fr": "Acte uniforme",
+          "definition_en": "An OHADA law that applies directly in all member states.",
+          "explanation_fr": "Très courant. L'« Uniform Act » s'applique directement, sans loi nationale de transposition.",
+          "example_en": "The Uniform Act on commercial companies applies in Togo.",
+          "example_fr": "L'Acte uniforme sur les sociétés commerciales s'applique au Togo."
+        },
+        {
+          "term": "CCJA",
+          "pos": "noun",
+          "translation_fr": "CCJA (Cour commune de justice et d'arbitrage)",
+          "definition_en": "The OHADA supreme court, based in Abidjan.",
+          "explanation_fr": "Plus rare, mais utile. La « CCJA » juge en cassation le droit OHADA et administre un centre d'arbitrage.",
+          "example_en": "The case went to the CCJA in Abidjan.",
+          "example_fr": "L'affaire est allée devant la CCJA à Abidjan."
+        },
+        {
+          "term": "harmonisation",
+          "pos": "noun",
+          "translation_fr": "harmonisation",
+          "definition_en": "Making laws similar across several countries.",
+          "explanation_fr": "Plus rare, mais utile. L'« harmonisation » facilite les affaires entre pays : mêmes règles, même sécurité.",
+          "example_en": "Harmonisation reduces legal risks for investors.",
+          "example_fr": "L'harmonisation réduit les risques juridiques pour les investisseurs.",
+          "accept": ["harmonization"]
+        },
+        {
+          "term": "commercial court",
+          "pos": "noun",
+          "translation_fr": "tribunal de commerce",
+          "definition_en": "A court that handles disputes between businesses.",
+          "explanation_fr": "Très courant. Le « commercial court » juge les litiges entre commerçants et les procédures collectives.",
+          "example_en": "The dispute went to the commercial court.",
+          "example_fr": "Le litige a été porté devant le tribunal de commerce."
+        },
+        {
+          "term": "legal certainty",
+          "pos": "noun",
+          "translation_fr": "sécurité juridique",
+          "definition_en": "The idea that laws are clear and predictable.",
+          "explanation_fr": "Plus rare, mais utile. La « legal certainty » : savoir à l'avance quelles règles s'appliquent.",
+          "example_en": "Investors need legal certainty.",
+          "example_fr": "Les investisseurs ont besoin de sécurité juridique."
+        },
+        {
+          "term": "member state",
+          "pos": "noun",
+          "translation_fr": "État membre",
+          "definition_en": "A country that belongs to an organisation.",
+          "explanation_fr": "Très courant. Le « member state » applique les décisions de l'organisation.",
+          "example_en": "Each member state applies the same rules.",
+          "example_fr": "Chaque État membre applique les mêmes règles."
+        },
+        {
+          "term": "supranational",
+          "pos": "adjective",
+          "translation_fr": "supranational",
+          "definition_en": "Above the level of individual nations.",
+          "explanation_fr": "Plus rare, mais utile. Une règle « supranational » s'impose aux États membres.",
+          "example_en": "OHADA law is supranational.",
+          "example_fr": "Le droit OHADA est supranational."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "The same business law applies in 17 countries",
+          "fr": "Le même droit des affaires s'applique dans 17 pays"
+        },
+        {
+          "en": "Investors want predictable rules",
+          "fr": "Les investisseurs veulent des règles prévisibles"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Foreign investor",
+          "lines": [
+            {
+              "speaker": "Investor",
+              "text": "Will I have to learn a different company law in Togo, Benin and Senegal?"
+            }
+          ],
+          "options": [
+            "No. All three apply the OHADA Uniform Acts, so company law is largely the same.",
+            "Yes, they're all completely different.",
+            "There is no company law in Africa."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "L'OHADA harmonise le droit des affaires dans ses États membres."
+        }
+      ]
+    },
+    {
+      "title_en": "Securities & insolvency",
+      "terms": [
+        {
+          "term": "security interest",
+          "pos": "noun",
+          "translation_fr": "sûreté",
+          "definition_en": "A right that a lender has over property to guarantee repayment.",
+          "explanation_fr": "Plus rare, mais utile. La « security interest » permet au créancier de se payer sur un bien si le débiteur fait défaut.",
+          "example_en": "The bank took a security interest over the trucks.",
+          "example_fr": "La banque a pris une sûreté sur les camions."
+        },
+        {
+          "term": "pledge",
+          "pos": "noun",
+          "translation_fr": "gage (nantissement)",
+          "definition_en": "Giving property as security for a debt.",
+          "explanation_fr": "Plus rare, mais utile. Le « pledge » (gage, nantissement) garantit la dette par un bien meuble.",
+          "example_en": "The shares were given as a pledge.",
+          "example_fr": "Les actions ont été données en nantissement."
+        },
+        {
+          "term": "collateral",
+          "pos": "noun",
+          "translation_fr": "garantie (bien donné en garantie)",
+          "definition_en": "Property offered to secure a loan.",
+          "explanation_fr": "Très courant. Le « collateral » est saisi si le prêt n'est pas remboursé.",
+          "example_en": "The house was used as collateral for the loan.",
+          "example_fr": "La maison a servi de garantie pour le prêt."
+        },
+        {
+          "term": "surety",
+          "pos": "noun",
+          "translation_fr": "caution (garant)",
+          "definition_en": "A person who promises to pay if the debtor does not.",
+          "explanation_fr": "Plus rare, mais utile. Le « surety » s'engage à payer à la place du débiteur défaillant.",
+          "example_en": "His father acted as surety.",
+          "example_fr": "Son père s'est porté caution."
+        },
+        {
+          "term": "collective proceedings",
+          "pos": "noun",
+          "translation_fr": "procédures collectives",
+          "definition_en": "Court procedures that deal with a company's debts as a whole.",
+          "explanation_fr": "Plus rare, mais utile. Les « collective proceedings » (règlement préventif, redressement, liquidation) traitent tous les créanciers ensemble.",
+          "example_en": "The company entered collective proceedings.",
+          "example_fr": "La société est entrée en procédure collective."
+        },
+        {
+          "term": "preventive settlement",
+          "pos": "noun",
+          "translation_fr": "règlement préventif",
+          "definition_en": "An OHADA procedure to reorganise debts before insolvency.",
+          "explanation_fr": "Plus rare, mais utile. Le « preventive settlement » permet de négocier avec les créanciers avant la cessation des paiements.",
+          "example_en": "The firm asked for a preventive settlement.",
+          "example_fr": "L'entreprise a demandé un règlement préventif."
+        },
+        {
+          "term": "receivership",
+          "pos": "noun",
+          "translation_fr": "redressement judiciaire",
+          "definition_en": "A procedure where a company keeps operating under court supervision to recover.",
+          "explanation_fr": "Plus rare, mais utile. La « receivership » vise à sauver l'entreprise, l'emploi et à apurer le passif.",
+          "example_en": "The court placed the company in receivership.",
+          "example_fr": "Le tribunal a placé la société en redressement judiciaire."
+        },
+        {
+          "term": "ranking of creditors",
+          "pos": "noun",
+          "translation_fr": "rang des créanciers",
+          "definition_en": "The order in which creditors are paid.",
+          "explanation_fr": "Plus rare, mais utile. La « ranking of creditors » : salaires et sûretés passent souvent avant les créanciers ordinaires.",
+          "example_en": "Workers come first in the ranking of creditors.",
+          "example_fr": "Les salariés passent en premier dans le rang des créanciers."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Act early before debts become too heavy",
+          "fr": "Agis tôt avant que les dettes ne deviennent trop lourdes"
+        },
+        {
+          "en": "Secured lenders are paid first",
+          "fr": "Les prêteurs garantis sont payés en premier"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Struggling company",
+          "lines": [
+            {
+              "speaker": "Owner",
+              "text": "We'll run out of cash in three months. Should we wait and see?"
+            }
+          ],
+          "options": [
+            "Don't wait. Ask your lawyer about a preventive settlement now, while you can still negotiate with creditors.",
+            "Hide the accounts.",
+            "Sell everything to your family."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "Le règlement préventif est plus efficace quand il est demandé tôt."
+        }
+      ]
+    },
+    {
+      "title_en": "Investment & public contracts",
+      "terms": [
+        {
+          "term": "public procurement",
+          "pos": "noun",
+          "translation_fr": "marchés publics (commande publique)",
+          "definition_en": "The process by which the state buys goods, works and services.",
+          "explanation_fr": "Très courant. La « public procurement » obéit à des règles de transparence et de mise en concurrence.",
+          "example_en": "Public procurement must be transparent.",
+          "example_fr": "Les marchés publics doivent être transparents."
+        },
+        {
+          "term": "call for tenders",
+          "pos": "noun",
+          "translation_fr": "appel d'offres",
+          "definition_en": "A public invitation to companies to submit offers.",
+          "explanation_fr": "Très courant. Le « call for tenders » précise besoins, critères et date limite.",
+          "example_en": "The ministry launched a call for tenders for the road.",
+          "example_fr": "Le ministère a lancé un appel d'offres pour la route."
+        },
+        {
+          "term": "contract award",
+          "pos": "noun",
+          "translation_fr": "attribution du marché",
+          "definition_en": "The decision to give a contract to a bidder.",
+          "explanation_fr": "Très courant. La « contract award » peut être contestée par les candidats évincés.",
+          "example_en": "The contract award was published online.",
+          "example_fr": "L'attribution du marché a été publiée en ligne."
+        },
+        {
+          "term": "concession",
+          "pos": "noun",
+          "translation_fr": "concession",
+          "definition_en": "A long-term right given by the state to run a public service or resource.",
+          "explanation_fr": "Plus rare, mais utile. La « concession » : une entreprise exploite un port ou une mine pour une durée fixée.",
+          "example_en": "The port is run under a concession.",
+          "example_fr": "Le port est exploité dans le cadre d'une concession."
+        },
+        {
+          "term": "investment code",
+          "pos": "noun",
+          "translation_fr": "code des investissements",
+          "definition_en": "A law that sets benefits and guarantees for investors.",
+          "explanation_fr": "Très courant. L'« investment code » offre avantages fiscaux et garanties pour attirer les investisseurs.",
+          "example_en": "The investment code offers tax benefits.",
+          "example_fr": "Le code des investissements offre des avantages fiscaux."
+        },
+        {
+          "term": "free zone",
+          "pos": "noun",
+          "translation_fr": "zone franche",
+          "definition_en": "An area with special tax and customs rules to attract companies.",
+          "explanation_fr": "Très courant. La « free zone » (ex. zone franche de Lomé) accueille surtout des entreprises exportatrices.",
+          "example_en": "The factory is located in the free zone.",
+          "example_fr": "L'usine est située dans la zone franche."
+        },
+        {
+          "term": "tax holiday",
+          "pos": "noun",
+          "translation_fr": "exonération fiscale temporaire",
+          "definition_en": "A period during which a new business pays little or no tax.",
+          "explanation_fr": "Plus rare, mais utile. La « tax holiday » attire les investisseurs pendant leurs premières années.",
+          "example_en": "The investor received a five-year tax holiday.",
+          "example_fr": "L'investisseur a bénéficié d'une exonération fiscale de cinq ans."
+        },
+        {
+          "term": "bilateral investment treaty",
+          "pos": "noun",
+          "translation_fr": "traité bilatéral d'investissement",
+          "definition_en": "An agreement between two countries to protect each other's investors.",
+          "explanation_fr": "Plus rare, mais utile. Le « bilateral investment treaty » (BIT) protège contre l'expropriation et prévoit un arbitrage.",
+          "example_en": "The investor relied on a bilateral investment treaty.",
+          "example_fr": "L'investisseur s'est appuyé sur un traité bilatéral d'investissement."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "The tender closes on Friday",
+          "fr": "L'appel d'offres se clôture vendredi"
+        },
+        {
+          "en": "All bidders must be treated equally",
+          "fr": "Tous les candidats doivent être traités de la même façon"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Tender rumour",
+          "lines": [
+            {
+              "speaker": "Contractor",
+              "text": "A friend in the ministry can make sure we win the tender for a fee."
+            }
+          ],
+          "options": [
+            "No. That's corruption and can disqualify us. Let's submit the best offer and use the official complaint process if the award is unfair.",
+            "Pay him, everyone does it.",
+            "Threaten the other bidders."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "Seule une offre loyale et les recours officiels protègent l'entreprise."
+        }
+      ]
+    }
+  ]
+}

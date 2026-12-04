@@ -1,0 +1,322 @@
+{
+  "level": "B2",
+  "title_en": "Legal reasoning & writing",
+  "title_fr": "Raisonnement et rédaction juridiques",
+  "lessons": [
+    {
+      "title_en": "Sources of law",
+      "terms": [
+        {
+          "term": "statute",
+          "pos": "noun",
+          "translation_fr": "loi (texte législatif)",
+          "definition_en": "A written law passed by a parliament.",
+          "explanation_fr": "Très courant. Le « statute » est une loi écrite votée par le parlement.",
+          "example_en": "The statute sets a maximum penalty of five years.",
+          "example_fr": "La loi prévoit une peine maximale de cinq ans."
+        },
+        {
+          "term": "legislation",
+          "pos": "noun",
+          "translation_fr": "législation",
+          "definition_en": "Laws in general, or the process of making laws.",
+          "explanation_fr": "Très courant. La « legislation » désigne l'ensemble des lois sur un sujet.",
+          "example_en": "New legislation protects personal data.",
+          "example_fr": "Une nouvelle législation protège les données personnelles."
+        },
+        {
+          "term": "bill",
+          "pos": "noun",
+          "translation_fr": "projet (ou proposition) de loi",
+          "definition_en": "A proposed law discussed in parliament.",
+          "explanation_fr": "Très courant. Le « bill » devient une loi après vote et promulgation.",
+          "example_en": "Parliament debated the bill for two days.",
+          "example_fr": "Le parlement a débattu du projet de loi pendant deux jours."
+        },
+        {
+          "term": "enact",
+          "pos": "verb",
+          "translation_fr": "adopter (promulguer)",
+          "definition_en": "To make a bill into law.",
+          "explanation_fr": "Plus rare, mais utile. « Enact » : faire entrer un texte dans le droit positif.",
+          "example_en": "Parliament voted to enact the reform.",
+          "example_fr": "Le parlement a voté pour adopter la réforme."
+        },
+        {
+          "term": "repeal",
+          "pos": "verb",
+          "translation_fr": "abroger",
+          "definition_en": "To officially cancel a law.",
+          "explanation_fr": "Plus rare, mais utile. « Repeal » : supprimer une loi existante.",
+          "example_en": "The government plans to repeal the old law.",
+          "example_fr": "Le gouvernement prévoit d'abroger l'ancienne loi."
+        },
+        {
+          "term": "interpretation",
+          "pos": "noun",
+          "translation_fr": "interprétation",
+          "definition_en": "Explaining the meaning of a legal text.",
+          "explanation_fr": "Très courant. L'« interpretation » : littérale, téléologique (selon le but), systématique…",
+          "example_en": "The court gave a broad interpretation of the article.",
+          "example_fr": "Le tribunal a donné une interprétation large de l'article."
+        },
+        {
+          "term": "loophole",
+          "pos": "noun",
+          "translation_fr": "faille (vide juridique)",
+          "definition_en": "A gap in the law that allows people to avoid it legally.",
+          "explanation_fr": "Très courant. Le « loophole » est une faille que le législateur n'avait pas prévue.",
+          "example_en": "The new law closed a tax loophole.",
+          "example_fr": "La nouvelle loi a comblé une faille fiscale."
+        },
+        {
+          "term": "legal opinion",
+          "pos": "noun",
+          "translation_fr": "avis juridique (consultation)",
+          "definition_en": "A lawyer's written analysis of a legal question.",
+          "explanation_fr": "Très courant. La « legal opinion » éclaire une décision ; elle n'a pas la force d'un jugement.",
+          "example_en": "The bank asked for a legal opinion before signing.",
+          "example_fr": "La banque a demandé un avis juridique avant de signer."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "The law was published last month",
+          "fr": "La loi a été publiée le mois dernier"
+        },
+        {
+          "en": "Parliament can change the law",
+          "fr": "Le parlement peut modifier la loi"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Client question",
+          "lines": [
+            {
+              "speaker": "Client",
+              "text": "My competitor found a loophole to avoid the tax. Can we do the same?"
+            }
+          ],
+          "options": [
+            "Let me prepare a legal opinion. Using a gap in the law can be legal, but abusive schemes can be challenged by the tax office.",
+            "Yes, copy everything.",
+            "Never pay any tax."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "Un avis juridique distingue l'optimisation légale de l'abus de droit."
+        }
+      ]
+    },
+    {
+      "title_en": "Reading judgments",
+      "terms": [
+        {
+          "term": "ratio decidendi",
+          "pos": "noun",
+          "translation_fr": "motif déterminant (ratio decidendi)",
+          "definition_en": "The legal reason that is essential to a court's decision.",
+          "explanation_fr": "Plus rare, mais utile. La « ratio decidendi » est la partie du jugement qui fait précédent.",
+          "example_en": "The ratio decidendi of the case is short.",
+          "example_fr": "Le motif déterminant de la décision est bref."
+        },
+        {
+          "term": "obiter dictum",
+          "pos": "noun",
+          "translation_fr": "remarque incidente (obiter dictum)",
+          "definition_en": "A comment by a judge that is not essential to the decision.",
+          "explanation_fr": "Plus rare, mais utile. L'« obiter dictum » n'est pas contraignant, mais peut influencer.",
+          "example_en": "The judge's remark was only an obiter dictum.",
+          "example_fr": "La remarque du juge n'était qu'un obiter dictum."
+        },
+        {
+          "term": "citation",
+          "pos": "noun",
+          "translation_fr": "référence (citation juridique)",
+          "definition_en": "A reference to a law, case or article.",
+          "explanation_fr": "Très courant. La « citation » permet de retrouver précisément la source.",
+          "example_en": "Check every citation in your memo.",
+          "example_fr": "Vérifie chaque référence dans ta note."
+        },
+        {
+          "term": "dissenting opinion",
+          "pos": "noun",
+          "translation_fr": "opinion dissidente",
+          "definition_en": "A judge's written disagreement with the majority decision.",
+          "explanation_fr": "Plus rare, mais utile. La « dissenting opinion » est publiée dans certains systèmes (CEDH, Cour suprême US).",
+          "example_en": "One judge wrote a dissenting opinion.",
+          "example_fr": "Un juge a rédigé une opinion dissidente."
+        },
+        {
+          "term": "landmark case",
+          "pos": "noun",
+          "translation_fr": "arrêt de principe",
+          "definition_en": "A decision that changes or clarifies the law in an important way.",
+          "explanation_fr": "Très courant. Le « landmark case » fait date et est cité pendant des décennies.",
+          "example_en": "This landmark case protected freedom of the press.",
+          "example_fr": "Cet arrêt de principe a protégé la liberté de la presse."
+        },
+        {
+          "term": "overturn",
+          "pos": "verb",
+          "translation_fr": "infirmer (annuler)",
+          "definition_en": "To cancel a decision of a lower court.",
+          "explanation_fr": "Très courant. « Overturn » : la juridiction supérieure annule la décision.",
+          "example_en": "The supreme court can overturn the ruling.",
+          "example_fr": "La Cour suprême peut infirmer la décision."
+        },
+        {
+          "term": "distinguish",
+          "pos": "verb",
+          "translation_fr": "distinguer (écarter un précédent)",
+          "definition_en": "To show that a previous case is different and should not apply.",
+          "explanation_fr": "Plus rare, mais utile. « Distinguish » : démontrer que les faits diffèrent pour écarter le précédent.",
+          "example_en": "The lawyer tried to distinguish the earlier case.",
+          "example_fr": "L'avocat a tenté d'écarter l'affaire antérieure en la distinguant."
+        },
+        {
+          "term": "persuasive authority",
+          "pos": "noun",
+          "translation_fr": "source persuasive (non contraignante)",
+          "definition_en": "A source that a court may follow but is not obliged to.",
+          "explanation_fr": "Plus rare, mais utile. La « persuasive authority » : décisions étrangères, doctrine, opinions dissidentes.",
+          "example_en": "A foreign judgment is only persuasive authority.",
+          "example_fr": "Un jugement étranger n'est qu'une source persuasive."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Read the reasons, not just the result",
+          "fr": "Lis les motifs, pas seulement le résultat"
+        },
+        {
+          "en": "This case is different on the facts",
+          "fr": "Cette affaire est différente sur les faits"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Moot court",
+          "lines": [
+            {
+              "speaker": "Opponent",
+              "text": "The supreme court decided a similar case against your client last year."
+            }
+          ],
+          "options": [
+            "That case can be distinguished: the contract there was oral, while ours is written. The ratio decidendi doesn't apply.",
+            "You're right, we give up.",
+            "The supreme court is always wrong."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "Écarter un précédent en montrant une différence de faits décisive est une technique d'argumentation clé."
+        }
+      ]
+    },
+    {
+      "title_en": "Proof & argument",
+      "terms": [
+        {
+          "term": "burden of proof",
+          "pos": "noun",
+          "translation_fr": "charge de la preuve",
+          "definition_en": "The duty to prove a claim.",
+          "explanation_fr": "Très courant. La « burden of proof » pèse en principe sur celui qui allègue un fait.",
+          "example_en": "The burden of proof is on the prosecution.",
+          "example_fr": "La charge de la preuve incombe à l'accusation."
+        },
+        {
+          "term": "standard of proof",
+          "pos": "noun",
+          "translation_fr": "niveau de preuve exigé",
+          "definition_en": "How convincing proof must be to win a case.",
+          "explanation_fr": "Plus rare, mais utile. Le « standard of proof » diffère : très élevé au pénal, plus faible au civil.",
+          "example_en": "The standard of proof is higher in criminal cases.",
+          "example_fr": "Le niveau de preuve exigé est plus élevé en matière pénale."
+        },
+        {
+          "term": "beyond reasonable doubt",
+          "pos": "adverb",
+          "translation_fr": "au-delà de tout doute raisonnable",
+          "definition_en": "The very high standard of proof in criminal cases.",
+          "explanation_fr": "Plus rare, mais utile. « Beyond reasonable doubt » : au moindre doute sérieux, l'accusé doit être acquitté.",
+          "example_en": "Guilt must be proved beyond reasonable doubt.",
+          "example_fr": "La culpabilité doit être prouvée au-delà de tout doute raisonnable."
+        },
+        {
+          "term": "balance of probabilities",
+          "pos": "noun",
+          "translation_fr": "prépondérance des probabilités",
+          "definition_en": "The civil standard: more likely than not.",
+          "explanation_fr": "Plus rare, mais utile. Le « balance of probabilities » : il suffit que ta version soit plus probable que l'autre.",
+          "example_en": "In civil cases, the balance of probabilities is enough.",
+          "example_fr": "En matière civile, la prépondérance des probabilités suffit."
+        },
+        {
+          "term": "cross-examination",
+          "pos": "noun",
+          "translation_fr": "contre-interrogatoire",
+          "definition_en": "Questioning a witness called by the other side.",
+          "explanation_fr": "Très courant. La « cross-examination » teste la crédibilité du témoin adverse.",
+          "example_en": "The witness changed her story during cross-examination.",
+          "example_fr": "Le témoin a changé sa version pendant le contre-interrogatoire."
+        },
+        {
+          "term": "hearsay",
+          "pos": "noun",
+          "translation_fr": "ouï-dire (témoignage indirect)",
+          "definition_en": "Evidence about what someone else said, not what the witness saw.",
+          "explanation_fr": "Plus rare, mais utile. Le « hearsay » est souvent irrecevable ou de faible valeur.",
+          "example_en": "\"My cousin told me he saw it\" is hearsay.",
+          "example_fr": "« Mon cousin m'a dit qu'il l'avait vu » relève du ouï-dire."
+        },
+        {
+          "term": "admissible",
+          "pos": "adjective",
+          "translation_fr": "recevable (admissible)",
+          "definition_en": "Allowed to be used as evidence in court.",
+          "explanation_fr": "Plus rare, mais utile. Une preuve « admissible » peut être présentée au juge ; une preuve obtenue illégalement peut être écartée.",
+          "example_en": "The recording was not admissible.",
+          "example_fr": "L'enregistrement n'était pas recevable."
+        },
+        {
+          "term": "expert witness",
+          "pos": "noun",
+          "translation_fr": "expert (témoin expert)",
+          "definition_en": "A specialist who gives an opinion to the court.",
+          "explanation_fr": "Très courant. L'« expert witness » éclaire le juge sur une question technique (médecine, comptabilité…).",
+          "example_en": "The expert witness explained the DNA results.",
+          "example_fr": "L'expert a expliqué les résultats ADN."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "The prosecution must prove its case",
+          "fr": "L'accusation doit prouver ses accusations"
+        },
+        {
+          "en": "Doubt benefits the accused",
+          "fr": "Le doute profite à l'accusé"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Weak evidence",
+          "lines": [
+            {
+              "speaker": "Prosecutor",
+              "text": "The only witness heard about the crime from her neighbour."
+            }
+          ],
+          "options": [
+            "That's hearsay. In a criminal case, we need proof beyond reasonable doubt. Let's find direct evidence before going to trial.",
+            "That's enough to convict.",
+            "Ask the neighbour to lie."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "Un témoignage indirect ne suffit pas à établir la culpabilité au pénal."
+        }
+      ]
+    }
+  ]
+}

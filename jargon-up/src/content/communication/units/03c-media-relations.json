@@ -1,0 +1,322 @@
+{
+  "level": "B2",
+  "title_en": "Advanced media relations",
+  "title_fr": "Relations médias avancées",
+  "lessons": [
+    {
+      "title_en": "Working with journalists",
+      "terms": [
+        {
+          "term": "press kit",
+          "pos": "noun",
+          "translation_fr": "dossier de presse",
+          "definition_en": "A set of documents and images given to journalists about a company or event.",
+          "explanation_fr": "Très courant. Le « press kit » rassemble communiqué, chiffres clés, photos HD et contacts.",
+          "example_en": "The press kit includes high-quality photos.",
+          "example_fr": "Le dossier de presse inclut des photos de haute qualité."
+        },
+        {
+          "term": "media list",
+          "pos": "noun",
+          "translation_fr": "fichier presse",
+          "definition_en": "A list of journalists and media to contact.",
+          "explanation_fr": "Très courant. La « media list » cible les bons journalistes : sujet, média, contact à jour.",
+          "example_en": "Update the media list before the launch.",
+          "example_fr": "Mets à jour le fichier presse avant le lancement."
+        },
+        {
+          "term": "pitch email",
+          "pos": "noun",
+          "translation_fr": "e-mail de proposition de sujet",
+          "definition_en": "A short email offering a story idea to a journalist.",
+          "explanation_fr": "Très courant. Le « pitch email » doit montrer en trois lignes pourquoi le sujet intéresse ses lecteurs.",
+          "example_en": "Keep the pitch email under 150 words.",
+          "example_fr": "Garde l'e-mail de proposition sous 150 mots."
+        },
+        {
+          "term": "media inquiry",
+          "pos": "noun",
+          "translation_fr": "demande de journaliste (sollicitation presse)",
+          "definition_en": "A question or request from a journalist.",
+          "explanation_fr": "Très courant. Une « media inquiry » doit être transmise vite au service presse et traitée avant le bouclage.",
+          "example_en": "Send every media inquiry to the press office.",
+          "example_fr": "Transmets chaque demande de journaliste au service presse."
+        },
+        {
+          "term": "embargo",
+          "pos": "noun",
+          "translation_fr": "embargo",
+          "definition_en": "An agreement that news cannot be published before a certain time.",
+          "explanation_fr": "Très courant. L'« embargo » permet aux journalistes de préparer un sujet avant l'annonce officielle.",
+          "example_en": "The news is under embargo until Monday 8 a.m.",
+          "example_fr": "L'information est sous embargo jusqu'à lundi 8 heures."
+        },
+        {
+          "term": "exclusive",
+          "pos": "noun",
+          "translation_fr": "exclusivité",
+          "definition_en": "A story given to only one media.",
+          "explanation_fr": "Très courant. L'« exclusive » offre un sujet à un seul média, en échange d'une meilleure couverture.",
+          "example_en": "We offered the exclusive to the national daily.",
+          "example_fr": "Nous avons offert l'exclusivité au quotidien national."
+        },
+        {
+          "term": "press office",
+          "pos": "noun",
+          "translation_fr": "service de presse",
+          "definition_en": "The department that handles relations with journalists.",
+          "explanation_fr": "Très courant. Le « press office » est l'interlocuteur unique des médias.",
+          "example_en": "Call the press office for interviews.",
+          "example_fr": "Contacte le service de presse pour les interviews."
+        },
+        {
+          "term": "media relations",
+          "pos": "noun",
+          "translation_fr": "relations médias (relations presse)",
+          "definition_en": "Managing the relationship between an organisation and journalists.",
+          "explanation_fr": "Très courant. Les « media relations » se construisent dans la durée, pas seulement en cas d'annonce.",
+          "example_en": "Good media relations take years to build.",
+          "example_fr": "De bonnes relations médias prennent des années à construire."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Thank you for your interest in our story",
+          "fr": "Merci de votre intérêt pour notre sujet"
+        },
+        {
+          "en": "The news is under embargo",
+          "fr": "L'information est sous embargo"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Journalist on the phone",
+          "lines": [
+            {
+              "speaker": "Journalist",
+              "text": "I heard you are opening a factory in Kara. Can you confirm?"
+            }
+          ],
+          "options": [
+            "We will make an announcement on Monday. I can send you the information under embargo on Friday.",
+            "Yes, here are all the secret details.",
+            "I can't tell you anything, ever."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "Proposer un embargo respecte le calendrier de l'annonce tout en ménageant la relation avec le journaliste."
+        }
+      ]
+    },
+    {
+      "title_en": "The interview",
+      "terms": [
+        {
+          "term": "talking points",
+          "pos": "noun",
+          "translation_fr": "éléments de langage",
+          "definition_en": "The key messages a speaker prepares before an interview.",
+          "explanation_fr": "Très courant. Les « talking points » sont trois ou quatre messages clés à placer, quelles que soient les questions.",
+          "example_en": "Read the talking points before the interview.",
+          "example_fr": "Relis les éléments de langage avant l'interview."
+        },
+        {
+          "term": "sound bite",
+          "pos": "noun",
+          "translation_fr": "petite phrase (citation choc)",
+          "definition_en": "A short, memorable sentence that the media can quote.",
+          "explanation_fr": "Très courant. Le « sound bite » est la phrase qui sera reprise : courte, imagée, mémorable.",
+          "example_en": "Prepare one strong sound bite for the TV news.",
+          "example_fr": "Prépare une petite phrase forte pour le journal télévisé."
+        },
+        {
+          "term": "hostile question",
+          "pos": "noun",
+          "translation_fr": "question hostile",
+          "definition_en": "An aggressive or difficult question meant to trap the speaker.",
+          "explanation_fr": "Très courant. La « hostile question » se prépare : rester calme, reconnaître, recentrer.",
+          "example_en": "Stay calm when you get a hostile question.",
+          "example_fr": "Reste calme face à une question hostile."
+        },
+        {
+          "term": "bridging",
+          "pos": "noun",
+          "translation_fr": "technique de transition (bridging)",
+          "definition_en": "Moving from a difficult question back to your key message.",
+          "explanation_fr": "Plus rare, mais utile. Le « bridging » : « La vraie question, c'est… » pour revenir à son message.",
+          "example_en": "Bridging helped her return to the key message.",
+          "example_fr": "La technique de transition l'a aidée à revenir au message clé."
+        },
+        {
+          "term": "on background",
+          "pos": "phrase",
+          "translation_fr": "sous couvert d'anonymat (pour information)",
+          "definition_en": "Information a journalist can use without naming the source.",
+          "explanation_fr": "Plus rare, mais utile. « On background » : utilisable sans citer la personne (« selon une source proche du dossier »).",
+          "example_en": "He gave details on background, without his name.",
+          "example_fr": "Il a donné des détails sous couvert d'anonymat."
+        },
+        {
+          "term": "off-message",
+          "pos": "adjective",
+          "translation_fr": "hors message (hors ligne)",
+          "definition_en": "Saying something different from the agreed messages.",
+          "explanation_fr": "Plus rare, mais utile. Être « off-message » : dire autre chose que la ligne convenue, souvent par improvisation.",
+          "example_en": "The manager went off-message during the interview.",
+          "example_fr": "Le responsable est sorti de la ligne convenue pendant l'interview."
+        },
+        {
+          "term": "no comment",
+          "pos": "phrase",
+          "translation_fr": "pas de commentaire",
+          "definition_en": "A phrase used to refuse to answer.",
+          "explanation_fr": "Très courant. « No comment » sonne souvent comme un aveu : mieux vaut expliquer pourquoi on ne peut pas répondre.",
+          "example_en": "Saying no comment can look like hiding something.",
+          "example_fr": "Dire « pas de commentaire » peut donner l'impression de cacher quelque chose."
+        },
+        {
+          "term": "ambush interview",
+          "pos": "noun",
+          "translation_fr": "interview piège (à l'improviste)",
+          "definition_en": "An unplanned interview where a journalist surprises someone with questions.",
+          "explanation_fr": "Plus rare, mais utile. L'« ambush interview » : micro tendu à la sortie d'un bâtiment. Une phrase prête et on s'éloigne poliment.",
+          "example_en": "The director was caught in an ambush interview outside court.",
+          "example_fr": "Le directeur a été pris dans une interview à l'improviste devant le tribunal."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Answer briefly then return to your message",
+          "fr": "Réponds brièvement, puis reviens à ton message"
+        },
+        {
+          "en": "Never lie to a journalist",
+          "fr": "Ne mens jamais à un journaliste"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "TV interview",
+          "lines": [
+            {
+              "speaker": "Journalist",
+              "text": "Is it true your company pollutes the river?"
+            }
+          ],
+          "options": [
+            "I understand the concern. An independent test last month found no pollution, and we publish the results online. What matters most to us is the health of local families.",
+            "No comment.",
+            "That's a stupid question."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "Reconnaître l'inquiétude, donner une preuve, puis revenir au message clé : la technique du bridging."
+        }
+      ]
+    },
+    {
+      "title_en": "Measuring media impact",
+      "terms": [
+        {
+          "term": "earned media",
+          "pos": "noun",
+          "translation_fr": "médias gagnés (couverture obtenue)",
+          "definition_en": "Free publicity from journalists, reviews or word of mouth.",
+          "explanation_fr": "Très courant. L'« earned media » ne s'achète pas : il se mérite (articles, partages, avis).",
+          "example_en": "The launch got a lot of earned media.",
+          "example_fr": "Le lancement a obtenu beaucoup de couverture gratuite."
+        },
+        {
+          "term": "owned media",
+          "pos": "noun",
+          "translation_fr": "médias propres (médias détenus)",
+          "definition_en": "Channels a company controls, such as its website or newsletter.",
+          "explanation_fr": "Très courant. Les « owned media » : site, blog, newsletter, comptes officiels.",
+          "example_en": "Our website is our most important owned media.",
+          "example_fr": "Notre site est notre principal média propre."
+        },
+        {
+          "term": "paid media",
+          "pos": "noun",
+          "translation_fr": "médias payants (publicité)",
+          "definition_en": "Advertising space a company pays for.",
+          "explanation_fr": "Très courant. Le « paid media » : publicité, contenus sponsorisés, affichage.",
+          "example_en": "Paid media brings quick results but costs money.",
+          "example_fr": "Les médias payants donnent des résultats rapides mais coûtent cher."
+        },
+        {
+          "term": "coverage",
+          "pos": "noun",
+          "translation_fr": "couverture médiatique",
+          "definition_en": "The reporting of an event by the media.",
+          "explanation_fr": "Très courant. La « coverage » mesure combien et comment les médias parlent de toi.",
+          "example_en": "The event got national coverage.",
+          "example_fr": "L'événement a eu une couverture nationale."
+        },
+        {
+          "term": "media monitoring",
+          "pos": "noun",
+          "translation_fr": "veille médias",
+          "definition_en": "Tracking what the media say about an organisation.",
+          "explanation_fr": "Très courant. La « media monitoring » suit articles, émissions et réseaux sociaux.",
+          "example_en": "Media monitoring found 40 articles about the launch.",
+          "example_fr": "La veille médias a trouvé 40 articles sur le lancement."
+        },
+        {
+          "term": "share of voice",
+          "pos": "noun",
+          "translation_fr": "part de voix",
+          "definition_en": "Your share of media attention compared with competitors.",
+          "explanation_fr": "Plus rare, mais utile. Le « share of voice » compare ta visibilité à celle de tes concurrents.",
+          "example_en": "Our share of voice grew to 35 percent.",
+          "example_fr": "Notre part de voix a atteint 35 pour cent."
+        },
+        {
+          "term": "newsjacking",
+          "pos": "noun",
+          "translation_fr": "rebond sur l'actualité (newsjacking)",
+          "definition_en": "Using a trending news story to promote your brand.",
+          "explanation_fr": "Plus rare, mais utile. Le « newsjacking » profite d'une actualité forte, avec humour et à-propos… et sans indécence.",
+          "example_en": "Their newsjacking during the football final was clever.",
+          "example_fr": "Leur rebond sur l'actualité pendant la finale de football était astucieux."
+        },
+        {
+          "term": "press clipping",
+          "pos": "noun",
+          "translation_fr": "coupure de presse",
+          "definition_en": "A copy of an article that mentions an organisation.",
+          "explanation_fr": "Très courant. Les « press clippings » forment la revue de presse.",
+          "example_en": "We collected every press clipping about the event.",
+          "example_fr": "Nous avons rassemblé chaque coupure de presse sur l'événement."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "We were in every newspaper",
+          "fr": "Nous étions dans tous les journaux"
+        },
+        {
+          "en": "Count quality not only quantity",
+          "fr": "Compte la qualité, pas seulement la quantité"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Reporting to the CEO",
+          "lines": [
+            {
+              "speaker": "CEO",
+              "text": "Was our press conference a success?"
+            }
+          ],
+          "options": [
+            "Yes: 25 articles, including two in national media, mostly positive, and our share of voice rose from 20 to 35 percent.",
+            "Many people came, I think.",
+            "The journalists ate a lot."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "Des chiffres de couverture, de tonalité et de part de voix prouvent l'impact, au-delà des impressions."
+        }
+      ]
+    }
+  ]
+}

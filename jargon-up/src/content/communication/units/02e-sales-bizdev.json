@@ -1,0 +1,322 @@
+{
+  "level": "B1",
+  "title_en": "Sales & business development",
+  "title_fr": "Vente et développement commercial",
+  "lessons": [
+    {
+      "title_en": "Finding customers",
+      "terms": [
+        {
+          "term": "prospect",
+          "pos": "noun",
+          "translation_fr": "prospect (client potentiel)",
+          "definition_en": "A person or company that might become a customer.",
+          "explanation_fr": "Très courant. Le « prospect » est un client potentiel ; « prospecting » = prospection.",
+          "example_en": "This prospect could become our biggest client.",
+          "example_fr": "Ce prospect pourrait devenir notre plus gros client."
+        },
+        {
+          "term": "cold call",
+          "pos": "noun",
+          "translation_fr": "appel à froid (démarchage)",
+          "definition_en": "A phone call to someone who does not know you, to sell something.",
+          "explanation_fr": "Très courant. Le « cold call » est difficile : prépare une accroche de 20 secondes.",
+          "example_en": "My first cold call was very stressful.",
+          "example_fr": "Mon premier appel à froid a été très stressant."
+        },
+        {
+          "term": "decision-maker",
+          "pos": "noun",
+          "translation_fr": "décideur",
+          "definition_en": "The person who has the power to decide on a purchase.",
+          "explanation_fr": "Très courant. Le « decision-maker » signe le bon de commande : le trouver fait gagner des semaines.",
+          "example_en": "Ask who the decision-maker is.",
+          "example_fr": "Demande qui est le décideur."
+        },
+        {
+          "term": "CRM",
+          "pos": "noun",
+          "translation_fr": "logiciel de gestion de la relation client (CRM)",
+          "definition_en": "Customer Relationship Management: software to track contacts and sales.",
+          "explanation_fr": "Très courant. Le « CRM » (HubSpot, Salesforce, Zoho) garde l'historique de chaque client.",
+          "example_en": "Record every call in the CRM.",
+          "example_fr": "Enregistre chaque appel dans le CRM."
+        },
+        {
+          "term": "discovery call",
+          "pos": "noun",
+          "translation_fr": "appel de découverte",
+          "definition_en": "A first call to understand a prospect's needs.",
+          "explanation_fr": "Plus rare, mais utile. Le « discovery call » sert à écouter, pas à vendre : questions ouvertes d'abord.",
+          "example_en": "In the discovery call, listen more than you talk.",
+          "example_fr": "Pendant l'appel de découverte, écoute plus que tu ne parles."
+        },
+        {
+          "term": "gatekeeper",
+          "pos": "noun",
+          "translation_fr": "barrage (secrétariat, filtre)",
+          "definition_en": "A person, such as an assistant, who controls access to the decision-maker.",
+          "explanation_fr": "Plus rare, mais utile. Le « gatekeeper » filtre les appels : sois poli, il peut t'ouvrir la porte.",
+          "example_en": "Be kind to the gatekeeper.",
+          "example_fr": "Sois aimable avec la personne qui filtre les appels."
+        },
+        {
+          "term": "referral",
+          "pos": "noun",
+          "translation_fr": "recommandation (parrainage)",
+          "definition_en": "A new customer sent to you by an existing customer.",
+          "explanation_fr": "Très courant. La « referral » vient d'un client satisfait : le prospect le plus facile à convaincre.",
+          "example_en": "Our best clients came from a referral.",
+          "example_fr": "Nos meilleurs clients sont venus d'une recommandation."
+        },
+        {
+          "term": "sales pipeline",
+          "pos": "noun",
+          "translation_fr": "portefeuille d'affaires (pipeline commercial)",
+          "definition_en": "All the deals in progress, from first contact to signature.",
+          "explanation_fr": "Très courant. Le « sales pipeline » montre combien d'affaires sont en cours et à quel stade.",
+          "example_en": "Our sales pipeline is worth 80 million francs.",
+          "example_fr": "Notre portefeuille d'affaires vaut 80 millions de francs."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Who makes the final decision",
+          "fr": "Qui prend la décision finale"
+        },
+        {
+          "en": "Can I call you next week",
+          "fr": "Puis-je vous appeler la semaine prochaine"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Cold call",
+          "lines": [
+            {
+              "speaker": "Receptionist",
+              "text": "The director is busy. What is it about?"
+            }
+          ],
+          "options": [
+            "I understand. I help hotels cut their energy bills by 30 percent. When would be a good time to speak with her?",
+            "Just put me through now.",
+            "It's personal, I can't tell you."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "Une phrase claire sur le bénéfice et une question polie sur le bon moment convainquent celui qui filtre les appels."
+        }
+      ]
+    },
+    {
+      "title_en": "Closing the deal",
+      "terms": [
+        {
+          "term": "deal",
+          "pos": "noun",
+          "translation_fr": "affaire (contrat, accord)",
+          "definition_en": "A business agreement or a sale.",
+          "explanation_fr": "Très courant. Le « deal » est l'affaire conclue. « Close a deal » = conclure une vente.",
+          "example_en": "We closed the deal on Friday.",
+          "example_fr": "Nous avons conclu l'affaire vendredi."
+        },
+        {
+          "term": "proposal",
+          "pos": "noun",
+          "translation_fr": "proposition commerciale",
+          "definition_en": "A written offer that explains a solution and its price.",
+          "explanation_fr": "Très courant. La « proposal » détaille besoin, solution, prix, délais et conditions.",
+          "example_en": "Send the proposal before Monday.",
+          "example_fr": "Envoie la proposition commerciale avant lundi."
+        },
+        {
+          "term": "closing",
+          "pos": "noun",
+          "translation_fr": "conclusion (de la vente)",
+          "definition_en": "The final step of a sale, when the customer agrees to buy.",
+          "explanation_fr": "Très courant. Le « closing » est le moment de demander clairement la décision.",
+          "example_en": "The closing is the hardest part for new salespeople.",
+          "example_fr": "La conclusion est la partie la plus difficile pour les nouveaux vendeurs."
+        },
+        {
+          "term": "upsell",
+          "pos": "verb",
+          "translation_fr": "vendre une montée en gamme",
+          "definition_en": "To sell a customer a more expensive version or an extra.",
+          "explanation_fr": "Très courant. « Upsell » = proposer mieux (formule supérieure, plus grande taille).",
+          "example_en": "The waiter tried to upsell a bigger menu.",
+          "example_fr": "Le serveur a essayé de vendre un menu plus grand."
+        },
+        {
+          "term": "cross-sell",
+          "pos": "verb",
+          "translation_fr": "faire de la vente croisée",
+          "definition_en": "To sell a customer a related product.",
+          "explanation_fr": "Plus rare, mais utile. « Cross-sell » = proposer un produit complémentaire (une housse avec le téléphone).",
+          "example_en": "Cross-sell a phone case with every phone.",
+          "example_fr": "Propose une housse avec chaque téléphone vendu."
+        },
+        {
+          "term": "quota",
+          "pos": "noun",
+          "translation_fr": "objectif de vente (quota)",
+          "definition_en": "The sales target a salesperson must reach.",
+          "explanation_fr": "Très courant. Le « quota » fixe ce que chaque commercial doit vendre sur la période.",
+          "example_en": "She reached her quota in two months.",
+          "example_fr": "Elle a atteint son objectif de vente en deux mois."
+        },
+        {
+          "term": "commission",
+          "pos": "noun",
+          "translation_fr": "commission",
+          "definition_en": "Money paid to a salesperson for each sale.",
+          "explanation_fr": "Très courant. La « commission » récompense chaque vente, en plus du salaire fixe.",
+          "example_en": "Salespeople earn a 5 percent commission.",
+          "example_fr": "Les commerciaux touchent une commission de 5 pour cent."
+        },
+        {
+          "term": "purchase decision",
+          "pos": "noun",
+          "translation_fr": "décision d'achat",
+          "definition_en": "The moment a customer decides to buy.",
+          "explanation_fr": "Très courant. La « purchase decision » dépend du prix, de la confiance et du moment.",
+          "example_en": "Reviews influence the purchase decision.",
+          "example_fr": "Les avis influencent la décision d'achat."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Shall we sign the contract today",
+          "fr": "Signons-nous le contrat aujourd'hui"
+        },
+        {
+          "en": "What would make you say yes",
+          "fr": "Qu'est-ce qui vous ferait dire oui"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Hesitating client",
+          "lines": [
+            {
+              "speaker": "Client",
+              "text": "Your proposal is interesting. I need to think about it."
+            }
+          ],
+          "options": [
+            "Of course. What is the main question you still have? If I can answer it now, we can move forward.",
+            "OK, bye.",
+            "Sign now or the price doubles."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "Identifier l'objection cachée aide à conclure, sans pression agressive."
+        }
+      ]
+    },
+    {
+      "title_en": "Partnerships",
+      "terms": [
+        {
+          "term": "partnership",
+          "pos": "noun",
+          "translation_fr": "partenariat",
+          "definition_en": "A business relationship where two organisations work together.",
+          "explanation_fr": "Très courant. Le « partnership » associe deux structures pour un objectif commun.",
+          "example_en": "The partnership with the bank brings us new clients.",
+          "example_fr": "Le partenariat avec la banque nous apporte de nouveaux clients."
+        },
+        {
+          "term": "business development",
+          "pos": "noun",
+          "translation_fr": "développement commercial",
+          "definition_en": "Finding new markets, partners and opportunities for growth.",
+          "explanation_fr": "Très courant. Le « business development » (« bizdev ») cherche les relais de croissance à long terme.",
+          "example_en": "She leads business development in West Africa.",
+          "example_fr": "Elle dirige le développement commercial en Afrique de l'Ouest."
+        },
+        {
+          "term": "collaboration",
+          "pos": "noun",
+          "translation_fr": "collaboration",
+          "definition_en": "Working together on a project.",
+          "explanation_fr": "Très courant. La « collaboration » est plus ponctuelle et souple qu'un partenariat formel.",
+          "example_en": "This collaboration with a local artist was a success.",
+          "example_fr": "Cette collaboration avec un artiste local a été un succès."
+        },
+        {
+          "term": "affiliate",
+          "pos": "noun",
+          "translation_fr": "affilié (partenaire apporteur d'affaires)",
+          "definition_en": "A partner who earns a commission for sending you customers.",
+          "explanation_fr": "Très courant. L'« affiliate » touche une commission sur chaque client qu'il apporte.",
+          "example_en": "Each affiliate gets 10 percent of the sale.",
+          "example_fr": "Chaque affilié reçoit 10 pour cent de la vente."
+        },
+        {
+          "term": "joint venture",
+          "pos": "noun",
+          "translation_fr": "coentreprise",
+          "definition_en": "A new business created and owned by two companies together.",
+          "explanation_fr": "Plus rare, mais utile. La « joint venture » est une société commune : risques et profits partagés.",
+          "example_en": "They created a joint venture to build the hotel.",
+          "example_fr": "Ils ont créé une coentreprise pour construire l'hôtel."
+        },
+        {
+          "term": "co-branding",
+          "pos": "noun",
+          "translation_fr": "co-marquage (co-branding)",
+          "definition_en": "Two brands appearing together on one product or campaign.",
+          "explanation_fr": "Plus rare, mais utile. Le « co-branding » associe deux marques pour profiter de la notoriété de chacune.",
+          "example_en": "The co-branding with a famous singer boosted sales.",
+          "example_fr": "Le co-marquage avec un chanteur célèbre a dopé les ventes."
+        },
+        {
+          "term": "trade fair",
+          "pos": "noun",
+          "translation_fr": "salon professionnel",
+          "definition_en": "An event where companies show their products to buyers.",
+          "explanation_fr": "Très courant. La « trade fair » (salon) concentre clients et partenaires en quelques jours.",
+          "example_en": "We met our distributor at a trade fair in Accra.",
+          "example_fr": "Nous avons rencontré notre distributeur à un salon professionnel à Accra."
+        },
+        {
+          "term": "revenue sharing",
+          "pos": "noun",
+          "translation_fr": "partage des revenus",
+          "definition_en": "An agreement to split the income from a project between partners.",
+          "explanation_fr": "Plus rare, mais utile. Le « revenue sharing » fixe comment les recettes sont réparties entre partenaires.",
+          "example_en": "We agreed on 60-40 revenue sharing.",
+          "example_fr": "Nous avons convenu d'un partage des revenus à 60-40."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Let's work together on this project",
+          "fr": "Travaillons ensemble sur ce projet"
+        },
+        {
+          "en": "Both sides must win",
+          "fr": "Les deux parties doivent y gagner"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Partnership meeting",
+          "lines": [
+            {
+              "speaker": "Partner",
+              "text": "We have the customers, you have the product. How do we share the money?"
+            }
+          ],
+          "options": [
+            "I suggest revenue sharing: 70 percent for us, 30 for you, reviewed after six months.",
+            "We keep everything.",
+            "Let's decide later, after the launch."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "Une proposition chiffrée, avec une clause de révision, pose une base claire à la négociation."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,323 @@
+{
+  "level": "B2",
+  "title_en": "Commercial contracts",
+  "title_fr": "Contrats commerciaux",
+  "lessons": [
+    {
+      "title_en": "Key clauses",
+      "terms": [
+        {
+          "term": "indemnity",
+          "pos": "noun",
+          "translation_fr": "clause d'indemnisation (garantie)",
+          "definition_en": "A promise to cover another party's losses in certain situations.",
+          "explanation_fr": "Très courant. L'« indemnity » transfère un risque : « je t'indemniserai si un tiers te réclame quelque chose ».",
+          "example_en": "The supplier gave an indemnity against third-party claims.",
+          "example_fr": "Le fournisseur a accordé une garantie contre les réclamations de tiers."
+        },
+        {
+          "term": "limitation of liability",
+          "pos": "noun",
+          "translation_fr": "limitation de responsabilité",
+          "definition_en": "A clause that caps how much a party must pay if things go wrong.",
+          "explanation_fr": "Très courant. La « limitation of liability » plafonne l'indemnisation, souvent au montant du contrat.",
+          "example_en": "The limitation of liability is set at the contract price.",
+          "example_fr": "La limitation de responsabilité est fixée au prix du contrat."
+        },
+        {
+          "term": "governing law",
+          "pos": "noun",
+          "translation_fr": "droit applicable",
+          "definition_en": "The law that applies to a contract.",
+          "explanation_fr": "Très courant. La « governing law » choisit le droit qui régira le contrat (ex. droit OHADA, droit anglais).",
+          "example_en": "The governing law is Togolese law.",
+          "example_fr": "Le droit applicable est le droit togolais."
+        },
+        {
+          "term": "confidentiality agreement",
+          "pos": "noun",
+          "translation_fr": "accord de confidentialité",
+          "definition_en": "A contract that forbids sharing secret information.",
+          "explanation_fr": "Très courant. Le « confidentiality agreement » (NDA) se signe avant de partager des informations sensibles.",
+          "example_en": "Sign the confidentiality agreement before the meeting.",
+          "example_fr": "Signe l'accord de confidentialité avant la réunion.",
+          "accept": ["NDA", "non-disclosure agreement"]
+        },
+        {
+          "term": "non-compete clause",
+          "pos": "noun",
+          "translation_fr": "clause de non-concurrence",
+          "definition_en": "A clause that stops someone from competing after a contract ends.",
+          "explanation_fr": "Très courant. La « non-compete clause » doit être limitée dans le temps, l'espace et l'activité.",
+          "example_en": "The non-compete clause lasts one year.",
+          "example_fr": "La clause de non-concurrence dure un an."
+        },
+        {
+          "term": "exclusivity",
+          "pos": "noun",
+          "translation_fr": "exclusivité",
+          "definition_en": "The right to be the only one to sell or supply something.",
+          "explanation_fr": "Très courant. L'« exclusivity » : le distributeur est le seul autorisé sur un territoire.",
+          "example_en": "We have exclusivity for Togo and Benin.",
+          "example_fr": "Nous avons l'exclusivité pour le Togo et le Bénin."
+        },
+        {
+          "term": "severability",
+          "pos": "noun",
+          "translation_fr": "divisibilité (clause de sauvegarde)",
+          "definition_en": "A clause saying that if one part of a contract is invalid, the rest still applies.",
+          "explanation_fr": "Plus rare, mais utile. La « severability » évite qu'une clause nulle fasse tomber tout le contrat.",
+          "example_en": "The severability clause saved the rest of the contract.",
+          "example_fr": "La clause de divisibilité a sauvé le reste du contrat."
+        },
+        {
+          "term": "entire agreement clause",
+          "pos": "noun",
+          "translation_fr": "clause d'intégralité",
+          "definition_en": "A clause saying the written contract replaces all earlier promises.",
+          "explanation_fr": "Plus rare, mais utile. L'« entire agreement clause » exclut les promesses orales ou antérieures non écrites.",
+          "example_en": "Because of the entire agreement clause, the oral promise had no value.",
+          "example_fr": "À cause de la clause d'intégralité, la promesse orale n'avait aucune valeur."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Every clause has a purpose",
+          "fr": "Chaque clause a une raison d'être"
+        },
+        {
+          "en": "Read the liability section twice",
+          "fr": "Lis deux fois la partie sur la responsabilité"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Negotiation",
+          "lines": [
+            {
+              "speaker": "Client lawyer",
+              "text": "Your draft has unlimited liability for my client. We can't sign that."
+            }
+          ],
+          "options": [
+            "We could accept a limitation of liability equal to the contract price, except for fraud and confidentiality breaches.",
+            "Then don't sign anything.",
+            "Remove all clauses."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "Proposer un plafond avec exceptions classiques est une contre-proposition équilibrée."
+        }
+      ]
+    },
+    {
+      "title_en": "Before signing",
+      "terms": [
+        {
+          "term": "letter of intent",
+          "pos": "noun",
+          "translation_fr": "lettre d'intention",
+          "definition_en": "A document showing a party's intention to make a deal.",
+          "explanation_fr": "Très courant. La « letter of intent » n'engage généralement pas à conclure, sauf clauses spécifiques.",
+          "example_en": "The investor sent a letter of intent.",
+          "example_fr": "L'investisseur a envoyé une lettre d'intention."
+        },
+        {
+          "term": "memorandum of understanding",
+          "pos": "noun",
+          "translation_fr": "protocole d'accord",
+          "definition_en": "A document recording the main points agreed between parties.",
+          "explanation_fr": "Très courant. Le « memorandum of understanding » (MoU) fixe un cadre de coopération, souvent non contraignant.",
+          "example_en": "The two ministries signed a memorandum of understanding.",
+          "example_fr": "Les deux ministères ont signé un protocole d'accord."
+        },
+        {
+          "term": "term sheet",
+          "pos": "noun",
+          "translation_fr": "lettre d'offre (term sheet)",
+          "definition_en": "A short document listing the key terms of a proposed deal.",
+          "explanation_fr": "Plus rare, mais utile. Le « term sheet » résume prix, conditions, calendrier avant la rédaction du contrat complet.",
+          "example_en": "The startup received a term sheet from a fund.",
+          "example_fr": "La startup a reçu un term sheet d'un fonds."
+        },
+        {
+          "term": "due diligence",
+          "pos": "noun",
+          "translation_fr": "audit préalable (due diligence)",
+          "definition_en": "A careful investigation before a deal, especially of risks.",
+          "explanation_fr": "Très courant. La « due diligence » vérifie comptes, contrats, litiges, titres de propriété…",
+          "example_en": "Due diligence revealed a hidden tax debt.",
+          "example_fr": "L'audit préalable a révélé une dette fiscale cachée."
+        },
+        {
+          "term": "condition precedent",
+          "pos": "noun",
+          "translation_fr": "condition suspensive",
+          "definition_en": "A condition that must be met before a contract takes effect.",
+          "explanation_fr": "Plus rare, mais utile. La « condition precedent » : le contrat ne s'applique que si, par ex., le prêt est obtenu.",
+          "example_en": "Bank approval is a condition precedent.",
+          "example_fr": "L'accord de la banque est une condition suspensive."
+        },
+        {
+          "term": "escrow",
+          "pos": "noun",
+          "translation_fr": "séquestre (compte séquestre)",
+          "definition_en": "Money held by a neutral third party until conditions are met.",
+          "explanation_fr": "Plus rare, mais utile. L'« escrow » protège acheteur et vendeur : l'argent est libéré quand les conditions sont remplies.",
+          "example_en": "The money stays in escrow until delivery.",
+          "example_fr": "L'argent reste sous séquestre jusqu'à la livraison."
+        },
+        {
+          "term": "assignment",
+          "pos": "noun",
+          "translation_fr": "cession (d'un contrat ou d'une créance)",
+          "definition_en": "Transferring rights under a contract to another party.",
+          "explanation_fr": "Plus rare, mais utile. L'« assignment » peut être interdite ou soumise à accord dans le contrat.",
+          "example_en": "Assignment of the contract requires our written consent.",
+          "example_fr": "La cession du contrat nécessite notre accord écrit."
+        },
+        {
+          "term": "representations and warranties",
+          "pos": "noun",
+          "translation_fr": "déclarations et garanties",
+          "definition_en": "Statements of fact that a party promises are true.",
+          "explanation_fr": "Plus rare, mais utile. Les « representations and warranties » engagent le vendeur sur l'exactitude des informations données.",
+          "example_en": "The seller gave representations and warranties about the accounts.",
+          "example_fr": "Le vendeur a donné des déclarations et garanties sur les comptes."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "We are still negotiating the main terms",
+          "fr": "Nous négocions encore les points principaux"
+        },
+        {
+          "en": "The deal depends on bank approval",
+          "fr": "L'accord dépend de l'approbation de la banque"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Buying a company",
+          "lines": [
+            {
+              "speaker": "CEO",
+              "text": "The price is good. Let's sign the purchase tomorrow."
+            }
+          ],
+          "options": [
+            "Let's do due diligence first and include a condition precedent on financing. Hidden debts could change the value completely.",
+            "Sign tonight, no questions.",
+            "Pay everything in cash."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "L'audit préalable et la condition suspensive réduisent les risques d'une acquisition."
+        }
+      ]
+    },
+    {
+      "title_en": "Remedies",
+      "terms": [
+        {
+          "term": "liquidated damages",
+          "pos": "noun",
+          "translation_fr": "pénalités contractuelles (dommages-intérêts forfaitaires)",
+          "definition_en": "An amount fixed in advance to be paid if a contract is broken.",
+          "explanation_fr": "Plus rare, mais utile. Les « liquidated damages » fixent par avance l'indemnité, par ex. par jour de retard.",
+          "example_en": "Liquidated damages are 1 percent per week of delay.",
+          "example_fr": "Les pénalités sont de 1 pour cent par semaine de retard."
+        },
+        {
+          "term": "penalty clause",
+          "pos": "noun",
+          "translation_fr": "clause pénale",
+          "definition_en": "A clause requiring payment of a sum if obligations are not met.",
+          "explanation_fr": "Très courant. La « penalty clause » peut être réduite par le juge si elle est excessive.",
+          "example_en": "The penalty clause was reduced by the judge.",
+          "example_fr": "La clause pénale a été réduite par le juge."
+        },
+        {
+          "term": "specific performance",
+          "pos": "noun",
+          "translation_fr": "exécution forcée en nature",
+          "definition_en": "A court order requiring a party to do what it promised.",
+          "explanation_fr": "Plus rare, mais utile. La « specific performance » : le juge ordonne l'exécution plutôt qu'une indemnité.",
+          "example_en": "The buyer asked for specific performance of the sale.",
+          "example_fr": "L'acheteur a demandé l'exécution forcée de la vente."
+        },
+        {
+          "term": "rescission",
+          "pos": "noun",
+          "translation_fr": "résolution (annulation) du contrat",
+          "definition_en": "Cancelling a contract and returning parties to their original position.",
+          "explanation_fr": "Plus rare, mais utile. La « rescission » efface le contrat : chacun restitue ce qu'il a reçu.",
+          "example_en": "Fraud allowed the rescission of the contract.",
+          "example_fr": "La fraude a permis l'annulation du contrat."
+        },
+        {
+          "term": "waiver",
+          "pos": "noun",
+          "translation_fr": "renonciation",
+          "definition_en": "Giving up a right voluntarily.",
+          "explanation_fr": "Plus rare, mais utile. Le « waiver » doit être clair ; tolérer un retard n'est pas forcément y renoncer.",
+          "example_en": "The waiver must be in writing.",
+          "example_fr": "La renonciation doit être écrite."
+        },
+        {
+          "term": "material breach",
+          "pos": "noun",
+          "translation_fr": "manquement grave (inexécution substantielle)",
+          "definition_en": "A serious failure to perform a contract.",
+          "explanation_fr": "Très courant. La « material breach » permet souvent de résilier le contrat.",
+          "example_en": "Non-payment for three months is a material breach.",
+          "example_fr": "Le non-paiement pendant trois mois est un manquement grave."
+        },
+        {
+          "term": "cure period",
+          "pos": "noun",
+          "translation_fr": "délai de régularisation",
+          "definition_en": "Time given to a party to correct a breach before termination.",
+          "explanation_fr": "Plus rare, mais utile. La « cure period » (ex. 30 jours) laisse une chance de réparer avant la rupture.",
+          "example_en": "The supplier has a 30-day cure period.",
+          "example_fr": "Le fournisseur dispose d'un délai de régularisation de 30 jours."
+        },
+        {
+          "term": "hardship clause",
+          "pos": "noun",
+          "translation_fr": "clause de sauvegarde (imprévision)",
+          "definition_en": "A clause allowing renegotiation if circumstances change dramatically.",
+          "explanation_fr": "Plus rare, mais utile. La « hardship clause » prévoit une renégociation en cas de bouleversement économique.",
+          "example_en": "The hardship clause allowed new prices after the currency crisis.",
+          "example_fr": "La clause d'imprévision a permis de nouveaux prix après la crise monétaire."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "The supplier is late again",
+          "fr": "Le fournisseur est encore en retard"
+        },
+        {
+          "en": "Give them time to fix the problem",
+          "fr": "Laisse-leur le temps de corriger le problème"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Late delivery",
+          "lines": [
+            {
+              "speaker": "Manager",
+              "text": "The builder is two months late. Let's cancel the contract today!"
+            }
+          ],
+          "options": [
+            "Let's first send a formal notice under the cure period and apply the liquidated damages. Ending it too fast could put us in breach.",
+            "Stop paying and say nothing.",
+            "Sue for one billion."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "Suivre la procédure contractuelle protège contre une rupture abusive."
+        }
+      ]
+    }
+  ]
+}

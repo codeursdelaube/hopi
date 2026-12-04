@@ -1,0 +1,322 @@
+{
+  "level": "B1",
+  "title_en": "Banking & financial markets",
+  "title_fr": "Banque et marchés financiers",
+  "lessons": [
+    {
+      "title_en": "Stock markets",
+      "terms": [
+        {
+          "term": "stock exchange",
+          "pos": "noun",
+          "translation_fr": "Bourse (des valeurs)",
+          "definition_en": "A place where shares of companies are bought and sold.",
+          "explanation_fr": "Très courant. La « stock exchange » : en Afrique de l'Ouest, la BRVM d'Abidjan sert les huit pays de l'UEMOA.",
+          "example_en": "The BRVM is the regional stock exchange of West Africa.",
+          "example_fr": "La BRVM est la Bourse régionale de l'Afrique de l'Ouest."
+        },
+        {
+          "term": "share",
+          "pos": "noun",
+          "translation_fr": "action",
+          "definition_en": "A unit of ownership in a company.",
+          "explanation_fr": "Très courant. Une « share » (US : stock) fait de toi un copropriétaire de l'entreprise.",
+          "example_en": "She bought one share of the telecom company.",
+          "example_fr": "Elle a acheté une action de l'entreprise de télécoms."
+        },
+        {
+          "term": "stock market",
+          "pos": "noun",
+          "translation_fr": "marché boursier",
+          "definition_en": "The activity of buying and selling shares in general.",
+          "explanation_fr": "Très courant. Le « stock market » désigne l'ensemble du marché des actions.",
+          "example_en": "The stock market rose after the election.",
+          "example_fr": "Le marché boursier a monté après l'élection."
+        },
+        {
+          "term": "investor",
+          "pos": "noun",
+          "translation_fr": "investisseur",
+          "definition_en": "A person or organisation that puts money into something to make a profit.",
+          "explanation_fr": "Très courant. L'« investor » place son argent en espérant un rendement.",
+          "example_en": "A foreign investor visited the new port.",
+          "example_fr": "Un investisseur étranger a visité le nouveau port."
+        },
+        {
+          "term": "bull market",
+          "pos": "noun",
+          "translation_fr": "marché haussier",
+          "definition_en": "A period when share prices rise for a long time.",
+          "explanation_fr": "Plus rare, mais utile. Le « bull market » (le taureau frappe vers le haut) : une longue période de hausse.",
+          "example_en": "In a bull market, many people want to invest.",
+          "example_fr": "Dans un marché haussier, beaucoup de gens veulent investir."
+        },
+        {
+          "term": "bear market",
+          "pos": "noun",
+          "translation_fr": "marché baissier",
+          "definition_en": "A period when share prices fall for a long time.",
+          "explanation_fr": "Plus rare, mais utile. Le « bear market » (l'ours frappe vers le bas) : une baisse durable, souvent de plus de 20 %.",
+          "example_en": "The bear market lasted two years.",
+          "example_fr": "Le marché baissier a duré deux ans."
+        },
+        {
+          "term": "broker",
+          "pos": "noun",
+          "translation_fr": "courtier (société de bourse)",
+          "definition_en": "A person or firm that buys and sells shares for clients.",
+          "explanation_fr": "Très courant. Le « broker » (SGI dans l'UEMOA) passe les ordres d'achat et de vente pour toi.",
+          "example_en": "You need a broker to buy shares on the BRVM.",
+          "example_fr": "Il faut un courtier pour acheter des actions sur la BRVM."
+        },
+        {
+          "term": "IPO",
+          "pos": "noun",
+          "translation_fr": "introduction en Bourse",
+          "definition_en": "Initial Public Offering: when a company sells its shares to the public for the first time.",
+          "explanation_fr": "Très courant. L'« IPO » permet à une entreprise de lever des fonds en entrant en Bourse.",
+          "example_en": "The bank's IPO raised 50 billion francs.",
+          "example_fr": "L'introduction en Bourse de la banque a levé 50 milliards de francs."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Share prices go up and down",
+          "fr": "Les cours des actions montent et descendent"
+        },
+        {
+          "en": "Invest only money you can lose",
+          "fr": "N'investis que l'argent que tu peux perdre"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "First investment",
+          "lines": [
+            {
+              "speaker": "Colleague",
+              "text": "I want to buy shares on the BRVM. How do I start?"
+            }
+          ],
+          "options": [
+            "Open an account with an approved broker, start with a small amount and choose companies you understand.",
+            "Put all your savings in one company tomorrow.",
+            "You cannot invest in Africa."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "Passer par un courtier agréé, commencer petit, investir dans ce qu'on comprend : trois règles de prudence."
+        }
+      ]
+    },
+    {
+      "title_en": "Investing",
+      "terms": [
+        {
+          "term": "portfolio",
+          "pos": "noun",
+          "translation_fr": "portefeuille (de placements)",
+          "definition_en": "All the investments a person or a fund owns.",
+          "explanation_fr": "Très courant. Le « portfolio » regroupe actions, obligations, immobilier… d'un investisseur.",
+          "example_en": "Her portfolio includes shares and bonds.",
+          "example_fr": "Son portefeuille comprend des actions et des obligations."
+        },
+        {
+          "term": "return",
+          "pos": "noun",
+          "translation_fr": "rendement (rentabilité)",
+          "definition_en": "The profit made on an investment.",
+          "explanation_fr": "Très courant. Le « return » est le gain d'un placement, souvent en pourcentage par an.",
+          "example_en": "The return on this fund was 7 percent last year.",
+          "example_fr": "Le rendement de ce fonds a été de 7 pour cent l'an dernier."
+        },
+        {
+          "term": "corporate bond",
+          "pos": "noun",
+          "translation_fr": "obligation d'entreprise",
+          "definition_en": "A loan to a company that pays regular interest to the investor.",
+          "explanation_fr": "Très courant. La « corporate bond » rapporte un intérêt fixe ; moins risquée qu'une action, mais pas sans risque.",
+          "example_en": "The telecom company issued a corporate bond at 6.5 percent.",
+          "example_fr": "L'entreprise de télécoms a émis une obligation à 6,5 pour cent."
+        },
+        {
+          "term": "mutual fund",
+          "pos": "noun",
+          "translation_fr": "fonds commun de placement (OPCVM)",
+          "definition_en": "A fund that pools money from many investors to buy many assets.",
+          "explanation_fr": "Très courant. Le « mutual fund » permet d'investir dans beaucoup de titres avec une petite somme.",
+          "example_en": "A mutual fund is good for small investors.",
+          "example_fr": "Un fonds commun de placement convient aux petits investisseurs."
+        },
+        {
+          "term": "asset class",
+          "pos": "noun",
+          "translation_fr": "classe d'actifs",
+          "definition_en": "A group of similar investments, such as shares, bonds or property.",
+          "explanation_fr": "Plus rare, mais utile. Les « asset classes » (actions, obligations, immobilier, liquidités) réagissent différemment aux crises.",
+          "example_en": "Property is a separate asset class.",
+          "example_fr": "L'immobilier est une classe d'actifs à part."
+        },
+        {
+          "term": "risk tolerance",
+          "pos": "noun",
+          "translation_fr": "tolérance au risque",
+          "definition_en": "How much loss an investor can accept.",
+          "explanation_fr": "Plus rare, mais utile. La « risk tolerance » dépend de l'âge, des revenus et du caractère de chacun.",
+          "example_en": "Young investors often have a higher risk tolerance.",
+          "example_fr": "Les jeunes investisseurs ont souvent une tolérance au risque plus élevée."
+        },
+        {
+          "term": "dividend",
+          "pos": "noun",
+          "translation_fr": "dividende",
+          "definition_en": "Part of a company's profit paid to shareholders.",
+          "explanation_fr": "Très courant. Le « dividend » est versé aux actionnaires, souvent une fois par an.",
+          "example_en": "The bank pays a dividend every June.",
+          "example_fr": "La banque verse un dividende chaque mois de juin."
+        },
+        {
+          "term": "diversification",
+          "pos": "noun",
+          "translation_fr": "diversification",
+          "definition_en": "Spreading money across different investments to reduce risk.",
+          "explanation_fr": "Très courant. La « diversification » : « ne pas mettre tous ses œufs dans le même panier ».",
+          "example_en": "Diversification protects you if one company fails.",
+          "example_fr": "La diversification te protège si une entreprise fait faillite."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Do not put all your eggs in one basket",
+          "fr": "Ne mets pas tous tes œufs dans le même panier"
+        },
+        {
+          "en": "Higher returns mean higher risk",
+          "fr": "Des rendements plus élevés signifient plus de risque"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Too good to be true",
+          "lines": [
+            {
+              "speaker": "Friend",
+              "text": "A man promises a return of 20 percent per month if I give him my money."
+            }
+          ],
+          "options": [
+            "That's impossible without huge risk. It is probably a scam, like a Ponzi scheme. Don't invest.",
+            "Great, give him everything.",
+            "Ask for 30 percent."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "Un rendement garanti très élevé est le signe classique d'une arnaque pyramidale."
+        }
+      ]
+    },
+    {
+      "title_en": "How banks work",
+      "terms": [
+        {
+          "term": "retail bank",
+          "pos": "noun",
+          "translation_fr": "banque de détail",
+          "definition_en": "A bank that serves individuals and small businesses.",
+          "explanation_fr": "Très courant. La « retail bank » gère comptes, cartes et prêts des particuliers.",
+          "example_en": "Most people only use a retail bank.",
+          "example_fr": "La plupart des gens n'utilisent qu'une banque de détail."
+        },
+        {
+          "term": "investment bank",
+          "pos": "noun",
+          "translation_fr": "banque d'investissement (d'affaires)",
+          "definition_en": "A bank that helps companies raise money and advises on large deals.",
+          "explanation_fr": "Très courant. L'« investment bank » organise introductions en Bourse, fusions, émissions d'obligations.",
+          "example_en": "An investment bank advised on the merger.",
+          "example_fr": "Une banque d'affaires a conseillé la fusion."
+        },
+        {
+          "term": "banking sector",
+          "pos": "noun",
+          "translation_fr": "secteur bancaire",
+          "definition_en": "All the banks of a country or region.",
+          "explanation_fr": "Très courant. Le « banking sector » est surveillé de près : sa santé conditionne toute l'économie.",
+          "example_en": "The banking sector is well capitalised.",
+          "example_fr": "Le secteur bancaire est bien capitalisé."
+        },
+        {
+          "term": "reserve requirement",
+          "pos": "noun",
+          "translation_fr": "réserves obligatoires",
+          "definition_en": "The share of deposits a bank must keep at the central bank.",
+          "explanation_fr": "Plus rare, mais utile. La « reserve requirement » limite le crédit : la BCEAO peut la modifier pour freiner ou relancer.",
+          "example_en": "The central bank lowered the reserve requirement.",
+          "example_fr": "La banque centrale a abaissé le taux des réserves obligatoires."
+        },
+        {
+          "term": "bank run",
+          "pos": "noun",
+          "translation_fr": "panique bancaire (ruée sur les guichets)",
+          "definition_en": "When many customers withdraw their money at the same time out of fear.",
+          "explanation_fr": "Plus rare, mais utile. La « bank run » peut faire tomber une banque saine : aucune banque n'a tout l'argent en caisse.",
+          "example_en": "Rumours on WhatsApp caused a bank run.",
+          "example_fr": "Des rumeurs sur WhatsApp ont provoqué une ruée sur les guichets."
+        },
+        {
+          "term": "deposit insurance",
+          "pos": "noun",
+          "translation_fr": "garantie des dépôts",
+          "definition_en": "A system that protects savers' money if a bank fails.",
+          "explanation_fr": "Plus rare, mais utile. La « deposit insurance » rembourse les épargnants jusqu'à un plafond en cas de faillite bancaire.",
+          "example_en": "Deposit insurance protects small savers.",
+          "example_fr": "La garantie des dépôts protège les petits épargnants."
+        },
+        {
+          "term": "liquidity",
+          "pos": "noun",
+          "translation_fr": "liquidité",
+          "definition_en": "How easily something can be turned into cash; or the cash available.",
+          "explanation_fr": "Très courant. La « liquidity » d'une banque est sa capacité à payer ses clients à tout moment.",
+          "example_en": "The bank has enough liquidity to pay its customers.",
+          "example_fr": "La banque a assez de liquidités pour payer ses clients."
+        },
+        {
+          "term": "spread",
+          "pos": "noun",
+          "translation_fr": "marge (écart de taux)",
+          "definition_en": "The difference between the interest a bank charges and the interest it pays.",
+          "explanation_fr": "Plus rare, mais utile. Le « spread » est la marge de la banque : taux des prêts moins taux de l'épargne.",
+          "example_en": "The spread between loans and deposits is large.",
+          "example_fr": "L'écart entre les taux des prêts et ceux des dépôts est important."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Banks lend our savings to others",
+          "fr": "Les banques prêtent notre épargne à d'autres"
+        },
+        {
+          "en": "The money is safe in the bank",
+          "fr": "L'argent est en sécurité à la banque"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Rumour",
+          "lines": [
+            {
+              "speaker": "Neighbour",
+              "text": "People say the bank will close tomorrow. Everyone is going to take their money out!"
+            }
+          ],
+          "options": [
+            "Wait. Check the official news first. A bank run caused by rumours can harm a healthy bank, and your deposits have a guarantee.",
+            "Run and take everything now.",
+            "Banks never close."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "Vérifier les sources officielles avant d'agir : une panique fondée sur une rumeur peut provoquer la crise qu'elle redoute."
+        }
+      ]
+    }
+  ]
+}

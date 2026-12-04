@@ -1,0 +1,322 @@
+{
+  "level": "A2",
+  "title_en": "Social media basics",
+  "title_fr": "Les bases des réseaux sociaux",
+  "lessons": [
+    {
+      "title_en": "Your profile",
+      "terms": [
+        {
+          "term": "profile",
+          "pos": "noun",
+          "translation_fr": "profil",
+          "definition_en": "Your personal page on a social network.",
+          "explanation_fr": "Très courant. Le « profile » présente une personne ou une entreprise : photo, description, publications.",
+          "example_en": "Update your profile before you apply for jobs.",
+          "example_fr": "Mets ton profil à jour avant de postuler."
+        },
+        {
+          "term": "bio",
+          "pos": "noun",
+          "translation_fr": "biographie (description)",
+          "definition_en": "A short text that describes you on your profile.",
+          "explanation_fr": "Très courant. La « bio » tient en quelques lignes : qui tu es, ce que tu fais.",
+          "example_en": "Write a short bio with your job and city.",
+          "example_fr": "Écris une courte bio avec ton métier et ta ville."
+        },
+        {
+          "term": "profile picture",
+          "pos": "noun",
+          "translation_fr": "photo de profil",
+          "definition_en": "The photo that represents you on a social network.",
+          "explanation_fr": "Très courant. La « profile picture » est souvent la première impression : choisis-la professionnelle.",
+          "example_en": "Use a clear profile picture on LinkedIn.",
+          "example_fr": "Utilise une photo de profil nette sur LinkedIn."
+        },
+        {
+          "term": "handle",
+          "pos": "noun",
+          "translation_fr": "identifiant (pseudo commençant par @)",
+          "definition_en": "Your public name on a social network, starting with @.",
+          "explanation_fr": "Plus rare, mais utile. Le « handle » (@hopi_app) permet de te mentionner. Garde le même partout.",
+          "example_en": "Our handle is the same on every platform.",
+          "example_fr": "Notre identifiant est le même sur toutes les plateformes."
+        },
+        {
+          "term": "verified account",
+          "pos": "noun",
+          "translation_fr": "compte certifié",
+          "definition_en": "An account confirmed as authentic by the platform.",
+          "explanation_fr": "Très courant. Le « verified account » porte un badge qui prouve son authenticité.",
+          "example_en": "The ministry has a verified account.",
+          "example_fr": "Le ministère a un compte certifié."
+        },
+        {
+          "term": "pinned post",
+          "pos": "noun",
+          "translation_fr": "publication épinglée",
+          "definition_en": "A post fixed at the top of a profile.",
+          "explanation_fr": "Plus rare, mais utile. Le « pinned post » reste en haut du profil : idéal pour une annonce importante.",
+          "example_en": "Our pinned post explains how to order.",
+          "example_fr": "Notre publication épinglée explique comment commander."
+        },
+        {
+          "term": "username",
+          "pos": "noun",
+          "translation_fr": "nom d'utilisateur",
+          "definition_en": "The name you use to log in or to appear on a platform.",
+          "explanation_fr": "Très courant. Le « username » identifie ton compte. Choisis-le simple et professionnel.",
+          "example_en": "Choose a username that is easy to remember.",
+          "example_fr": "Choisis un nom d'utilisateur facile à retenir."
+        },
+        {
+          "term": "privacy settings",
+          "pos": "noun",
+          "translation_fr": "paramètres de confidentialité",
+          "definition_en": "Options that control who can see your information.",
+          "explanation_fr": "Très courant. Les « privacy settings » décident qui voit tes photos, ton numéro, tes amis.",
+          "example_en": "Check your privacy settings once a year.",
+          "example_fr": "Vérifie tes paramètres de confidentialité une fois par an."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Your profile is your shop window",
+          "fr": "Ton profil est ta vitrine"
+        },
+        {
+          "en": "Keep your personal life private",
+          "fr": "Garde ta vie personnelle privée"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Job search",
+          "lines": [
+            {
+              "speaker": "Friend",
+              "text": "Recruiters look at my profile, but my picture is from a party."
+            }
+          ],
+          "options": [
+            "Change your profile picture to a clear, professional photo and update your bio.",
+            "Recruiters like party photos.",
+            "Delete all your accounts."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "« Change your profile picture to a professional photo » = « Mets une photo de profil professionnelle ». La première impression compte."
+        }
+      ]
+    },
+    {
+      "title_en": "Posting & interacting",
+      "terms": [
+        {
+          "term": "repost",
+          "pos": "verb",
+          "translation_fr": "republier (partager)",
+          "definition_en": "To share someone else's post on your own account.",
+          "explanation_fr": "Très courant. « Repost » = republier le contenu d'un autre, en le citant.",
+          "example_en": "Please repost our job offer.",
+          "example_fr": "Merci de republier notre offre d'emploi."
+        },
+        {
+          "term": "mention",
+          "pos": "verb",
+          "translation_fr": "mentionner (identifier)",
+          "definition_en": "To name an account in a post using @, so they are notified.",
+          "explanation_fr": "Très courant. « Mention » = citer un compte avec @ pour qu'il soit prévenu.",
+          "example_en": "Mention the partner in your post.",
+          "example_fr": "Mentionne le partenaire dans ta publication."
+        },
+        {
+          "term": "notification",
+          "pos": "noun",
+          "translation_fr": "notification",
+          "definition_en": "An alert that tells you about new activity.",
+          "explanation_fr": "Très courant. Une « notification » te prévient d'un message, d'une mention, d'une réaction.",
+          "example_en": "Turn off each notification sound during meetings.",
+          "example_fr": "Coupe le son de chaque notification pendant les réunions."
+        },
+        {
+          "term": "feed",
+          "pos": "noun",
+          "translation_fr": "fil d'actualité",
+          "definition_en": "The list of new posts you see on a social network.",
+          "explanation_fr": "Très courant. Le « feed » est le fil d'actualité, trié par l'algorithme.",
+          "example_en": "Our post appeared at the top of the feed.",
+          "example_fr": "Notre publication est apparue en haut du fil d'actualité."
+        },
+        {
+          "term": "reaction",
+          "pos": "noun",
+          "translation_fr": "réaction",
+          "definition_en": "A quick response to a post, such as a like or a heart.",
+          "explanation_fr": "Très courant. Les « reactions » (j'aime, cœur, bravo…) mesurent l'intérêt suscité.",
+          "example_en": "The first reaction came after one minute.",
+          "example_fr": "La première réaction est arrivée au bout d'une minute."
+        },
+        {
+          "term": "reel",
+          "pos": "noun",
+          "translation_fr": "vidéo courte (reel)",
+          "definition_en": "A short vertical video on Instagram or Facebook.",
+          "explanation_fr": "Très courant. Les « reels » (comme les vidéos TikTok) touchent souvent plus de monde que les photos.",
+          "example_en": "Our reel about the new product went viral.",
+          "example_fr": "Notre vidéo courte sur le nouveau produit est devenue virale."
+        },
+        {
+          "term": "emoji",
+          "pos": "noun",
+          "translation_fr": "émoji",
+          "definition_en": "A small picture used in messages to show an emotion or an idea.",
+          "explanation_fr": "Très courant. L'« emoji » rend un message plus chaleureux, mais à doser selon le contexte professionnel.",
+          "example_en": "One emoji is enough in a professional post.",
+          "example_fr": "Un seul émoji suffit dans une publication professionnelle."
+        },
+        {
+          "term": "poll",
+          "pos": "noun",
+          "translation_fr": "sondage",
+          "definition_en": "A quick question where followers vote for an answer.",
+          "explanation_fr": "Très courant. Le « poll » fait participer l'audience et donne des idées.",
+          "example_en": "We asked our followers in a poll.",
+          "example_fr": "Nous avons interrogé nos abonnés dans un sondage."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Thank you for sharing our post",
+          "fr": "Merci d'avoir partagé notre publication"
+        },
+        {
+          "en": "Reply to comments within one day",
+          "fr": "Réponds aux commentaires dans la journée"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Community question",
+          "lines": [
+            {
+              "speaker": "Manager",
+              "text": "We don't know which new flavour customers want."
+            }
+          ],
+          "options": [
+            "Let's post a poll in our stories and let our followers vote.",
+            "Let's guess.",
+            "Let's ask only the director."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "« Let's post a poll » = « Publions un sondage ». Simple, gratuit, et ça engage la communauté."
+        }
+      ]
+    },
+    {
+      "title_en": "Staying safe and respectful online",
+      "terms": [
+        {
+          "term": "algorithm",
+          "pos": "noun",
+          "translation_fr": "algorithme",
+          "definition_en": "The automatic system that decides which posts people see.",
+          "explanation_fr": "Très courant. L'« algorithm » favorise les contenus qui suscitent des réactions rapides.",
+          "example_en": "The algorithm shows videos more than links.",
+          "example_fr": "L'algorithme montre plus les vidéos que les liens."
+        },
+        {
+          "term": "fake account",
+          "pos": "noun",
+          "translation_fr": "faux compte",
+          "definition_en": "An account that pretends to be someone else or a real person.",
+          "explanation_fr": "Très courant. Le « fake account » usurpe une identité, souvent pour arnaquer.",
+          "example_en": "Someone created a fake account with our logo.",
+          "example_fr": "Quelqu'un a créé un faux compte avec notre logo."
+        },
+        {
+          "term": "block",
+          "pos": "verb",
+          "translation_fr": "bloquer",
+          "definition_en": "To stop an account from seeing or contacting you.",
+          "explanation_fr": "Très courant. « Block » = bloquer un compte pour qu'il ne puisse plus te contacter.",
+          "example_en": "Block anyone who insults your team.",
+          "example_fr": "Bloque toute personne qui insulte ton équipe."
+        },
+        {
+          "term": "report",
+          "pos": "verb",
+          "translation_fr": "signaler",
+          "definition_en": "To tell the platform that a post or an account breaks the rules.",
+          "explanation_fr": "Très courant. « Report » = signaler un contenu ou un compte à la plateforme.",
+          "example_en": "Report the fake page to Facebook.",
+          "example_fr": "Signale la fausse page à Facebook."
+        },
+        {
+          "term": "digital footprint",
+          "pos": "noun",
+          "translation_fr": "empreinte numérique",
+          "definition_en": "All the information about you that exists online.",
+          "explanation_fr": "Plus rare, mais utile. La « digital footprint » est durable : les recruteurs la consultent.",
+          "example_en": "Your digital footprint follows you for years.",
+          "example_fr": "Ton empreinte numérique te suit pendant des années."
+        },
+        {
+          "term": "netiquette",
+          "pos": "noun",
+          "translation_fr": "nétiquette",
+          "definition_en": "The rules of good behaviour on the internet.",
+          "explanation_fr": "Plus rare, mais utile. La « netiquette » : pas de majuscules (on crie), politesse, respect de la vie privée.",
+          "example_en": "Writing in capital letters breaks netiquette.",
+          "example_fr": "Écrire en majuscules est contraire à la nétiquette."
+        },
+        {
+          "term": "troll",
+          "pos": "noun",
+          "translation_fr": "troll (provocateur)",
+          "definition_en": "A person who posts insulting or provocative messages to upset people.",
+          "explanation_fr": "Très courant. Le « troll » cherche la réaction. Conseil : « Don't feed the troll » (ne pas lui répondre).",
+          "example_en": "Don't answer the troll, just hide the comment.",
+          "example_fr": "Ne réponds pas au troll, masque simplement le commentaire."
+        },
+        {
+          "term": "cyberbullying",
+          "pos": "noun",
+          "translation_fr": "cyberharcèlement",
+          "definition_en": "Repeated harassment of someone online.",
+          "explanation_fr": "Très courant. Le « cyberbullying » est puni par la loi dans de nombreux pays : signale et conserve les preuves.",
+          "example_en": "Cyberbullying can destroy a young person's life.",
+          "example_fr": "Le cyberharcèlement peut détruire la vie d'un jeune."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Think before you post",
+          "fr": "Réfléchis avant de publier"
+        },
+        {
+          "en": "Never share your password online",
+          "fr": "Ne partage jamais ton mot de passe en ligne"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Insulting comment",
+          "lines": [
+            {
+              "speaker": "Colleague",
+              "text": "Someone writes rude comments under all our posts. Should we answer him?"
+            }
+          ],
+          "options": [
+            "No, don't feed the troll. Let's hide his comments and report the account if it continues.",
+            "Yes, insult him back.",
+            "Let's delete our page."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "« Don't feed the troll » = « Ne nourris pas le troll ». Répondre l'encourage ; masquer et signaler le neutralise."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,322 @@
+{
+  "level": "B1",
+  "title_en": "Command line & servers",
+  "title_fr": "Ligne de commande et serveurs",
+  "lessons": [
+    {
+      "title_en": "Terminal basics",
+      "terms": [
+        {
+          "term": "command line",
+          "pos": "noun",
+          "translation_fr": "ligne de commande",
+          "definition_en": "A text interface where you type commands to control a computer.",
+          "explanation_fr": "Très courant. La « command line » permet de piloter l'ordinateur en tapant des commandes.",
+          "example_en": "Developers use the command line every day.",
+          "example_fr": "Les développeurs utilisent la ligne de commande tous les jours."
+        },
+        {
+          "term": "terminal",
+          "pos": "noun",
+          "translation_fr": "terminal",
+          "definition_en": "The program where you type commands.",
+          "explanation_fr": "Très courant. Le « terminal » est la fenêtre où l'on tape les commandes.",
+          "example_en": "Open a terminal and type git status.",
+          "example_fr": "Ouvre un terminal et tape git status."
+        },
+        {
+          "term": "directory",
+          "pos": "noun",
+          "translation_fr": "répertoire (dossier)",
+          "definition_en": "Another word for folder, used on the command line.",
+          "explanation_fr": "Très courant. « Directory » = dossier. « cd » signifie « change directory ».",
+          "example_en": "Go to the project directory with cd.",
+          "example_fr": "Va dans le répertoire du projet avec cd."
+        },
+        {
+          "term": "path",
+          "pos": "noun",
+          "translation_fr": "chemin (d'accès)",
+          "definition_en": "The location of a file, such as /home/user/report.pdf.",
+          "explanation_fr": "Très courant. Le « path » indique où se trouve un fichier. Absolu (depuis la racine) ou relatif.",
+          "example_en": "The path to the file is wrong.",
+          "example_fr": "Le chemin vers le fichier est faux."
+        },
+        {
+          "term": "shell",
+          "pos": "noun",
+          "translation_fr": "shell (interpréteur de commandes)",
+          "definition_en": "The program that reads and runs your commands, such as Bash or PowerShell.",
+          "explanation_fr": "Très courant. Le « shell » interprète les commandes : Bash, Zsh, PowerShell.",
+          "example_en": "This script runs in the Bash shell.",
+          "example_fr": "Ce script s'exécute dans le shell Bash."
+        },
+        {
+          "term": "flag",
+          "pos": "noun",
+          "translation_fr": "option (drapeau)",
+          "definition_en": "An option added to a command to change its behaviour, such as -r or --help.",
+          "explanation_fr": "Plus rare, mais utile. Un « flag » modifie une commande : rm -r, ls -l, git --version.",
+          "example_en": "Add the help flag to see all the options.",
+          "example_fr": "Ajoute l'option help pour voir toutes les possibilités."
+        },
+        {
+          "term": "pipe",
+          "pos": "noun",
+          "translation_fr": "tube (pipe)",
+          "definition_en": "The vertical bar symbol that sends the result of one command to another.",
+          "explanation_fr": "Plus rare, mais utile. Le « pipe » (la barre verticale) enchaîne les commandes : la sortie de l'une devient l'entrée de l'autre.",
+          "example_en": "Use a pipe to count the lines.",
+          "example_fr": "Utilise un tube pour compter les lignes."
+        },
+        {
+          "term": "wildcard",
+          "pos": "noun",
+          "translation_fr": "caractère générique (joker)",
+          "definition_en": "A symbol like * that matches many file names.",
+          "explanation_fr": "Plus rare, mais utile. Le « wildcard » * remplace n'importe quels caractères : *.pdf = tous les PDF.",
+          "example_en": "The wildcard selects all the PDF files.",
+          "example_fr": "Le caractère générique sélectionne tous les fichiers PDF."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Type the command and press Enter",
+          "fr": "Tape la commande et appuie sur Entrée"
+        },
+        {
+          "en": "Go back to the previous directory",
+          "fr": "Retourne au répertoire précédent"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Learning the terminal",
+          "lines": [
+            {
+              "speaker": "Intern",
+              "text": "I don't remember the options of this command."
+            }
+          ],
+          "options": [
+            "Add the help flag to the command. It shows all the options.",
+            "Restart the computer.",
+            "Guess the options."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "« Add the help flag » = « Ajoute l'option --help ». Presque toutes les commandes affichent ainsi leur mode d'emploi."
+        }
+      ]
+    },
+    {
+      "title_en": "Linux administration",
+      "terms": [
+        {
+          "term": "Linux",
+          "pos": "noun",
+          "translation_fr": "Linux",
+          "definition_en": "A free operating system used on most servers in the world.",
+          "explanation_fr": "Très courant. « Linux » fait tourner l'immense majorité des serveurs et Android.",
+          "example_en": "Our servers run on Linux.",
+          "example_fr": "Nos serveurs tournent sous Linux."
+        },
+        {
+          "term": "root user",
+          "pos": "noun",
+          "translation_fr": "utilisateur root (superutilisateur)",
+          "definition_en": "The account with total control over a Linux system.",
+          "explanation_fr": "Très courant. Le « root user » peut tout faire, y compris tout casser : on l'utilise avec prudence.",
+          "example_en": "Never work as the root user every day.",
+          "example_fr": "Ne travaille jamais en utilisateur root au quotidien."
+        },
+        {
+          "term": "sudo",
+          "pos": "noun",
+          "translation_fr": "sudo",
+          "definition_en": "A command that runs another command with administrator rights.",
+          "explanation_fr": "Très courant. « sudo » donne temporairement les droits d'administrateur.",
+          "example_en": "Use sudo to install the package.",
+          "example_fr": "Utilise sudo pour installer le paquet."
+        },
+        {
+          "term": "process",
+          "pos": "noun",
+          "translation_fr": "processus",
+          "definition_en": "A program that is currently running.",
+          "explanation_fr": "Très courant. Un « process » est un programme en cours d'exécution, avec un numéro (PID).",
+          "example_en": "Kill the process that uses all the memory.",
+          "example_fr": "Arrête le processus qui utilise toute la mémoire."
+        },
+        {
+          "term": "distribution",
+          "pos": "noun",
+          "translation_fr": "distribution (Linux)",
+          "definition_en": "A version of Linux with its own tools, such as Ubuntu or Debian.",
+          "explanation_fr": "Plus rare, mais utile. Une « distribution » (« distro ») : Ubuntu, Debian, Fedora…",
+          "example_en": "Ubuntu is a popular distribution for servers.",
+          "example_fr": "Ubuntu est une distribution populaire pour les serveurs."
+        },
+        {
+          "term": "cron job",
+          "pos": "noun",
+          "translation_fr": "tâche planifiée (cron)",
+          "definition_en": "A task that runs automatically at a fixed time.",
+          "explanation_fr": "Plus rare, mais utile. Un « cron job » lance une tâche à heure fixe : sauvegarde de nuit, rapport du lundi…",
+          "example_en": "A cron job backs up the database every night.",
+          "example_fr": "Une tâche planifiée sauvegarde la base de données chaque nuit."
+        },
+        {
+          "term": "daemon",
+          "pos": "noun",
+          "translation_fr": "démon (service en arrière-plan)",
+          "definition_en": "A program that runs in the background without a user.",
+          "explanation_fr": "Plus rare, mais utile. Un « daemon » tourne en permanence en arrière-plan (serveur web, base de données).",
+          "example_en": "The daemon restarts automatically after a crash.",
+          "example_fr": "Le démon redémarre automatiquement après un plantage."
+        },
+        {
+          "term": "file permissions",
+          "pos": "noun",
+          "translation_fr": "droits sur les fichiers",
+          "definition_en": "The rules that say who can read, write or run a file.",
+          "explanation_fr": "Plus rare, mais utile. Les « file permissions » (lecture, écriture, exécution) protègent les fichiers. Commande : chmod.",
+          "example_en": "Check the file permissions if you get access denied.",
+          "example_fr": "Vérifie les droits sur les fichiers si l'accès est refusé."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Do not run this as root",
+          "fr": "N'exécute pas ceci en root"
+        },
+        {
+          "en": "The task runs every night at two",
+          "fr": "La tâche s'exécute chaque nuit à deux heures"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Permission problem",
+          "lines": [
+            {
+              "speaker": "Colleague",
+              "text": "The script says \"Permission denied\". Should I run everything as root?"
+            }
+          ],
+          "options": [
+            "No, let's check the file permissions first and give only the access needed.",
+            "Yes, always use root, it is easier.",
+            "Delete the script."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "« Give only the access needed » = « Donner seulement l'accès nécessaire ». Le root par facilité est une source majeure d'accidents."
+        }
+      ]
+    },
+    {
+      "title_en": "Running a server",
+      "terms": [
+        {
+          "term": "web server",
+          "pos": "noun",
+          "translation_fr": "serveur web",
+          "definition_en": "Software or a machine that sends web pages to browsers.",
+          "explanation_fr": "Très courant. Le « web server » (Nginx, Apache) répond aux demandes des navigateurs.",
+          "example_en": "Nginx is a fast web server.",
+          "example_fr": "Nginx est un serveur web rapide."
+        },
+        {
+          "term": "data center",
+          "pos": "noun",
+          "translation_fr": "centre de données",
+          "definition_en": "A building full of servers and network equipment.",
+          "explanation_fr": "Très courant. Un « data center » héberge des milliers de serveurs, avec électricité et climatisation de secours.",
+          "example_en": "Our data center is in Lomé.",
+          "example_fr": "Notre centre de données est à Lomé."
+        },
+        {
+          "term": "on-premise",
+          "pos": "adjective",
+          "translation_fr": "sur site (dans ses locaux)",
+          "definition_en": "Installed on the company's own servers, not in the cloud.",
+          "explanation_fr": "Plus rare, mais utile. « On-premise » = hébergé dans les locaux de l'entreprise, par opposition au cloud.",
+          "example_en": "The bank keeps its data on-premise.",
+          "example_fr": "La banque garde ses données sur site."
+        },
+        {
+          "term": "SSL certificate",
+          "pos": "noun",
+          "translation_fr": "certificat SSL",
+          "definition_en": "A digital certificate that enables secure HTTPS connections.",
+          "explanation_fr": "Très courant. Le « SSL certificate » affiche le cadenas dans le navigateur. Il doit être renouvelé à temps.",
+          "example_en": "The SSL certificate expires next week.",
+          "example_fr": "Le certificat SSL expire la semaine prochaine."
+        },
+        {
+          "term": "maintenance window",
+          "pos": "noun",
+          "translation_fr": "fenêtre de maintenance",
+          "definition_en": "A planned period when a system can be stopped for work.",
+          "explanation_fr": "Plus rare, mais utile. La « maintenance window » se place la nuit ou le week-end, et s'annonce aux utilisateurs.",
+          "example_en": "The maintenance window is Sunday from 2 to 4 a.m.",
+          "example_fr": "La fenêtre de maintenance est dimanche de 2 h à 4 h."
+        },
+        {
+          "term": "health check",
+          "pos": "noun",
+          "translation_fr": "contrôle de santé",
+          "definition_en": "An automatic test that checks a service is running correctly.",
+          "explanation_fr": "Plus rare, mais utile. Le « health check » interroge régulièrement le service et donne l'alerte s'il ne répond plus.",
+          "example_en": "The health check failed three times.",
+          "example_fr": "Le contrôle de santé a échoué trois fois."
+        },
+        {
+          "term": "outage",
+          "pos": "noun",
+          "translation_fr": "panne (interruption de service)",
+          "definition_en": "A period when a service is not available.",
+          "explanation_fr": "Très courant. Une « outage » est une coupure de service. On communique vite et clairement.",
+          "example_en": "The outage lasted two hours.",
+          "example_fr": "La panne a duré deux heures."
+        },
+        {
+          "term": "reverse proxy",
+          "pos": "noun",
+          "translation_fr": "proxy inverse",
+          "definition_en": "A server that receives requests and sends them to the right application server.",
+          "explanation_fr": "Plus rare, mais utile. Le « reverse proxy » (Nginx, Cloudflare) protège et répartit le trafic vers les serveurs.",
+          "example_en": "The reverse proxy handles HTTPS for all our apps.",
+          "example_fr": "Le proxy inverse gère le HTTPS de toutes nos applis."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "The site will be down for one hour",
+          "fr": "Le site sera indisponible pendant une heure"
+        },
+        {
+          "en": "Renew the certificate before Friday",
+          "fr": "Renouvelle le certificat avant vendredi"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Planned work",
+          "lines": [
+            {
+              "speaker": "Manager",
+              "text": "We must update the server. When is the best time?"
+            }
+          ],
+          "options": [
+            "Let's plan a maintenance window on Sunday night and inform users in advance.",
+            "Right now, during peak hours.",
+            "Without telling anyone."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "« Plan a maintenance window and inform users » = « Planifier une fenêtre de maintenance et prévenir les utilisateurs ». Moins de trafic, moins de surprise."
+        }
+      ]
+    }
+  ]
+}

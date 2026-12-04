@@ -1,0 +1,322 @@
+{
+  "level": "A2",
+  "title_en": "Markets & everyday choices",
+  "title_fr": "Marchés et choix du quotidien",
+  "lessons": [
+    {
+      "title_en": "At the market",
+      "terms": [
+        {
+          "term": "market stall",
+          "pos": "noun",
+          "translation_fr": "étal (stand de marché)",
+          "definition_en": "A table or small stand where goods are sold in a market.",
+          "explanation_fr": "Très courant. Le « market stall » est l'étal du vendeur au marché.",
+          "example_en": "She sells tomatoes at a market stall.",
+          "example_fr": "Elle vend des tomates sur un étal au marché."
+        },
+        {
+          "term": "vendor",
+          "pos": "noun",
+          "translation_fr": "vendeur (marchand)",
+          "definition_en": "A person who sells things, often in the street or a market.",
+          "explanation_fr": "Très courant. Le « vendor » vend des produits ; « street vendor » = vendeur ambulant.",
+          "example_en": "The vendor gave me a good price.",
+          "example_fr": "Le vendeur m'a fait un bon prix."
+        },
+        {
+          "term": "price tag",
+          "pos": "noun",
+          "translation_fr": "étiquette de prix",
+          "definition_en": "A small label that shows the price of an item.",
+          "explanation_fr": "Très courant. Le « price tag » affiche le prix. Sans étiquette, on négocie souvent.",
+          "example_en": "There is no price tag on this bag.",
+          "example_fr": "Il n'y a pas d'étiquette de prix sur ce sac."
+        },
+        {
+          "term": "fixed price",
+          "pos": "noun",
+          "translation_fr": "prix fixe",
+          "definition_en": "A price that cannot be negotiated.",
+          "explanation_fr": "Très courant. Le « fixed price » ne se discute pas, comme au supermarché.",
+          "example_en": "Supermarkets sell at a fixed price.",
+          "example_fr": "Les supermarchés vendent à prix fixe."
+        },
+        {
+          "term": "second-hand",
+          "pos": "adjective",
+          "translation_fr": "d'occasion",
+          "definition_en": "Already used by someone before.",
+          "explanation_fr": "Très courant. « Second-hand » = d'occasion. Les vêtements d'occasion sont un grand marché en Afrique de l'Ouest.",
+          "example_en": "He bought a second-hand phone.",
+          "example_fr": "Il a acheté un téléphone d'occasion."
+        },
+        {
+          "term": "bulk buying",
+          "pos": "noun",
+          "translation_fr": "achat en gros (en grande quantité)",
+          "definition_en": "Buying large quantities to get a lower price per unit.",
+          "explanation_fr": "Plus rare, mais utile. Le « bulk buying » réduit le prix unitaire : un sac de riz plutôt que des kilos un par un.",
+          "example_en": "Bulk buying saves money for big families.",
+          "example_fr": "L'achat en gros fait économiser de l'argent aux grandes familles."
+        },
+        {
+          "term": "haggle",
+          "pos": "verb",
+          "translation_fr": "marchander",
+          "definition_en": "To argue about the price before buying.",
+          "explanation_fr": "Très courant. « Haggle » = marchander, une pratique normale sur beaucoup de marchés.",
+          "example_en": "Tourists often don't know how to haggle.",
+          "example_fr": "Les touristes ne savent souvent pas marchander."
+        },
+        {
+          "term": "open-air market",
+          "pos": "noun",
+          "translation_fr": "marché en plein air",
+          "definition_en": "A market held outside, with many sellers.",
+          "explanation_fr": "Très courant. L'« open-air market » (comme le grand marché de Lomé) est un lieu central de l'économie.",
+          "example_en": "The open-air market opens at six in the morning.",
+          "example_fr": "Le marché en plein air ouvre à six heures du matin."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "How much is this",
+          "fr": "Combien ça coûte"
+        },
+        {
+          "en": "Can you lower the price a little",
+          "fr": "Pouvez-vous baisser un peu le prix"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "At the market",
+          "lines": [
+            {
+              "speaker": "Vendor",
+              "text": "This fabric is 10,000 francs."
+            }
+          ],
+          "options": [
+            "That's a bit expensive. Can you do 8,000 if I take two?",
+            "OK, here are 20,000 francs.",
+            "I don't want fabric."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "Proposer un prix et une quantité (acheter deux) : la base du marchandage."
+        }
+      ]
+    },
+    {
+      "title_en": "Needs & choices",
+      "terms": [
+        {
+          "term": "need",
+          "pos": "noun",
+          "translation_fr": "besoin",
+          "definition_en": "Something you must have to live, such as food or shelter.",
+          "explanation_fr": "Très courant. Un « need » est un besoin essentiel ; un « want » est un désir.",
+          "example_en": "Food is a need, not a luxury.",
+          "example_fr": "La nourriture est un besoin, pas un luxe."
+        },
+        {
+          "term": "want",
+          "pos": "noun",
+          "translation_fr": "désir (envie)",
+          "definition_en": "Something you would like to have but can live without.",
+          "explanation_fr": "Très courant. Le « want » est un désir : on peut vivre sans.",
+          "example_en": "A new phone is a want for most people.",
+          "example_fr": "Un nouveau téléphone est un désir pour la plupart des gens."
+        },
+        {
+          "term": "scarcity",
+          "pos": "noun",
+          "translation_fr": "rareté",
+          "definition_en": "When there is not enough of something for everyone.",
+          "explanation_fr": "Très courant. La « scarcity » est au cœur de l'économie : ressources limitées, besoins illimités.",
+          "example_en": "Scarcity of water raises its price.",
+          "example_fr": "La rareté de l'eau fait monter son prix."
+        },
+        {
+          "term": "choice",
+          "pos": "noun",
+          "translation_fr": "choix",
+          "definition_en": "The act of deciding between options.",
+          "explanation_fr": "Très courant. « Choice » : chaque choix économique implique de renoncer à autre chose.",
+          "example_en": "Every choice has a cost.",
+          "example_fr": "Chaque choix a un coût."
+        },
+        {
+          "term": "trade-off",
+          "pos": "noun",
+          "translation_fr": "arbitrage (compromis)",
+          "definition_en": "Giving up one thing to get another.",
+          "explanation_fr": "Très courant. Le « trade-off » : plus de temps de travail = moins de temps libre.",
+          "example_en": "Studying at night is a trade-off with sleep.",
+          "example_fr": "Étudier la nuit, c'est un arbitrage avec le sommeil."
+        },
+        {
+          "term": "opportunity cost",
+          "pos": "noun",
+          "translation_fr": "coût d'opportunité",
+          "definition_en": "The value of the best option you give up when you choose something.",
+          "explanation_fr": "Très courant. L'« opportunity cost » : le vrai coût d'un choix est ce à quoi on renonce.",
+          "example_en": "The opportunity cost of university is the salary you don't earn.",
+          "example_fr": "Le coût d'opportunité de l'université, c'est le salaire que tu ne gagnes pas."
+        },
+        {
+          "term": "incentive",
+          "pos": "noun",
+          "translation_fr": "incitation",
+          "definition_en": "Something that encourages people to act in a certain way.",
+          "explanation_fr": "Très courant. Un « incentive » (prime, réduction, amende) change les comportements.",
+          "example_en": "A bonus is an incentive to work harder.",
+          "example_fr": "Une prime est une incitation à travailler plus."
+        },
+        {
+          "term": "priority",
+          "pos": "noun",
+          "translation_fr": "priorité",
+          "definition_en": "Something more important than other things.",
+          "explanation_fr": "Très courant. La « priority » aide à choisir quand l'argent est limité.",
+          "example_en": "School fees are our first priority.",
+          "example_fr": "Les frais de scolarité sont notre première priorité."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Money is limited but needs are many",
+          "fr": "L'argent est limité mais les besoins sont nombreux"
+        },
+        {
+          "en": "What do we give up",
+          "fr": "À quoi renonçons-nous"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Family budget",
+          "lines": [
+            {
+              "speaker": "Brother",
+              "text": "I want to buy new shoes, but we also need to pay the electricity bill."
+            }
+          ],
+          "options": [
+            "Electricity is a need, the shoes are a want. Let's pay the bill first and save for the shoes.",
+            "Buy the shoes, electricity can wait forever.",
+            "Buy neither and cry."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "Distinguer besoin et désir aide à fixer les priorités d'un budget."
+        }
+      ]
+    },
+    {
+      "title_en": "Kinds of goods",
+      "terms": [
+        {
+          "term": "luxury good",
+          "pos": "noun",
+          "translation_fr": "bien de luxe",
+          "definition_en": "An expensive product people buy more of when they get richer.",
+          "explanation_fr": "Très courant. Le « luxury good » (bijoux, voitures haut de gamme) n'est pas nécessaire à la vie.",
+          "example_en": "A gold watch is a luxury good.",
+          "example_fr": "Une montre en or est un bien de luxe."
+        },
+        {
+          "term": "necessity",
+          "pos": "noun",
+          "translation_fr": "bien de première nécessité",
+          "definition_en": "A product people need, whatever their income.",
+          "explanation_fr": "Très courant. La « necessity » (riz, savon, eau) s'achète même quand les revenus baissent.",
+          "example_en": "Rice is a necessity in most homes.",
+          "example_fr": "Le riz est un produit de première nécessité dans la plupart des foyers."
+        },
+        {
+          "term": "substitute",
+          "pos": "noun",
+          "translation_fr": "substitut (produit de remplacement)",
+          "definition_en": "A product that can replace another.",
+          "explanation_fr": "Très courant. Le « substitute » remplace un autre produit : si le prix du riz monte, on achète plus de maïs.",
+          "example_en": "Maize is a substitute for rice.",
+          "example_fr": "Le maïs est un substitut du riz."
+        },
+        {
+          "term": "complement",
+          "pos": "noun",
+          "translation_fr": "bien complémentaire",
+          "definition_en": "A product often used together with another.",
+          "explanation_fr": "Plus rare, mais utile. Le « complement » s'achète avec un autre : voiture et carburant, téléphone et crédit.",
+          "example_en": "Fuel is a complement to cars.",
+          "example_fr": "Le carburant est un bien complémentaire de la voiture."
+        },
+        {
+          "term": "durable goods",
+          "pos": "noun",
+          "translation_fr": "biens durables",
+          "definition_en": "Products that last a long time, such as fridges and cars.",
+          "explanation_fr": "Plus rare, mais utile. Les « durable goods » s'achètent rarement : les ménages reportent ces achats en temps de crise.",
+          "example_en": "Sales of durable goods fall in a crisis.",
+          "example_fr": "Les ventes de biens durables baissent en temps de crise."
+        },
+        {
+          "term": "perishable",
+          "pos": "adjective",
+          "translation_fr": "périssable",
+          "definition_en": "Likely to go bad quickly, like fresh food.",
+          "explanation_fr": "Très courant. Un produit « perishable » (fruits, poisson, lait) doit être vendu vite.",
+          "example_en": "Fish is perishable, so it must be sold quickly.",
+          "example_fr": "Le poisson est périssable : il doit être vendu rapidement."
+        },
+        {
+          "term": "counterfeit",
+          "pos": "adjective",
+          "translation_fr": "contrefait (faux)",
+          "definition_en": "Made to look like a real brand product, but fake.",
+          "explanation_fr": "Très courant. Un produit « counterfeit » imite une marque : danger pour la santé (médicaments) et pour l'économie.",
+          "example_en": "Counterfeit medicines are very dangerous.",
+          "example_fr": "Les médicaments contrefaits sont très dangereux."
+        },
+        {
+          "term": "brand-name",
+          "pos": "adjective",
+          "translation_fr": "de marque",
+          "definition_en": "Made by a well-known company.",
+          "explanation_fr": "Plus rare, mais utile. Un produit « brand-name » coûte plus cher qu'un produit générique.",
+          "example_en": "Brand-name products cost more.",
+          "example_fr": "Les produits de marque coûtent plus cher."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Prices change with the seasons",
+          "fr": "Les prix changent avec les saisons"
+        },
+        {
+          "en": "Fresh fish must be sold fast",
+          "fr": "Le poisson frais doit être vendu vite"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Cheap medicine",
+          "lines": [
+            {
+              "speaker": "Neighbour",
+              "text": "I found the same medicine for half the price in the street."
+            }
+          ],
+          "options": [
+            "Be careful, it may be counterfeit. Buy medicine only at a pharmacy.",
+            "Great, buy ten boxes.",
+            "Medicine is a luxury good."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "Les médicaments contrefaits sont un vrai danger : prix bas ne veut pas dire bonne affaire."
+        }
+      ]
+    }
+  ]
+}

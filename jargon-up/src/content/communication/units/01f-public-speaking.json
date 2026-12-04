@@ -1,0 +1,324 @@
+{
+  "level": "A2",
+  "title_en": "Public speaking basics",
+  "title_fr": "Prendre la parole en public",
+  "lessons": [
+    {
+      "title_en": "Preparing a talk",
+      "terms": [
+        {
+          "term": "speech",
+          "pos": "noun",
+          "translation_fr": "discours",
+          "definition_en": "A formal talk given to an audience.",
+          "explanation_fr": "Très courant. Un « speech » se prépare et se répète. « Give a speech » = prononcer un discours.",
+          "example_en": "She gave a speech at the opening ceremony.",
+          "example_fr": "Elle a prononcé un discours à la cérémonie d'ouverture."
+        },
+        {
+          "term": "speaker",
+          "pos": "noun",
+          "translation_fr": "orateur (intervenant)",
+          "definition_en": "A person who talks to an audience.",
+          "explanation_fr": "Très courant. Le « speaker » intervient à une conférence ; le « guest speaker » est l'invité.",
+          "example_en": "The first speaker talked about mobile money.",
+          "example_fr": "Le premier intervenant a parlé du mobile money."
+        },
+        {
+          "term": "opening",
+          "pos": "noun",
+          "translation_fr": "introduction (accroche)",
+          "definition_en": "The first part of a talk, which must catch attention.",
+          "explanation_fr": "Très courant. L'« opening » doit capter l'attention dès les 30 premières secondes : question, chiffre, histoire.",
+          "example_en": "Start your opening with a surprising number.",
+          "example_fr": "Commence ton introduction par un chiffre surprenant."
+        },
+        {
+          "term": "conclusion",
+          "pos": "noun",
+          "translation_fr": "conclusion",
+          "definition_en": "The final part of a talk, which repeats the key message.",
+          "explanation_fr": "Très courant. La « conclusion » résume et finit sur un appel à l'action.",
+          "example_en": "Repeat your key message in the conclusion.",
+          "example_fr": "Répète ton message clé dans la conclusion."
+        },
+        {
+          "term": "cue card",
+          "pos": "noun",
+          "translation_fr": "fiche aide-mémoire",
+          "definition_en": "A small card with key words to help you remember your talk.",
+          "explanation_fr": "Plus rare, mais utile. Les « cue cards » portent des mots-clés, pas des phrases à lire.",
+          "example_en": "Write only key words on each cue card.",
+          "example_fr": "N'écris que des mots-clés sur chaque fiche aide-mémoire."
+        },
+        {
+          "term": "visual aid",
+          "pos": "noun",
+          "translation_fr": "support visuel",
+          "definition_en": "A picture, chart or object used to support a talk.",
+          "explanation_fr": "Plus rare, mais utile. Le « visual aid » (diapositive, objet, graphique) illustre le propos sans le remplacer.",
+          "example_en": "A simple visual aid helps people remember.",
+          "example_fr": "Un support visuel simple aide à retenir."
+        },
+        {
+          "term": "outline",
+          "pos": "noun",
+          "translation_fr": "plan",
+          "definition_en": "The main structure of a talk or a text.",
+          "explanation_fr": "Très courant. L'« outline » liste les parties principales avant de rédiger.",
+          "example_en": "Prepare an outline with three main points.",
+          "example_fr": "Prépare un plan avec trois points principaux."
+        },
+        {
+          "term": "time limit",
+          "pos": "noun",
+          "translation_fr": "temps de parole imparti",
+          "definition_en": "The maximum time you are allowed to speak.",
+          "explanation_fr": "Très courant. Le « time limit » se respecte : dépasser, c'est voler le temps des autres.",
+          "example_en": "The time limit for each speaker is ten minutes.",
+          "example_fr": "Le temps de parole de chaque intervenant est de dix minutes."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Practise your talk out loud",
+          "fr": "Répète ton intervention à voix haute"
+        },
+        {
+          "en": "Keep it short and simple",
+          "fr": "Fais court et simple"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Preparing a presentation",
+          "lines": [
+            {
+              "speaker": "Colleague",
+              "text": "I have 10 minutes to present and 40 slides. Is that OK?"
+            }
+          ],
+          "options": [
+            "It's too much. Make an outline with three main points and keep about ten slides.",
+            "Yes, speak very fast.",
+            "Skip the presentation."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "« Make an outline with three main points » = « Fais un plan en trois points ». Moins de contenu, plus d'impact."
+        }
+      ]
+    },
+    {
+      "title_en": "On stage",
+      "terms": [
+        {
+          "term": "stage fright",
+          "pos": "noun",
+          "translation_fr": "trac",
+          "definition_en": "Fear or nervousness before speaking in public.",
+          "explanation_fr": "Très courant. Le « stage fright » est normal, même chez les pros : respire, prépare, répète.",
+          "example_en": "Even famous speakers have stage fright.",
+          "example_fr": "Même les orateurs célèbres ont le trac."
+        },
+        {
+          "term": "eye contact",
+          "pos": "noun",
+          "translation_fr": "contact visuel",
+          "definition_en": "Looking directly at people while you speak.",
+          "explanation_fr": "Très courant. L'« eye contact » crée la confiance : regarde différentes personnes du public.",
+          "example_en": "Make eye contact with different people in the room.",
+          "example_fr": "Établis un contact visuel avec différentes personnes dans la salle."
+        },
+        {
+          "term": "body language",
+          "pos": "noun",
+          "translation_fr": "langage corporel",
+          "definition_en": "The messages you send with your posture, gestures and face.",
+          "explanation_fr": "Très courant. Le « body language » parle avant toi : posture droite, mains visibles, sourire.",
+          "example_en": "Open body language shows confidence.",
+          "example_fr": "Un langage corporel ouvert montre de l'assurance."
+        },
+        {
+          "term": "pause",
+          "pos": "noun",
+          "translation_fr": "pause (silence)",
+          "definition_en": "A short silence while speaking.",
+          "explanation_fr": "Très courant. La « pause » donne du poids à une idée et laisse le public réfléchir.",
+          "example_en": "Make a pause after your key message.",
+          "example_fr": "Fais une pause après ton message clé."
+        },
+        {
+          "term": "podium",
+          "pos": "noun",
+          "translation_fr": "pupitre",
+          "definition_en": "A raised stand where a speaker stands or puts notes.",
+          "explanation_fr": "Plus rare, mais utile. Le « podium » (aussi « lectern ») porte les notes ; s'en éloigner rend plus naturel.",
+          "example_en": "The minister spoke from the podium.",
+          "example_fr": "Le ministre a parlé depuis le pupitre."
+        },
+        {
+          "term": "filler word",
+          "pos": "noun",
+          "translation_fr": "mot de remplissage (tic de langage)",
+          "definition_en": "A word like \"um\", \"euh\" or \"you know\" used while thinking.",
+          "explanation_fr": "Plus rare, mais utile. Les « filler words » (euh, en fait, voilà…) affaiblissent un discours : une pause vaut mieux.",
+          "example_en": "Replace each filler word with a short pause.",
+          "example_fr": "Remplace chaque mot de remplissage par une courte pause."
+        },
+        {
+          "term": "microphone",
+          "pos": "noun",
+          "translation_fr": "micro (microphone)",
+          "definition_en": "A device that makes your voice louder.",
+          "explanation_fr": "Très courant. Le « microphone » (« mic ») se teste avant de commencer.",
+          "example_en": "Test the microphone before the guests arrive.",
+          "example_fr": "Teste le micro avant l'arrivée des invités."
+        },
+        {
+          "term": "projector",
+          "pos": "noun",
+          "translation_fr": "vidéoprojecteur",
+          "definition_en": "A machine that shows images from a computer on a screen or a wall.",
+          "explanation_fr": "Très courant. Le « projector » tombe souvent en panne au pire moment : prévois un plan B.",
+          "example_en": "The projector stopped working during my talk.",
+          "example_fr": "Le vidéoprojecteur a cessé de fonctionner pendant mon intervention."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Breathe slowly before you start",
+          "fr": "Respire lentement avant de commencer"
+        },
+        {
+          "en": "Look at the audience not at the screen",
+          "fr": "Regarde le public, pas l'écran"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Nervous colleague",
+          "lines": [
+            {
+              "speaker": "Colleague",
+              "text": "I present to the board in one hour and I'm shaking."
+            }
+          ],
+          "options": [
+            "Stage fright is normal. Breathe slowly, look at a friendly face, and start with your first sentence by heart.",
+            "Cancel the presentation.",
+            "Drink a lot of coffee."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "« Stage fright is normal » = « Le trac est normal ». Respiration, regard bienveillant, phrase d'ouverture apprise : trois astuces simples."
+        }
+      ]
+    },
+    {
+      "title_en": "Hosting an event",
+      "terms": [
+        {
+          "term": "master of ceremonies",
+          "pos": "noun",
+          "translation_fr": "maître de cérémonie",
+          "definition_en": "The person who presents an event and introduces the speakers.",
+          "explanation_fr": "Très courant. Le « master of ceremonies » (MC) anime l'événement et tient le programme.",
+          "example_en": "The master of ceremonies welcomed the guests.",
+          "example_fr": "Le maître de cérémonie a accueilli les invités."
+        },
+        {
+          "term": "welcome speech",
+          "pos": "noun",
+          "translation_fr": "mot de bienvenue",
+          "definition_en": "A short speech at the start of an event to greet the guests.",
+          "explanation_fr": "Très courant. Le « welcome speech » remercie la présence des invités et annonce le programme.",
+          "example_en": "The director gave a short welcome speech.",
+          "example_fr": "Le directeur a prononcé un court mot de bienvenue."
+        },
+        {
+          "term": "guest of honour",
+          "pos": "noun",
+          "translation_fr": "invité d'honneur",
+          "definition_en": "The most important guest at an event.",
+          "explanation_fr": "Plus rare, mais utile. Le « guest of honour » est salué en premier et placé au premier rang.",
+          "example_en": "The minister is our guest of honour.",
+          "example_fr": "Le ministre est notre invité d'honneur.",
+          "accept": ["guest of honor"]
+        },
+        {
+          "term": "programme",
+          "pos": "noun",
+          "translation_fr": "programme (déroulé)",
+          "definition_en": "The plan of an event, with times and speakers.",
+          "explanation_fr": "Très courant. Le « programme » (US : program) détaille horaires, intervenants et pauses.",
+          "example_en": "The programme starts at nine with registration.",
+          "example_fr": "Le programme commence à neuf heures par l'accueil.",
+          "accept": ["program"]
+        },
+        {
+          "term": "vote of thanks",
+          "pos": "noun",
+          "translation_fr": "motion de remerciements",
+          "definition_en": "A short speech at the end of an event to thank everyone.",
+          "explanation_fr": "Plus rare, mais utile. Le « vote of thanks » est une tradition très présente en Afrique anglophone : on remercie organisateurs, invités et sponsors.",
+          "example_en": "The vote of thanks was given by our president.",
+          "example_fr": "La motion de remerciements a été prononcée par notre président."
+        },
+        {
+          "term": "seating plan",
+          "pos": "noun",
+          "translation_fr": "plan de table",
+          "definition_en": "A plan showing where each guest will sit.",
+          "explanation_fr": "Plus rare, mais utile. Le « seating plan » évite les vexations protocolaires lors des dîners officiels.",
+          "example_en": "Check the seating plan for the VIP table.",
+          "example_fr": "Vérifie le plan de table pour la table d'honneur."
+        },
+        {
+          "term": "applause",
+          "pos": "noun",
+          "translation_fr": "applaudissements",
+          "definition_en": "Clapping hands to show approval.",
+          "explanation_fr": "Très courant. L'« applause » est indénombrable : « a round of applause » = une salve d'applaudissements.",
+          "example_en": "Let's give a big round of applause to our speakers.",
+          "example_fr": "Applaudissons bien fort nos intervenants."
+        },
+        {
+          "term": "dress code",
+          "pos": "noun",
+          "translation_fr": "code vestimentaire",
+          "definition_en": "The rules about what clothes to wear at an event.",
+          "explanation_fr": "Très courant. Le « dress code » s'indique sur l'invitation : « formal », « business casual », tenue traditionnelle…",
+          "example_en": "The dress code is formal or traditional wear.",
+          "example_fr": "Le code vestimentaire est tenue de soirée ou tenue traditionnelle."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Please welcome our first speaker",
+          "fr": "Veuillez accueillir notre premier intervenant"
+        },
+        {
+          "en": "Thank you all for coming",
+          "fr": "Merci à tous d'être venus"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Opening the event",
+          "lines": [
+            {
+              "speaker": "You are the master of ceremonies. The guests are seated",
+              "text": "You are the master of ceremonies. The guests are seated."
+            }
+          ],
+          "options": [
+            "Good morning, distinguished guests. Welcome to our annual conference. Please give a warm welcome to our guest of honour.",
+            "Hello. Let's start. Who is first?",
+            "Sorry, I don't know the programme."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "Un maître de cérémonie salue, accueille et introduit avec assurance : le ton de tout l'événement en dépend."
+        }
+      ]
+    }
+  ]
+}

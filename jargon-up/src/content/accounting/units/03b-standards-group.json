@@ -1,0 +1,322 @@
+{
+  "level": "B2",
+  "title_en": "Accounting standards & group accounts",
+  "title_fr": "Normes comptables et comptes consolidés",
+  "lessons": [
+    {
+      "title_en": "Accounting standards",
+      "terms": [
+        {
+          "term": "IFRS",
+          "pos": "noun",
+          "translation_fr": "normes IFRS",
+          "definition_en": "International Financial Reporting Standards: global accounting rules used in many countries.",
+          "explanation_fr": "Très courant. Les « IFRS » sont les normes comptables internationales, utilisées par les groupes cotés.",
+          "example_en": "The group reports under IFRS.",
+          "example_fr": "Le groupe publie ses comptes selon les normes IFRS."
+        },
+        {
+          "term": "SYSCOHADA",
+          "pos": "noun",
+          "translation_fr": "SYSCOHADA",
+          "definition_en": "The accounting system of the OHADA countries in West and Central Africa.",
+          "explanation_fr": "Très courant. Le « SYSCOHADA » révisé est le référentiel comptable des 17 pays de l'OHADA, dont le Togo.",
+          "example_en": "Our local accounts follow SYSCOHADA.",
+          "example_fr": "Nos comptes locaux suivent le SYSCOHADA."
+        },
+        {
+          "term": "accounting standard",
+          "pos": "noun",
+          "translation_fr": "norme comptable",
+          "definition_en": "An official rule on how to record and present financial information.",
+          "explanation_fr": "Très courant. Une « accounting standard » fixe comment comptabiliser une opération (ex. IFRS 16 pour les contrats de location).",
+          "example_en": "The new accounting standard changes how we record leases.",
+          "example_fr": "La nouvelle norme comptable change la façon d'enregistrer les contrats de location."
+        },
+        {
+          "term": "going concern",
+          "pos": "noun",
+          "translation_fr": "continuité d'exploitation",
+          "definition_en": "The assumption that a company will keep operating for the foreseeable future.",
+          "explanation_fr": "Très courant. Le principe de « going concern » : on suppose que l'entreprise continue. Un doute doit être signalé.",
+          "example_en": "The auditor doubts the company is a going concern.",
+          "example_fr": "L'auditeur doute de la continuité d'exploitation de l'entreprise."
+        },
+        {
+          "term": "consistency",
+          "pos": "noun",
+          "translation_fr": "permanence des méthodes",
+          "definition_en": "Using the same accounting methods from one year to the next.",
+          "explanation_fr": "Très courant. La « consistency » permet de comparer les années ; tout changement de méthode s'explique.",
+          "example_en": "Consistency allows investors to compare years.",
+          "example_fr": "La permanence des méthodes permet aux investisseurs de comparer les années."
+        },
+        {
+          "term": "substance over form",
+          "pos": "noun",
+          "translation_fr": "prééminence de la substance sur la forme",
+          "definition_en": "Recording a transaction according to its economic reality, not only its legal form.",
+          "explanation_fr": "Plus rare, mais utile. « Substance over form » : un « loyer » qui finance en réalité un achat se traite comme un achat.",
+          "example_en": "Substance over form means this lease is really a purchase.",
+          "example_fr": "La prééminence de la substance sur la forme signifie que ce bail est en réalité un achat."
+        },
+        {
+          "term": "prudence",
+          "pos": "noun",
+          "translation_fr": "prudence",
+          "definition_en": "Not overstating assets or income, and not understating liabilities.",
+          "explanation_fr": "Plus rare, mais utile. Le principe de « prudence » : anticiper les pertes probables, pas les gains incertains.",
+          "example_en": "Prudence requires a provision for this lawsuit.",
+          "example_fr": "La prudence exige une provision pour ce procès."
+        },
+        {
+          "term": "accruals basis",
+          "pos": "noun",
+          "translation_fr": "comptabilité d'engagement",
+          "definition_en": "Recording income and expenses when they are earned or incurred, not when cash moves.",
+          "explanation_fr": "Plus rare, mais utile. L'« accruals basis » rattache produits et charges à la bonne période, indépendamment des paiements.",
+          "example_en": "Under the accruals basis, December sales count in December.",
+          "example_fr": "En comptabilité d'engagement, les ventes de décembre comptent en décembre."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "The accounts follow international standards",
+          "fr": "Les comptes suivent les normes internationales"
+        },
+        {
+          "en": "Explain any change of method",
+          "fr": "Explique tout changement de méthode"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Two sets of rules",
+          "lines": [
+            {
+              "speaker": "New CFO",
+              "text": "Why do we prepare two sets of accounts?"
+            }
+          ],
+          "options": [
+            "Our local entity reports under SYSCOHADA for the tax office, and the group needs IFRS figures for consolidation.",
+            "Because accountants like extra work.",
+            "One set is fake."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "« SYSCOHADA for the tax office, IFRS for consolidation » : deux référentiels, deux usages légitimes."
+        }
+      ]
+    },
+    {
+      "title_en": "Group accounts",
+      "terms": [
+        {
+          "term": "consolidation",
+          "pos": "noun",
+          "translation_fr": "consolidation",
+          "definition_en": "Combining the accounts of a parent company and its subsidiaries as one group.",
+          "explanation_fr": "Très courant. La « consolidation » présente le groupe comme une seule entité économique.",
+          "example_en": "Consolidation takes three weeks after year-end.",
+          "example_fr": "La consolidation prend trois semaines après la clôture."
+        },
+        {
+          "term": "subsidiary",
+          "pos": "noun",
+          "translation_fr": "filiale",
+          "definition_en": "A company controlled by another company.",
+          "explanation_fr": "Très courant. Une « subsidiary » est contrôlée par la société mère (souvent plus de 50 % des droits de vote).",
+          "example_en": "Our subsidiary in Ghana is growing fast.",
+          "example_fr": "Notre filiale au Ghana croît rapidement."
+        },
+        {
+          "term": "parent company",
+          "pos": "noun",
+          "translation_fr": "société mère",
+          "definition_en": "A company that controls one or more other companies.",
+          "explanation_fr": "Très courant. La « parent company » contrôle les filiales et établit les comptes consolidés.",
+          "example_en": "The parent company is based in Abidjan.",
+          "example_fr": "La société mère est basée à Abidjan."
+        },
+        {
+          "term": "intercompany",
+          "pos": "adjective",
+          "translation_fr": "intragroupe",
+          "definition_en": "Between companies of the same group.",
+          "explanation_fr": "Très courant. Les opérations « intercompany » (ventes, prêts entre filiales) s'éliminent en consolidation.",
+          "example_en": "Intercompany sales must be removed in consolidation.",
+          "example_fr": "Les ventes intragroupe doivent être éliminées en consolidation."
+        },
+        {
+          "term": "non-controlling interest",
+          "pos": "noun",
+          "translation_fr": "intérêts minoritaires (participations ne donnant pas le contrôle)",
+          "definition_en": "The part of a subsidiary owned by outside shareholders.",
+          "explanation_fr": "Plus rare, mais utile. Le « non-controlling interest » est la part des actionnaires minoritaires d'une filiale.",
+          "example_en": "The non-controlling interest owns 30 percent of the subsidiary.",
+          "example_fr": "Les intérêts minoritaires détiennent 30 pour cent de la filiale."
+        },
+        {
+          "term": "associate",
+          "pos": "noun",
+          "translation_fr": "entreprise associée",
+          "definition_en": "A company in which an investor has significant influence but not control.",
+          "explanation_fr": "Plus rare, mais utile. Un « associate » (souvent 20 à 50 %) est mis en équivalence, pas consolidé ligne à ligne.",
+          "example_en": "The bank is an associate, we own 25 percent.",
+          "example_fr": "La banque est une entreprise associée : nous en détenons 25 pour cent."
+        },
+        {
+          "term": "goodwill",
+          "pos": "noun",
+          "translation_fr": "écart d'acquisition (goodwill)",
+          "definition_en": "The extra amount paid to buy a company above the fair value of its net assets.",
+          "explanation_fr": "Très courant. Le « goodwill » représente clientèle, réputation, synergies… payés en plus des actifs.",
+          "example_en": "We recorded goodwill of 2 billion francs on the acquisition.",
+          "example_fr": "Nous avons comptabilisé un écart d'acquisition de 2 milliards de francs."
+        },
+        {
+          "term": "elimination",
+          "pos": "noun",
+          "translation_fr": "élimination (retraitement)",
+          "definition_en": "Removing intercompany balances and transactions in group accounts.",
+          "explanation_fr": "Plus rare, mais utile. Les « eliminations » évitent de compter deux fois les opérations internes au groupe.",
+          "example_en": "The elimination of intercompany loans is complete.",
+          "example_fr": "L'élimination des prêts intragroupe est terminée."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "The group has five subsidiaries",
+          "fr": "Le groupe a cinq filiales"
+        },
+        {
+          "en": "Remove sales between group companies",
+          "fr": "Élimine les ventes entre sociétés du groupe"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Consolidation question",
+          "lines": [
+            {
+              "speaker": "Analyst",
+              "text": "Why is group revenue lower than the sum of all subsidiaries?"
+            }
+          ],
+          "options": [
+            "Because we eliminate intercompany sales. A sale from one subsidiary to another is not a sale to the outside world.",
+            "Because some revenue was lost.",
+            "It is a mistake."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "Éliminer les ventes intragroupe évite de gonfler artificiellement le chiffre d'affaires du groupe."
+        }
+      ]
+    },
+    {
+      "title_en": "Measurement & disclosure",
+      "terms": [
+        {
+          "term": "fair value",
+          "pos": "noun",
+          "translation_fr": "juste valeur",
+          "definition_en": "The price at which an asset could be sold between informed parties today.",
+          "explanation_fr": "Très courant. La « fair value » reflète le prix de marché actuel, à la différence du coût historique.",
+          "example_en": "Investment property is measured at fair value.",
+          "example_fr": "Les immeubles de placement sont évalués à la juste valeur."
+        },
+        {
+          "term": "historical cost",
+          "pos": "noun",
+          "translation_fr": "coût historique",
+          "definition_en": "The original price paid for an asset.",
+          "explanation_fr": "Très courant. Le « historical cost » est fiable mais peut être loin de la valeur actuelle.",
+          "example_en": "The land is still recorded at historical cost.",
+          "example_fr": "Le terrain est toujours comptabilisé au coût historique."
+        },
+        {
+          "term": "notes to the accounts",
+          "pos": "noun",
+          "translation_fr": "annexe (notes aux états financiers)",
+          "definition_en": "Detailed explanations that come with the financial statements.",
+          "explanation_fr": "Très courant. Les « notes to the accounts » expliquent méthodes, détails et risques : souvent plus instructives que les tableaux.",
+          "example_en": "The details of the loan are in the notes to the accounts.",
+          "example_fr": "Les détails du prêt figurent dans l'annexe."
+        },
+        {
+          "term": "foreign exchange gain",
+          "pos": "noun",
+          "translation_fr": "gain de change",
+          "definition_en": "A profit caused by a change in currency rates.",
+          "explanation_fr": "Très courant. Le « foreign exchange gain » naît d'une variation favorable du taux de change.",
+          "example_en": "The stronger euro created a foreign exchange gain.",
+          "example_fr": "L'euro plus fort a généré un gain de change."
+        },
+        {
+          "term": "restatement",
+          "pos": "noun",
+          "translation_fr": "retraitement (correction des comptes antérieurs)",
+          "definition_en": "Correcting financial statements already published.",
+          "explanation_fr": "Plus rare, mais utile. Une « restatement » corrige des comptes publiés : un signal souvent mal perçu par les investisseurs.",
+          "example_en": "The error forced a restatement of last year's accounts.",
+          "example_fr": "L'erreur a imposé un retraitement des comptes de l'an dernier."
+        },
+        {
+          "term": "functional currency",
+          "pos": "noun",
+          "translation_fr": "monnaie fonctionnelle",
+          "definition_en": "The main currency of the economic environment in which a company operates.",
+          "explanation_fr": "Plus rare, mais utile. La « functional currency » est la monnaie de l'activité réelle (ex. le franc CFA pour une filiale togolaise).",
+          "example_en": "The functional currency of our Lomé subsidiary is the CFA franc.",
+          "example_fr": "La monnaie fonctionnelle de notre filiale de Lomé est le franc CFA."
+        },
+        {
+          "term": "disclosure",
+          "pos": "noun",
+          "translation_fr": "information à fournir (publication)",
+          "definition_en": "Information a company must reveal in its financial statements.",
+          "explanation_fr": "Très courant. La « disclosure » : ce que l'entreprise doit publier (risques, litiges, parties liées…).",
+          "example_en": "The new rule requires more disclosure about climate risks.",
+          "example_fr": "La nouvelle règle exige plus d'informations sur les risques climatiques."
+        },
+        {
+          "term": "contingent liability",
+          "pos": "noun",
+          "translation_fr": "passif éventuel",
+          "definition_en": "A possible obligation that depends on a future event, such as a lawsuit.",
+          "explanation_fr": "Plus rare, mais utile. Un « contingent liability » (procès en cours, garantie) est mentionné en annexe s'il n'est pas probable.",
+          "example_en": "The lawsuit is disclosed as a contingent liability.",
+          "example_fr": "Le procès est mentionné comme passif éventuel."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Read the notes carefully",
+          "fr": "Lis l'annexe attentivement"
+        },
+        {
+          "en": "The value changed with the exchange rate",
+          "fr": "La valeur a changé avec le taux de change"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Lawsuit",
+          "lines": [
+            {
+              "speaker": "Board member",
+              "text": "A supplier is suing us. Must we show it in the accounts?"
+            }
+          ],
+          "options": [
+            "If a loss is probable, we record a provision. If it is only possible, we disclose it as a contingent liability in the notes.",
+            "No, lawsuits are private.",
+            "Only if we lose."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "Provision si la perte est probable, simple mention en annexe si elle est possible : la règle de base."
+        }
+      ]
+    }
+  ]
+}

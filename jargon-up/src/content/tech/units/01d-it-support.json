@@ -1,0 +1,323 @@
+{
+  "level": "A2",
+  "title_en": "IT support & troubleshooting",
+  "title_fr": "Support informatique et dépannage",
+  "lessons": [
+    {
+      "title_en": "Reporting a problem",
+      "terms": [
+        {
+          "term": "helpdesk",
+          "pos": "noun",
+          "translation_fr": "service d'assistance",
+          "definition_en": "The team that helps users with computer problems.",
+          "explanation_fr": "Très courant. Le « helpdesk » est le support informatique : on lui signale les pannes.",
+          "example_en": "Call the helpdesk if your laptop does not start.",
+          "example_fr": "Appelle le support si ton ordinateur ne démarre pas."
+        },
+        {
+          "term": "issue",
+          "pos": "noun",
+          "translation_fr": "problème",
+          "definition_en": "A problem that needs to be solved.",
+          "explanation_fr": "Très courant. « Issue » est le mot neutre et poli pour un problème technique.",
+          "example_en": "I have an issue with my password.",
+          "example_fr": "J'ai un problème avec mon mot de passe."
+        },
+        {
+          "term": "troubleshoot",
+          "pos": "verb",
+          "translation_fr": "dépanner (diagnostiquer)",
+          "definition_en": "To find and fix the cause of a problem step by step.",
+          "explanation_fr": "Très courant. « Troubleshoot » = chercher la cause d'une panne étape par étape.",
+          "example_en": "Let's troubleshoot the printer together.",
+          "example_fr": "Dépannons l'imprimante ensemble."
+        },
+        {
+          "term": "freeze",
+          "pos": "verb",
+          "translation_fr": "se figer (bloquer)",
+          "definition_en": "To stop responding, with the screen not moving.",
+          "explanation_fr": "Très courant. « My computer froze » = mon ordinateur s'est figé.",
+          "example_en": "The screen will freeze if you open too many programs.",
+          "example_fr": "L'écran se fige si tu ouvres trop de programmes."
+        },
+        {
+          "term": "workaround",
+          "pos": "noun",
+          "translation_fr": "solution de contournement",
+          "definition_en": "A temporary way to avoid a problem while waiting for a real fix.",
+          "explanation_fr": "Plus rare, mais utile. Un « workaround » permet de continuer à travailler en attendant la vraie réparation.",
+          "example_en": "The workaround is to use another browser for now.",
+          "example_fr": "La solution de contournement est d'utiliser un autre navigateur pour l'instant."
+        },
+        {
+          "term": "steps to reproduce",
+          "pos": "noun",
+          "translation_fr": "étapes pour reproduire",
+          "definition_en": "The exact actions that make a problem happen again.",
+          "explanation_fr": "Plus rare, mais utile. Les « steps to reproduce » aident le support à voir le problème lui-même : sois précis.",
+          "example_en": "Please write the steps to reproduce the error.",
+          "example_fr": "Merci d'écrire les étapes pour reproduire l'erreur."
+        },
+        {
+          "term": "glitch",
+          "pos": "noun",
+          "translation_fr": "bug passager (pépin)",
+          "definition_en": "A small, short problem in a system.",
+          "explanation_fr": "Très courant. Un « glitch » est un petit dysfonctionnement passager.",
+          "example_en": "It was just a glitch, it works now.",
+          "example_fr": "C'était juste un petit bug, ça marche maintenant."
+        },
+        {
+          "term": "error code",
+          "pos": "noun",
+          "translation_fr": "code d'erreur",
+          "definition_en": "A number or code that a system shows to identify a problem.",
+          "explanation_fr": "Très courant. L'« error code » (par ex. 404, 0x80070005) aide à trouver la solution.",
+          "example_en": "Write down the error code on the screen.",
+          "example_fr": "Note le code d'erreur affiché à l'écran."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "My laptop does not start",
+          "fr": "Mon ordinateur portable ne démarre pas"
+        },
+        {
+          "en": "The problem started this morning",
+          "fr": "Le problème a commencé ce matin"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Calling the helpdesk",
+          "lines": [
+            {
+              "speaker": "Helpdesk",
+              "text": "Hello, IT support. What is the issue?"
+            }
+          ],
+          "options": [
+            "My screen freezes when I open the sales software. The error code is 502.",
+            "My computer is bad.",
+            "I don't know, fix it."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "Une description précise (quoi, quand, code d'erreur) fait gagner beaucoup de temps au support."
+        }
+      ]
+    },
+    {
+      "title_en": "Fixing common problems",
+      "terms": [
+        {
+          "term": "reboot",
+          "pos": "verb",
+          "translation_fr": "redémarrer (relancer)",
+          "definition_en": "To restart a computer or a device.",
+          "explanation_fr": "Très courant. « Reboot » = redémarrer, synonyme de « restart », très utilisé par les techniciens.",
+          "example_en": "Reboot the router and wait two minutes.",
+          "example_fr": "Redémarre le routeur et attends deux minutes."
+        },
+        {
+          "term": "reinstall",
+          "pos": "verb",
+          "translation_fr": "réinstaller",
+          "definition_en": "To install a program again, to repair it.",
+          "explanation_fr": "Très courant. « Reinstall » = réinstaller un logiciel qui fonctionne mal.",
+          "example_en": "If the app crashes again, reinstall it.",
+          "example_fr": "Si l'appli plante encore, réinstalle-la."
+        },
+        {
+          "term": "disk space",
+          "pos": "noun",
+          "translation_fr": "espace disque",
+          "definition_en": "The free room left to store files on a computer.",
+          "explanation_fr": "Très courant. « Low disk space » = espace disque presque plein : l'ordinateur ralentit.",
+          "example_en": "You need more disk space to install this game.",
+          "example_fr": "Il te faut plus d'espace disque pour installer ce jeu."
+        },
+        {
+          "term": "factory reset",
+          "pos": "noun",
+          "translation_fr": "réinitialisation d'usine",
+          "definition_en": "Putting a device back to its original settings, which deletes your data.",
+          "explanation_fr": "Plus rare, mais utile. Un « factory reset » efface tout : fais une sauvegarde avant !",
+          "example_en": "A factory reset will delete all your photos.",
+          "example_fr": "Une réinitialisation d'usine effacera toutes tes photos."
+        },
+        {
+          "term": "safe mode",
+          "pos": "noun",
+          "translation_fr": "mode sans échec",
+          "definition_en": "A way to start a computer with only the basic programs, to fix problems.",
+          "explanation_fr": "Plus rare, mais utile. Le « safe mode » démarre l'ordinateur au minimum pour trouver ce qui bloque.",
+          "example_en": "Start the computer in safe mode.",
+          "example_fr": "Démarre l'ordinateur en mode sans échec."
+        },
+        {
+          "term": "compatibility",
+          "pos": "noun",
+          "translation_fr": "compatibilité",
+          "definition_en": "The ability of software or hardware to work together.",
+          "explanation_fr": "Plus rare, mais utile. La « compatibility » vérifie qu'un logiciel marche sur ton système.",
+          "example_en": "Check the compatibility with Windows 11 first.",
+          "example_fr": "Vérifie d'abord la compatibilité avec Windows 11."
+        },
+        {
+          "term": "antivirus",
+          "pos": "noun",
+          "translation_fr": "antivirus",
+          "definition_en": "A program that finds and removes harmful software.",
+          "explanation_fr": "Très courant. L'« antivirus » protège l'ordinateur contre les logiciels malveillants.",
+          "example_en": "Update your antivirus every week.",
+          "example_fr": "Mets à jour ton antivirus chaque semaine."
+        },
+        {
+          "term": "corrupted file",
+          "pos": "noun",
+          "translation_fr": "fichier corrompu",
+          "definition_en": "A damaged file that cannot open correctly.",
+          "explanation_fr": "Très courant. Un « corrupted file » est abîmé : il faut souvent repartir d'une sauvegarde.",
+          "example_en": "I cannot open it, it is a corrupted file.",
+          "example_fr": "Je ne peux pas l'ouvrir, c'est un fichier corrompu."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Did you try to reboot it",
+          "fr": "As-tu essayé de le redémarrer"
+        },
+        {
+          "en": "Delete old files to free some space",
+          "fr": "Supprime d'anciens fichiers pour libérer de la place"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Slow computer",
+          "lines": [
+            {
+              "speaker": "Colleague",
+              "text": "My laptop is very slow since last week."
+            }
+          ],
+          "options": [
+            "Let's check your disk space first. It may be almost full.",
+            "Throw it away and buy a new one.",
+            "Slow computers are normal."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "« Let's check your disk space first » = « Vérifions d'abord ton espace disque ». Une cause fréquente de lenteur."
+        }
+      ]
+    },
+    {
+      "title_en": "Remote help & IT rules",
+      "terms": [
+        {
+          "term": "remote access",
+          "pos": "noun",
+          "translation_fr": "accès à distance",
+          "definition_en": "Controlling a computer from another place through the internet.",
+          "explanation_fr": "Très courant. Le « remote access » permet au technicien de prendre la main sur ton ordinateur à distance.",
+          "example_en": "Can you give me remote access to your computer?",
+          "example_fr": "Peux-tu me donner l'accès à distance à ton ordinateur ?"
+        },
+        {
+          "term": "IT department",
+          "pos": "noun",
+          "translation_fr": "service informatique",
+          "definition_en": "The team that manages computers and systems in a company.",
+          "explanation_fr": "Très courant. L'« IT department » (DSI) gère le matériel, les logiciels et la sécurité.",
+          "example_en": "The IT department will give you a new laptop.",
+          "example_fr": "Le service informatique va te donner un nouvel ordinateur."
+        },
+        {
+          "term": "admin rights",
+          "pos": "noun",
+          "translation_fr": "droits d'administrateur",
+          "definition_en": "Permission to install software or change system settings.",
+          "explanation_fr": "Très courant. Sans « admin rights », tu ne peux pas installer de logiciel sur un poste d'entreprise.",
+          "example_en": "You need admin rights to install this program.",
+          "example_fr": "Il te faut les droits d'administrateur pour installer ce programme."
+        },
+        {
+          "term": "software licence",
+          "pos": "noun",
+          "translation_fr": "licence de logiciel",
+          "definition_en": "The legal permission to use a program, often paid.",
+          "explanation_fr": "Très courant. La « software licence » (US : license) autorise l'usage d'un logiciel. Sans elle, c'est du piratage.",
+          "example_en": "Our software licence expires in March.",
+          "example_fr": "Notre licence de logiciel expire en mars.",
+          "accept": ["software license"]
+        },
+        {
+          "term": "user error",
+          "pos": "noun",
+          "translation_fr": "erreur d'utilisation",
+          "definition_en": "A problem caused by the user, not by the system.",
+          "explanation_fr": "Plus rare, mais utile. « User error » = erreur de manipulation. À dire avec tact !",
+          "example_en": "It was a user error, the cable was not connected.",
+          "example_fr": "C'était une erreur de manipulation : le câble n'était pas branché."
+        },
+        {
+          "term": "acceptable use policy",
+          "pos": "noun",
+          "translation_fr": "charte informatique",
+          "definition_en": "The rules for using company computers and internet.",
+          "explanation_fr": "Plus rare, mais utile. L'« acceptable use policy » dit ce qui est permis sur le matériel de l'entreprise.",
+          "example_en": "Read the acceptable use policy before you start.",
+          "example_fr": "Lis la charte informatique avant de commencer."
+        },
+        {
+          "term": "device",
+          "pos": "noun",
+          "translation_fr": "appareil",
+          "definition_en": "A machine such as a computer, a phone or a tablet.",
+          "explanation_fr": "Très courant. « Device » désigne tout appareil : ordinateur, téléphone, tablette.",
+          "example_en": "Do not connect a personal device to this network.",
+          "example_fr": "Ne connecte pas d'appareil personnel à ce réseau."
+        },
+        {
+          "term": "suspicious email",
+          "pos": "noun",
+          "translation_fr": "e-mail suspect",
+          "definition_en": "An email that looks strange or dangerous, maybe a scam.",
+          "explanation_fr": "Très courant. Un « suspicious email » se signale au service informatique, sans cliquer sur les liens.",
+          "example_en": "Forward any suspicious email to the IT team.",
+          "example_fr": "Transfère tout e-mail suspect à l'équipe informatique."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Do not click on unknown links",
+          "fr": "Ne clique pas sur des liens inconnus"
+        },
+        {
+          "en": "The technician will connect remotely",
+          "fr": "Le technicien va se connecter à distance"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Strange message",
+          "lines": [
+            {
+              "speaker": "Colleague",
+              "text": "I got an email from the bank asking for my password. Should I answer?"
+            }
+          ],
+          "options": [
+            "No. It is a suspicious email. Forward it to the IT department and delete it.",
+            "Yes, banks often ask for passwords.",
+            "Reply with a wrong password."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "« Forward it to the IT department » = « Transfère-le au service informatique ». Une banque ne demande jamais un mot de passe par e-mail."
+        }
+      ]
+    }
+  ]
+}

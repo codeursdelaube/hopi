@@ -1,0 +1,322 @@
+{
+  "level": "B1",
+  "title_en": "Software design & clean code",
+  "title_fr": "Conception logicielle et code propre",
+  "lessons": [
+    {
+      "title_en": "Object-oriented programming",
+      "terms": [
+        {
+          "term": "object",
+          "pos": "noun",
+          "translation_fr": "objet",
+          "definition_en": "A unit of code that groups data and the functions that use it.",
+          "explanation_fr": "Très courant. Un « object » regroupe des données (propriétés) et des actions (méthodes).",
+          "example_en": "Each customer is an object with a name and an email.",
+          "example_fr": "Chaque client est un objet avec un nom et un e-mail."
+        },
+        {
+          "term": "method",
+          "pos": "noun",
+          "translation_fr": "méthode",
+          "definition_en": "A function that belongs to an object or a class.",
+          "explanation_fr": "Très courant. Une « method » est une fonction attachée à un objet : user.save().",
+          "example_en": "Call the save method after you change the data.",
+          "example_fr": "Appelle la méthode save après avoir modifié les données."
+        },
+        {
+          "term": "inheritance",
+          "pos": "noun",
+          "translation_fr": "héritage",
+          "definition_en": "When a class reuses the code of another class.",
+          "explanation_fr": "Très courant. L'« inheritance » permet à une classe enfant de reprendre le code d'une classe parent.",
+          "example_en": "Inheritance lets the Manager class reuse the Employee class.",
+          "example_fr": "L'héritage permet à la classe Manager de réutiliser la classe Employee."
+        },
+        {
+          "term": "interface",
+          "pos": "noun",
+          "translation_fr": "interface",
+          "definition_en": "A contract that lists the methods a class must have.",
+          "explanation_fr": "Très courant. Une « interface » décrit ce qu'un objet doit savoir faire, sans dire comment.",
+          "example_en": "The payment interface has a pay method.",
+          "example_fr": "L'interface de paiement possède une méthode pay."
+        },
+        {
+          "term": "constructor",
+          "pos": "noun",
+          "translation_fr": "constructeur",
+          "definition_en": "A special method that creates and prepares a new object.",
+          "explanation_fr": "Plus rare, mais utile. Le « constructor » s'exécute à la création d'un objet pour l'initialiser.",
+          "example_en": "The constructor sets the default values.",
+          "example_fr": "Le constructeur définit les valeurs par défaut."
+        },
+        {
+          "term": "encapsulation",
+          "pos": "noun",
+          "translation_fr": "encapsulation",
+          "definition_en": "Hiding the inner details of an object and exposing only what is needed.",
+          "explanation_fr": "Plus rare, mais utile. L'« encapsulation » protège les données internes d'un objet.",
+          "example_en": "Encapsulation keeps the balance private.",
+          "example_fr": "L'encapsulation garde le solde privé."
+        },
+        {
+          "term": "abstraction",
+          "pos": "noun",
+          "translation_fr": "abstraction",
+          "definition_en": "Showing only the important features and hiding the complex details.",
+          "explanation_fr": "Très courant. L'« abstraction » simplifie : on utilise un objet sans connaître ses rouages.",
+          "example_en": "A good abstraction makes the code easier to use.",
+          "example_fr": "Une bonne abstraction rend le code plus simple à utiliser."
+        },
+        {
+          "term": "polymorphism",
+          "pos": "noun",
+          "translation_fr": "polymorphisme",
+          "definition_en": "When different objects answer the same method in their own way.",
+          "explanation_fr": "Plus rare, mais utile. Le « polymorphism » permet d'appeler draw() sur un cercle ou un carré, chacun à sa façon.",
+          "example_en": "Polymorphism lets each shape draw itself.",
+          "example_fr": "Le polymorphisme permet à chaque forme de se dessiner elle-même."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Each class should do one thing",
+          "fr": "Chaque classe devrait faire une seule chose"
+        },
+        {
+          "en": "The object stores the user data",
+          "fr": "L'objet stocke les données de l'utilisateur"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Design discussion",
+          "lines": [
+            {
+              "speaker": "Colleague",
+              "text": "Card payments and mobile money work differently. How do we organise the code?"
+            }
+          ],
+          "options": [
+            "Let's create one payment interface, with a class for each method.",
+            "Let's copy the same code everywhere.",
+            "Let's put everything in one huge function."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "« One payment interface, with a class for each method » = « Une interface de paiement, avec une classe par moyen ». Le code reste propre et extensible."
+        }
+      ]
+    },
+    {
+      "title_en": "Clean code",
+      "terms": [
+        {
+          "term": "naming convention",
+          "pos": "noun",
+          "translation_fr": "convention de nommage",
+          "definition_en": "The agreed rules for naming variables, functions and files.",
+          "explanation_fr": "Très courant. La « naming convention » (camelCase, snake_case) rend le code homogène.",
+          "example_en": "Follow the naming convention of the project.",
+          "example_fr": "Respecte la convention de nommage du projet."
+        },
+        {
+          "term": "code smell",
+          "pos": "noun",
+          "translation_fr": "signe de mauvais code (code smell)",
+          "definition_en": "A sign in the code that suggests a deeper design problem.",
+          "explanation_fr": "Plus rare, mais utile. Un « code smell » (fonction géante, copier-coller) n'est pas un bug, mais annonce des ennuis.",
+          "example_en": "A function with 300 lines is a code smell.",
+          "example_fr": "Une fonction de 300 lignes est un signe de mauvais code."
+        },
+        {
+          "term": "duplication",
+          "pos": "noun",
+          "translation_fr": "duplication (code dupliqué)",
+          "definition_en": "The same code repeated in several places.",
+          "explanation_fr": "Très courant. La « duplication » multiplie les endroits à corriger. Principe DRY : Don't Repeat Yourself.",
+          "example_en": "Remove the duplication by creating a function.",
+          "example_fr": "Supprime la duplication en créant une fonction."
+        },
+        {
+          "term": "linter",
+          "pos": "noun",
+          "translation_fr": "linter (analyseur de code)",
+          "definition_en": "A tool that checks code for errors and style problems.",
+          "explanation_fr": "Très courant. Le « linter » (ESLint, Pylint) signale les erreurs avant même d'exécuter le code.",
+          "example_en": "The linter found an unused variable.",
+          "example_fr": "Le linter a trouvé une variable inutilisée."
+        },
+        {
+          "term": "formatter",
+          "pos": "noun",
+          "translation_fr": "formateur de code",
+          "definition_en": "A tool that automatically arranges code in a standard style.",
+          "explanation_fr": "Très courant. Le « formatter » (Prettier, Black) met le code en forme automatiquement.",
+          "example_en": "Run the formatter before you commit.",
+          "example_fr": "Lance le formateur avant de faire ton commit."
+        },
+        {
+          "term": "magic number",
+          "pos": "noun",
+          "translation_fr": "nombre magique",
+          "definition_en": "A number in the code with no explanation of its meaning.",
+          "explanation_fr": "Plus rare, mais utile. Un « magic number » (if age > 18…) doit être remplacé par une constante nommée.",
+          "example_en": "Replace the magic number with a named constant.",
+          "example_fr": "Remplace le nombre magique par une constante nommée."
+        },
+        {
+          "term": "dead code",
+          "pos": "noun",
+          "translation_fr": "code mort",
+          "definition_en": "Code that is never used or executed.",
+          "explanation_fr": "Plus rare, mais utile. Le « dead code » encombre le projet : on le supprime.",
+          "example_en": "Delete the dead code from the old version.",
+          "example_fr": "Supprime le code mort de l'ancienne version."
+        },
+        {
+          "term": "single responsibility",
+          "pos": "noun",
+          "translation_fr": "responsabilité unique",
+          "definition_en": "The principle that each part of the code should do only one job.",
+          "explanation_fr": "Plus rare, mais utile. Le principe de « single responsibility » (le S de SOLID) : une classe, une raison de changer.",
+          "example_en": "This class breaks the single responsibility principle.",
+          "example_fr": "Cette classe ne respecte pas le principe de responsabilité unique."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Clean code is easy to read",
+          "fr": "Un code propre est facile à lire"
+        },
+        {
+          "en": "Give your variables clear names",
+          "fr": "Donne des noms clairs à tes variables"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Code review",
+          "lines": [
+            {
+              "speaker": "Reviewer",
+              "text": "This same block appears in four files."
+            }
+          ],
+          "options": [
+            "You're right, I will remove the duplication and create a shared function.",
+            "It works, so it does not matter.",
+            "I will add it to a fifth file."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "« I will remove the duplication » = « Je vais supprimer la duplication ». Un code dupliqué = quatre endroits à corriger au prochain bug."
+        }
+      ]
+    },
+    {
+      "title_en": "Design patterns & structure",
+      "terms": [
+        {
+          "term": "design pattern",
+          "pos": "noun",
+          "translation_fr": "patron de conception",
+          "definition_en": "A proven solution to a common programming problem.",
+          "explanation_fr": "Très courant. Un « design pattern » (Factory, Observer…) est une recette éprouvée de conception.",
+          "example_en": "The observer design pattern is useful for notifications.",
+          "example_fr": "Le patron de conception Observer est utile pour les notifications."
+        },
+        {
+          "term": "library",
+          "pos": "noun",
+          "translation_fr": "bibliothèque",
+          "definition_en": "Reusable code written by others that you add to your project.",
+          "explanation_fr": "Très courant. Une « library » apporte des fonctions prêtes à l'emploi (ex. pour les dates).",
+          "example_en": "We use a library to format dates.",
+          "example_fr": "Nous utilisons une bibliothèque pour formater les dates."
+        },
+        {
+          "term": "module",
+          "pos": "noun",
+          "translation_fr": "module",
+          "definition_en": "A separate file or part of a program with its own role.",
+          "explanation_fr": "Très courant. Un « module » découpe le programme en morceaux indépendants.",
+          "example_en": "Put the payment code in its own module.",
+          "example_fr": "Mets le code de paiement dans son propre module."
+        },
+        {
+          "term": "boilerplate",
+          "pos": "noun",
+          "translation_fr": "code passe-partout (boilerplate)",
+          "definition_en": "Standard code you must write again and again with little change.",
+          "explanation_fr": "Très courant. Le « boilerplate » est le code répétitif de base, souvent généré automatiquement.",
+          "example_en": "The framework removes most of the boilerplate.",
+          "example_fr": "Le framework supprime la plupart du code passe-partout."
+        },
+        {
+          "term": "coupling",
+          "pos": "noun",
+          "translation_fr": "couplage",
+          "definition_en": "How much one part of the code depends on another.",
+          "explanation_fr": "Plus rare, mais utile. Un « loose coupling » (couplage faible) rend le code plus facile à modifier.",
+          "example_en": "High coupling makes changes risky.",
+          "example_fr": "Un couplage fort rend les changements risqués."
+        },
+        {
+          "term": "dependency injection",
+          "pos": "noun",
+          "translation_fr": "injection de dépendances",
+          "definition_en": "Giving an object the things it needs from outside, instead of creating them inside.",
+          "explanation_fr": "Plus rare, mais utile. La « dependency injection » facilite les tests : on peut remplacer une vraie base par une fausse.",
+          "example_en": "Dependency injection makes the service easy to test.",
+          "example_fr": "L'injection de dépendances rend le service facile à tester."
+        },
+        {
+          "term": "singleton",
+          "pos": "noun",
+          "translation_fr": "singleton",
+          "definition_en": "A design pattern where a class has only one instance.",
+          "explanation_fr": "Plus rare, mais utile. Le « singleton » garantit un seul objet partagé (ex. la connexion à la base).",
+          "example_en": "The database connection is a singleton.",
+          "example_fr": "La connexion à la base de données est un singleton."
+        },
+        {
+          "term": "separation of concerns",
+          "pos": "noun",
+          "translation_fr": "séparation des responsabilités",
+          "definition_en": "Splitting a program so each part handles one aspect.",
+          "explanation_fr": "Plus rare, mais utile. La « separation of concerns » sépare affichage, logique et données.",
+          "example_en": "Separation of concerns keeps the interface and the logic apart.",
+          "example_fr": "La séparation des responsabilités garde l'interface et la logique à part."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Split the code into small modules",
+          "fr": "Découpe le code en petits modules"
+        },
+        {
+          "en": "Do not reinvent the wheel",
+          "fr": "Ne réinvente pas la roue"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Choosing a tool",
+          "lines": [
+            {
+              "speaker": "Junior developer",
+              "text": "I will write my own code to read Excel files."
+            }
+          ],
+          "options": [
+            "There is a well-tested library for that. Let's use it instead.",
+            "Good idea, rewrite everything yourself.",
+            "Excel files cannot be read."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "« There is a well-tested library for that » = « Il existe une bibliothèque bien testée pour ça ». Ne réinvente pas la roue."
+        }
+      ]
+    }
+  ]
+}

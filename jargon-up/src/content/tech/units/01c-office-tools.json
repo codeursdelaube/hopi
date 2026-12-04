@@ -1,0 +1,322 @@
+{
+  "level": "A2",
+  "title_en": "Office software & online meetings",
+  "title_fr": "Logiciels de bureau et réunions en ligne",
+  "lessons": [
+    {
+      "title_en": "Documents & spreadsheets",
+      "terms": [
+        {
+          "term": "word processor",
+          "pos": "noun",
+          "translation_fr": "traitement de texte",
+          "definition_en": "A program for writing and formatting documents, such as Word.",
+          "explanation_fr": "Très courant. Un « word processor » est un logiciel de traitement de texte (Word, Google Docs).",
+          "example_en": "Write the letter in a word processor.",
+          "example_fr": "Écris la lettre dans un traitement de texte."
+        },
+        {
+          "term": "template",
+          "pos": "noun",
+          "translation_fr": "modèle",
+          "definition_en": "A ready-made document you can reuse and complete.",
+          "explanation_fr": "Très courant. Un « template » est un modèle prêt à remplir : facture, lettre, présentation.",
+          "example_en": "Use the company template for all reports.",
+          "example_fr": "Utilise le modèle de l'entreprise pour tous les rapports."
+        },
+        {
+          "term": "cell",
+          "pos": "noun",
+          "translation_fr": "cellule",
+          "definition_en": "One box in a spreadsheet, where a row and a column meet.",
+          "explanation_fr": "Très courant. Une « cell » est une case d'un tableur, repérée par sa colonne et sa ligne (B4).",
+          "example_en": "Type the total in cell B10.",
+          "example_fr": "Tape le total dans la cellule B10."
+        },
+        {
+          "term": "sort",
+          "pos": "verb",
+          "translation_fr": "trier",
+          "definition_en": "To put data in order, for example from A to Z or from small to large.",
+          "explanation_fr": "Très courant. « Sort » = trier les données dans un ordre.",
+          "example_en": "Sort the list by date.",
+          "example_fr": "Trie la liste par date."
+        },
+        {
+          "term": "filter",
+          "pos": "verb",
+          "translation_fr": "filtrer",
+          "definition_en": "To show only the data that matches a condition.",
+          "explanation_fr": "Très courant. « Filter » = n'afficher que certaines lignes, par exemple un seul client.",
+          "example_en": "Filter the table to see only unpaid invoices.",
+          "example_fr": "Filtre le tableau pour ne voir que les factures impayées."
+        },
+        {
+          "term": "track changes",
+          "pos": "noun",
+          "translation_fr": "suivi des modifications",
+          "definition_en": "A feature that shows every change made to a document.",
+          "explanation_fr": "Plus rare, mais utile. « Track changes » montre qui a modifié quoi dans un document : indispensable pour relire à plusieurs.",
+          "example_en": "Turn on track changes before you edit the contract.",
+          "example_fr": "Active le suivi des modifications avant de modifier le contrat."
+        },
+        {
+          "term": "formula",
+          "pos": "noun",
+          "translation_fr": "formule",
+          "definition_en": "A calculation you write in a spreadsheet cell, such as =SUM(A1:A5).",
+          "explanation_fr": "Très courant. Une « formula » commence par « = » et calcule automatiquement un résultat.",
+          "example_en": "This formula adds all the sales.",
+          "example_fr": "Cette formule additionne toutes les ventes."
+        },
+        {
+          "term": "pivot table",
+          "pos": "noun",
+          "translation_fr": "tableau croisé dynamique",
+          "definition_en": "A spreadsheet tool that summarises a large table in a few clicks.",
+          "explanation_fr": "Plus rare, mais utile. Le « pivot table » résume des milliers de lignes : ventes par mois, par client…",
+          "example_en": "A pivot table shows the sales by region.",
+          "example_fr": "Un tableau croisé dynamique montre les ventes par région."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Sort the table by name",
+          "fr": "Trie le tableau par nom"
+        },
+        {
+          "en": "The formula gives the wrong total",
+          "fr": "La formule donne un mauvais total"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Monthly report",
+          "lines": [
+            {
+              "speaker": "Manager",
+              "text": "I need the total sales for each month, from this big table."
+            }
+          ],
+          "options": [
+            "I will make a pivot table, it will take five minutes.",
+            "I will count each line by hand.",
+            "I will delete the table."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "« I will make a pivot table » = « Je vais faire un tableau croisé dynamique ». L'outil idéal pour résumer un grand tableau."
+        }
+      ]
+    },
+    {
+      "title_en": "Email & calendar",
+      "terms": [
+        {
+          "term": "calendar invite",
+          "pos": "noun",
+          "translation_fr": "invitation (agenda)",
+          "definition_en": "An email that adds a meeting to someone's calendar.",
+          "explanation_fr": "Très courant. Un « calendar invite » ajoute la réunion directement à l'agenda de l'invité.",
+          "example_en": "I sent you a calendar invite for Monday.",
+          "example_fr": "Je t'ai envoyé une invitation pour lundi."
+        },
+        {
+          "term": "time zone",
+          "pos": "noun",
+          "translation_fr": "fuseau horaire",
+          "definition_en": "An area of the world that uses the same time.",
+          "explanation_fr": "Très courant. Le « time zone » compte quand on travaille avec d'autres pays : 10 h à Lomé n'est pas 10 h à Montréal.",
+          "example_en": "Check the time zone before you book the call.",
+          "example_fr": "Vérifie le fuseau horaire avant de fixer l'appel."
+        },
+        {
+          "term": "shared drive",
+          "pos": "noun",
+          "translation_fr": "espace partagé (drive)",
+          "definition_en": "An online storage space that a whole team can use.",
+          "explanation_fr": "Très courant. Le « shared drive » est un espace de fichiers commun à l'équipe.",
+          "example_en": "The templates are on the shared drive.",
+          "example_fr": "Les modèles sont sur le drive partagé."
+        },
+        {
+          "term": "cloud storage",
+          "pos": "noun",
+          "translation_fr": "stockage en ligne (cloud)",
+          "definition_en": "A service that keeps your files on the internet.",
+          "explanation_fr": "Très courant. Le « cloud storage » (Google Drive, OneDrive) garde tes fichiers en ligne, accessibles partout.",
+          "example_en": "My photos are safe in cloud storage.",
+          "example_fr": "Mes photos sont en sécurité dans le stockage en ligne."
+        },
+        {
+          "term": "sync",
+          "pos": "verb",
+          "translation_fr": "synchroniser",
+          "definition_en": "To make the same files or data match on several devices.",
+          "explanation_fr": "Très courant. « Sync » = synchroniser : le fichier modifié sur le téléphone l'est aussi sur l'ordinateur.",
+          "example_en": "Your phone will sync the files automatically.",
+          "example_fr": "Ton téléphone va synchroniser les fichiers automatiquement."
+        },
+        {
+          "term": "auto-reply",
+          "pos": "noun",
+          "translation_fr": "réponse automatique",
+          "definition_en": "An email sent automatically when you are away.",
+          "explanation_fr": "Plus rare, mais utile. L'« auto-reply » prévient que tu es absent et dit qui contacter.",
+          "example_en": "Set an auto-reply before your holiday.",
+          "example_fr": "Programme une réponse automatique avant tes congés."
+        },
+        {
+          "term": "inbox",
+          "pos": "noun",
+          "translation_fr": "boîte de réception",
+          "definition_en": "The folder where you receive your emails.",
+          "explanation_fr": "Très courant. L'« inbox » est la boîte de réception. « Inbox zero » = boîte vidée.",
+          "example_en": "My inbox is full of newsletters.",
+          "example_fr": "Ma boîte de réception est pleine de newsletters."
+        },
+        {
+          "term": "BCC",
+          "pos": "noun",
+          "translation_fr": "copie cachée (Cci)",
+          "definition_en": "Blind carbon copy: a way to send an email to people without showing their address.",
+          "explanation_fr": "Plus rare, mais utile. « BCC » (Cci) cache les adresses des destinataires : utile pour un envoi groupé.",
+          "example_en": "Put the clients in BCC to protect their addresses.",
+          "example_fr": "Mets les clients en copie cachée pour protéger leurs adresses."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Please accept the calendar invite",
+          "fr": "Merci d'accepter l'invitation"
+        },
+        {
+          "en": "The meeting is at nine your time",
+          "fr": "La réunion est à neuf heures chez toi"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "International call",
+          "lines": [
+            {
+              "speaker": "Partner from Canada",
+              "text": "Can we meet at 3 p.m. tomorrow?"
+            }
+          ],
+          "options": [
+            "Sure. Is that 3 p.m. in your time zone or mine?",
+            "Yes, 3 p.m. is always 3 p.m.",
+            "No, I never meet people."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "« In your time zone or mine? » = « Dans ton fuseau horaire ou le mien ? ». Une question qui évite de rater un rendez-vous international."
+        }
+      ]
+    },
+    {
+      "title_en": "Online meetings",
+      "terms": [
+        {
+          "term": "screen sharing",
+          "pos": "noun",
+          "translation_fr": "partage d'écran",
+          "definition_en": "Showing your screen to other people during an online meeting.",
+          "explanation_fr": "Très courant. Le « screen sharing » permet de montrer ton écran pendant un appel.",
+          "example_en": "Stop screen sharing before you open your emails.",
+          "example_fr": "Arrête le partage d'écran avant d'ouvrir tes e-mails."
+        },
+        {
+          "term": "meeting link",
+          "pos": "noun",
+          "translation_fr": "lien de la réunion",
+          "definition_en": "The web address you click to join an online meeting.",
+          "explanation_fr": "Très courant. Le « meeting link » permet de rejoindre la réunion en un clic.",
+          "example_en": "The meeting link is in the invitation.",
+          "example_fr": "Le lien de la réunion est dans l'invitation."
+        },
+        {
+          "term": "unmute",
+          "pos": "verb",
+          "translation_fr": "réactiver le micro",
+          "definition_en": "To turn your microphone on again.",
+          "explanation_fr": "Très courant. « Unmute » = réactiver ton micro. « You're on mute » = ton micro est coupé.",
+          "example_en": "Please unmute yourself to ask your question.",
+          "example_fr": "Réactive ton micro pour poser ta question."
+        },
+        {
+          "term": "breakout room",
+          "pos": "noun",
+          "translation_fr": "salle de sous-groupe",
+          "definition_en": "A small separate room inside an online meeting, for group work.",
+          "explanation_fr": "Plus rare, mais utile. Les « breakout rooms » divisent les participants en petits groupes pendant la réunion.",
+          "example_en": "You will work in a breakout room for ten minutes.",
+          "example_fr": "Vous allez travailler dans une salle de sous-groupe pendant dix minutes."
+        },
+        {
+          "term": "raise hand",
+          "pos": "verb",
+          "translation_fr": "lever la main (virtuellement)",
+          "definition_en": "To click a button to show that you want to speak.",
+          "explanation_fr": "Plus rare, mais utile. « Raise hand » = lever la main dans l'appli de réunion pour demander la parole.",
+          "example_en": "Raise hand if you have a question.",
+          "example_fr": "Lève la main si tu as une question."
+        },
+        {
+          "term": "lag",
+          "pos": "noun",
+          "translation_fr": "décalage (latence)",
+          "definition_en": "A delay between an action and its result, often because of a slow connection.",
+          "explanation_fr": "Très courant. Le « lag » est le décalage du son ou de l'image quand la connexion est faible.",
+          "example_en": "There is a lag, I cannot hear you well.",
+          "example_fr": "Il y a du décalage, je t'entends mal."
+        },
+        {
+          "term": "recording",
+          "pos": "noun",
+          "translation_fr": "enregistrement",
+          "definition_en": "A saved copy of a meeting, in video or sound.",
+          "explanation_fr": "Très courant. La « recording » est l'enregistrement de la réunion. On demande toujours l'accord avant d'enregistrer.",
+          "example_en": "I will share the recording after the meeting.",
+          "example_fr": "Je partagerai l'enregistrement après la réunion."
+        },
+        {
+          "term": "host",
+          "pos": "noun",
+          "translation_fr": "organisateur (hôte)",
+          "definition_en": "The person who organises and controls an online meeting.",
+          "explanation_fr": "Très courant. Le « host » gère la réunion : il admet les participants et coupe les micros.",
+          "example_en": "The host must admit you into the meeting.",
+          "example_fr": "L'organisateur doit t'admettre dans la réunion."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Can everyone see my screen",
+          "fr": "Est-ce que tout le monde voit mon écran"
+        },
+        {
+          "en": "You are on mute",
+          "fr": "Ton micro est coupé"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Video call",
+          "lines": [
+            {
+              "speaker": "Colleague",
+              "text": "… (nobody can hear her)"
+            }
+          ],
+          "options": [
+            "Sorry to interrupt, I think you are on mute. Can you unmute yourself?",
+            "Speak louder, please!",
+            "Let's end the meeting."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "« I think you are on mute » = « Je crois que ton micro est coupé ». La phrase la plus utile des réunions en ligne."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,324 @@
+{
+  "level": "A2",
+  "title_en": "Agriculture & rural economy",
+  "title_fr": "Agriculture et économie rurale",
+  "lessons": [
+    {
+      "title_en": "On the farm",
+      "terms": [
+        {
+          "term": "farmer",
+          "pos": "noun",
+          "translation_fr": "agriculteur (cultivateur)",
+          "definition_en": "A person who grows crops or raises animals.",
+          "explanation_fr": "Très courant. Le « farmer » cultive ou élève : en Afrique de l'Ouest, une grande partie de la population active.",
+          "example_en": "The farmer sells his maize in town.",
+          "example_fr": "L'agriculteur vend son maïs en ville."
+        },
+        {
+          "term": "crop",
+          "pos": "noun",
+          "translation_fr": "culture (récolte)",
+          "definition_en": "A plant grown in large amounts, such as maize or cotton.",
+          "explanation_fr": "Très courant. Le « crop » est une culture : maïs, coton, soja, igname…",
+          "example_en": "Cotton is the main crop in the north.",
+          "example_fr": "Le coton est la principale culture du nord."
+        },
+        {
+          "term": "livestock",
+          "pos": "noun",
+          "translation_fr": "bétail (cheptel)",
+          "definition_en": "Farm animals such as cows, goats and chickens.",
+          "explanation_fr": "Très courant. Le « livestock » (bovins, chèvres, volailles) sert aussi d'épargne dans les zones rurales.",
+          "example_en": "Livestock is a form of savings in villages.",
+          "example_fr": "Le bétail est une forme d'épargne dans les villages."
+        },
+        {
+          "term": "irrigation",
+          "pos": "noun",
+          "translation_fr": "irrigation",
+          "definition_en": "Bringing water to crops through channels or pipes.",
+          "explanation_fr": "Très courant. L'« irrigation » permet plusieurs récoltes par an et réduit la dépendance à la pluie.",
+          "example_en": "Irrigation allows two harvests a year.",
+          "example_fr": "L'irrigation permet deux récoltes par an."
+        },
+        {
+          "term": "fertiliser",
+          "pos": "noun",
+          "translation_fr": "engrais",
+          "definition_en": "A substance added to soil to help plants grow.",
+          "explanation_fr": "Très courant. Le « fertiliser » (US : fertilizer) augmente les rendements, mais son prix pèse sur les petits producteurs.",
+          "example_en": "The price of fertiliser doubled this year.",
+          "example_fr": "Le prix de l'engrais a doublé cette année.",
+          "accept": ["fertilizer"]
+        },
+        {
+          "term": "smallholder",
+          "pos": "noun",
+          "translation_fr": "petit exploitant",
+          "definition_en": "A farmer who works a small piece of land.",
+          "explanation_fr": "Plus rare, mais utile. Le « smallholder » cultive quelques hectares : il produit l'essentiel de la nourriture en Afrique.",
+          "example_en": "A smallholder often farms less than two hectares.",
+          "example_fr": "Un petit exploitant cultive souvent moins de deux hectares."
+        },
+        {
+          "term": "seed",
+          "pos": "noun",
+          "translation_fr": "semence (graine)",
+          "definition_en": "The part of a plant used to grow new plants.",
+          "explanation_fr": "Très courant. La « seed » de qualité est la première condition d'une bonne récolte.",
+          "example_en": "Good seed gives a better harvest.",
+          "example_fr": "Une bonne semence donne une meilleure récolte."
+        },
+        {
+          "term": "subsistence farming",
+          "pos": "noun",
+          "translation_fr": "agriculture de subsistance",
+          "definition_en": "Growing food mainly to feed your own family, not to sell.",
+          "explanation_fr": "Plus rare, mais utile. La « subsistence farming » produit d'abord pour nourrir la famille, avec peu de surplus à vendre.",
+          "example_en": "Subsistence farming leaves little money for school fees.",
+          "example_fr": "L'agriculture de subsistance laisse peu d'argent pour les frais de scolarité."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "The rains came late this year",
+          "fr": "Les pluies sont arrivées tard cette année"
+        },
+        {
+          "en": "We need water for the fields",
+          "fr": "Nous avons besoin d'eau pour les champs"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Farm advice",
+          "lines": [
+            {
+              "speaker": "Farmer",
+              "text": "My harvest is smaller every year on the same land."
+            }
+          ],
+          "options": [
+            "The soil may be tired. Talk to the extension service about rotating crops and using the right fertiliser.",
+            "Plant more of the same crop.",
+            "Stop farming."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "Rotation des cultures et engrais adapté : deux leviers classiques pour restaurer la fertilité."
+        }
+      ]
+    },
+    {
+      "title_en": "Selling the harvest",
+      "terms": [
+        {
+          "term": "cooperative",
+          "pos": "noun",
+          "translation_fr": "coopérative",
+          "definition_en": "A group of farmers who work together to buy, store and sell.",
+          "explanation_fr": "Très courant. La « cooperative » donne aux petits producteurs plus de poids pour vendre et acheter.",
+          "example_en": "The cooperative sells our cashew nuts directly to exporters.",
+          "example_fr": "La coopérative vend nos noix de cajou directement aux exportateurs."
+        },
+        {
+          "term": "middleman",
+          "pos": "noun",
+          "translation_fr": "intermédiaire (revendeur)",
+          "definition_en": "A person who buys from producers and sells to others.",
+          "explanation_fr": "Très courant. Le « middleman » achète au producteur et revend plus cher : utile, mais il capte une grande part de la marge.",
+          "example_en": "The middleman pays farmers very low prices.",
+          "example_fr": "L'intermédiaire paie les agriculteurs à des prix très bas."
+        },
+        {
+          "term": "farm-gate price",
+          "pos": "noun",
+          "translation_fr": "prix bord champ",
+          "definition_en": "The price paid to a farmer at the farm, before transport.",
+          "explanation_fr": "Plus rare, mais utile. Le « farm-gate price » est le prix payé au producteur, souvent bien inférieur au prix en ville.",
+          "example_en": "The farm-gate price of cocoa is set by the government.",
+          "example_fr": "Le prix bord champ du cacao est fixé par l'État."
+        },
+        {
+          "term": "storage",
+          "pos": "noun",
+          "translation_fr": "stockage",
+          "definition_en": "Keeping goods safely until they are used or sold.",
+          "explanation_fr": "Très courant. Le « storage » permet de vendre plus tard, quand les prix remontent.",
+          "example_en": "Good storage lets farmers sell when prices are higher.",
+          "example_fr": "Un bon stockage permet aux agriculteurs de vendre quand les prix sont plus élevés."
+        },
+        {
+          "term": "processing",
+          "pos": "noun",
+          "translation_fr": "transformation",
+          "definition_en": "Changing raw products into food or goods, such as maize into flour.",
+          "explanation_fr": "Très courant. La « processing » (maïs en farine, karité en beurre) crée de la valeur et des emplois.",
+          "example_en": "Processing cassava into gari doubles its value.",
+          "example_fr": "Transformer le manioc en gari double sa valeur."
+        },
+        {
+          "term": "post-harvest loss",
+          "pos": "noun",
+          "translation_fr": "perte post-récolte",
+          "definition_en": "Food lost after the harvest because of pests, heat or bad storage.",
+          "explanation_fr": "Plus rare, mais utile. La « post-harvest loss » peut atteindre 30 % des récoltes en Afrique.",
+          "example_en": "Post-harvest loss reduces farmers' income.",
+          "example_fr": "Les pertes post-récolte réduisent les revenus des agriculteurs."
+        },
+        {
+          "term": "drought",
+          "pos": "noun",
+          "translation_fr": "sécheresse",
+          "definition_en": "A long period without rain.",
+          "explanation_fr": "Très courant. La « drought » détruit les récoltes et fait monter les prix alimentaires.",
+          "example_en": "The drought destroyed half of the maize.",
+          "example_fr": "La sécheresse a détruit la moitié du maïs."
+        },
+        {
+          "term": "value addition",
+          "pos": "noun",
+          "translation_fr": "valorisation (ajout de valeur)",
+          "definition_en": "Increasing the value of a product by processing or packaging it.",
+          "explanation_fr": "Plus rare, mais utile. La « value addition » transforme sur place au lieu d'exporter brut : plus de revenus locaux.",
+          "example_en": "Value addition creates jobs in rural areas.",
+          "example_fr": "La valorisation crée des emplois en zone rurale."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Prices are low after the harvest",
+          "fr": "Les prix sont bas après la récolte"
+        },
+        {
+          "en": "We sell together to get a better price",
+          "fr": "Nous vendons ensemble pour obtenir un meilleur prix"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Low prices",
+          "lines": [
+            {
+              "speaker": "Farmer",
+              "text": "Right after the harvest, buyers pay me almost nothing."
+            }
+          ],
+          "options": [
+            "Join the cooperative: with shared storage, you can wait and sell when prices go up.",
+            "Sell everything immediately anyway.",
+            "Burn the harvest."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "Le stockage collectif évite de vendre au pire moment, juste après la récolte."
+        }
+      ]
+    },
+    {
+      "title_en": "Rural development",
+      "terms": [
+        {
+          "term": "rural area",
+          "pos": "noun",
+          "translation_fr": "zone rurale",
+          "definition_en": "The countryside, outside towns and cities.",
+          "explanation_fr": "Très courant. La « rural area » concentre souvent la pauvreté, mais aussi le potentiel agricole.",
+          "example_en": "Many young people leave the rural area for the city.",
+          "example_fr": "Beaucoup de jeunes quittent la zone rurale pour la ville."
+        },
+        {
+          "term": "rural exodus",
+          "pos": "noun",
+          "translation_fr": "exode rural",
+          "definition_en": "The movement of people from the countryside to cities.",
+          "explanation_fr": "Très courant. Le « rural exodus » vide les campagnes et fait grossir les villes.",
+          "example_en": "Rural exodus makes cities grow very fast.",
+          "example_fr": "L'exode rural fait croître les villes très vite."
+        },
+        {
+          "term": "electrification",
+          "pos": "noun",
+          "translation_fr": "électrification",
+          "definition_en": "Bringing electricity to an area.",
+          "explanation_fr": "Très courant. L'« electrification » rurale (réseau ou solaire) permet transformation, froid, étude le soir.",
+          "example_en": "Rural electrification helps small businesses.",
+          "example_fr": "L'électrification rurale aide les petites entreprises."
+        },
+        {
+          "term": "feeder road",
+          "pos": "noun",
+          "translation_fr": "piste rurale (route de desserte)",
+          "definition_en": "A small road connecting villages to main roads and markets.",
+          "explanation_fr": "Plus rare, mais utile. La « feeder road » relie les villages aux marchés : sans elle, les récoltes pourrissent.",
+          "example_en": "The new feeder road cut transport costs.",
+          "example_fr": "La nouvelle piste rurale a réduit les coûts de transport."
+        },
+        {
+          "term": "land tenure",
+          "pos": "noun",
+          "translation_fr": "régime foncier (sécurité foncière)",
+          "definition_en": "The rules about who owns or can use land.",
+          "explanation_fr": "Plus rare, mais utile. La « land tenure » incertaine décourage les investissements des agriculteurs.",
+          "example_en": "Secure land tenure encourages farmers to invest.",
+          "example_fr": "Une sécurité foncière encourage les agriculteurs à investir."
+        },
+        {
+          "term": "extension officer",
+          "pos": "noun",
+          "translation_fr": "agent de vulgarisation agricole",
+          "definition_en": "A government worker who teaches farmers new techniques.",
+          "explanation_fr": "Plus rare, mais utile. L'« extension officer » diffuse les bonnes pratiques auprès des agriculteurs.",
+          "example_en": "The extension officer showed us a new way to plant.",
+          "example_fr": "L'agent de vulgarisation nous a montré une nouvelle façon de planter."
+        },
+        {
+          "term": "mechanisation",
+          "pos": "noun",
+          "translation_fr": "mécanisation",
+          "definition_en": "Using machines instead of hand labour.",
+          "explanation_fr": "Très courant. La « mechanisation » (tracteurs, batteuses) augmente la productivité agricole.",
+          "example_en": "Mechanisation reduced the hard work in the fields.",
+          "example_fr": "La mécanisation a réduit le travail pénible aux champs.",
+          "accept": ["mechanization"]
+        },
+        {
+          "term": "off-farm income",
+          "pos": "noun",
+          "translation_fr": "revenu non agricole",
+          "definition_en": "Money a rural family earns outside farming.",
+          "explanation_fr": "Plus rare, mais utile. L'« off-farm income » (commerce, artisanat, moto-taxi) protège contre une mauvaise saison.",
+          "example_en": "Off-farm income helps families during bad seasons.",
+          "example_fr": "Les revenus non agricoles aident les familles pendant les mauvaises saisons."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "The road to the market is very bad",
+          "fr": "La route du marché est très mauvaise"
+        },
+        {
+          "en": "Young people leave the village",
+          "fr": "Les jeunes quittent le village"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Village meeting",
+          "lines": [
+            {
+              "speaker": "Village chief",
+              "text": "Our tomatoes rot before they reach the market."
+            }
+          ],
+          "options": [
+            "A better feeder road and a small processing unit would help. We can present a project to the district together.",
+            "Grow fewer tomatoes.",
+            "Eat all the tomatoes."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "Infrastructure et transformation locale réduisent les pertes et augmentent les revenus."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,322 @@
+{
+  "level": "B1",
+  "title_en": "Open source & packages",
+  "title_fr": "Open source et paquets logiciels",
+  "lessons": [
+    {
+      "title_en": "Packages & versions",
+      "terms": [
+        {
+          "term": "package",
+          "pos": "noun",
+          "translation_fr": "paquet (package)",
+          "definition_en": "A bundle of reusable code you can install in a project.",
+          "explanation_fr": "Très courant. Un « package » s'installe avec un gestionnaire (npm, pip, composer).",
+          "example_en": "Install the package with npm.",
+          "example_fr": "Installe le paquet avec npm."
+        },
+        {
+          "term": "package manager",
+          "pos": "noun",
+          "translation_fr": "gestionnaire de paquets",
+          "definition_en": "A tool that installs and updates the libraries of a project.",
+          "explanation_fr": "Très courant. Le « package manager » (npm, pip, apt) installe et met à jour les dépendances.",
+          "example_en": "npm is the package manager for JavaScript.",
+          "example_fr": "npm est le gestionnaire de paquets de JavaScript."
+        },
+        {
+          "term": "version number",
+          "pos": "noun",
+          "translation_fr": "numéro de version",
+          "definition_en": "The number that identifies a release, such as 2.4.1.",
+          "explanation_fr": "Très courant. Le « version number » indique quelle version tu utilises.",
+          "example_en": "Check the version number before you report a bug.",
+          "example_fr": "Vérifie le numéro de version avant de signaler un bug."
+        },
+        {
+          "term": "third-party",
+          "pos": "adjective",
+          "translation_fr": "tiers (externe)",
+          "definition_en": "Made by another company or person, not by your team.",
+          "explanation_fr": "Très courant. Un service « third-party » vient de l'extérieur : il faut lui faire confiance… ou le vérifier.",
+          "example_en": "We use a third-party service for payments.",
+          "example_fr": "Nous utilisons un service tiers pour les paiements."
+        },
+        {
+          "term": "breaking change",
+          "pos": "noun",
+          "translation_fr": "changement incompatible",
+          "definition_en": "An update that makes old code stop working.",
+          "explanation_fr": "Très courant. Un « breaking change » oblige à adapter ton code. On l'annonce dans les notes de version.",
+          "example_en": "Version 3 has a breaking change in the login API.",
+          "example_fr": "La version 3 contient un changement incompatible dans l'API de connexion."
+        },
+        {
+          "term": "lock file",
+          "pos": "noun",
+          "translation_fr": "fichier de verrouillage",
+          "definition_en": "A file that records the exact versions of all installed packages.",
+          "explanation_fr": "Plus rare, mais utile. Le « lock file » (package-lock.json) garantit que tout le monde installe les mêmes versions.",
+          "example_en": "Commit the lock file with your code.",
+          "example_fr": "Commite le fichier de verrouillage avec ton code."
+        },
+        {
+          "term": "deprecated",
+          "pos": "adjective",
+          "translation_fr": "obsolète (déprécié)",
+          "definition_en": "Still working, but planned for removal; you should stop using it.",
+          "explanation_fr": "Très courant. « Deprecated » = encore utilisable mais bientôt supprimé : remplace-le.",
+          "example_en": "This function is deprecated, use the new one.",
+          "example_fr": "Cette fonction est obsolète, utilise la nouvelle."
+        },
+        {
+          "term": "semantic versioning",
+          "pos": "noun",
+          "translation_fr": "versionnage sémantique",
+          "definition_en": "A rule for version numbers: major.minor.patch.",
+          "explanation_fr": "Plus rare, mais utile. Le « semantic versioning » (SemVer) : 2.0.0 = changement incompatible, 1.3.0 = nouveauté, 1.2.1 = correctif.",
+          "example_en": "Semantic versioning tells you if an update is safe.",
+          "example_fr": "Le versionnage sémantique te dit si une mise à jour est sans risque."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Update the packages once a month",
+          "fr": "Mets à jour les paquets une fois par mois"
+        },
+        {
+          "en": "This version is no longer supported",
+          "fr": "Cette version n'est plus prise en charge"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Risky update",
+          "lines": [
+            {
+              "speaker": "Colleague",
+              "text": "The library moved from version 2 to version 3. Should we update today?"
+            }
+          ],
+          "options": [
+            "Let's read the changelog first. A new major version often has breaking changes.",
+            "Yes, update everything without reading.",
+            "Never update anything."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "« A new major version often has breaking changes » = « Une nouvelle version majeure contient souvent des changements incompatibles ». On lit avant de mettre à jour."
+        }
+      ]
+    },
+    {
+      "title_en": "Open source community",
+      "terms": [
+        {
+          "term": "open source",
+          "pos": "adjective",
+          "translation_fr": "open source (code ouvert)",
+          "definition_en": "Software whose code is public and free to use, change and share.",
+          "explanation_fr": "Très courant. Un logiciel « open source » (Linux, Firefox) a un code public que chacun peut améliorer.",
+          "example_en": "Most of the web runs on open source software.",
+          "example_fr": "La majeure partie du web tourne sur des logiciels open source."
+        },
+        {
+          "term": "contributor",
+          "pos": "noun",
+          "translation_fr": "contributeur",
+          "definition_en": "A person who adds code, documentation or ideas to a project.",
+          "explanation_fr": "Très courant. Un « contributor » participe au projet, souvent bénévolement.",
+          "example_en": "She became a contributor to a famous project.",
+          "example_fr": "Elle est devenue contributrice d'un projet célèbre."
+        },
+        {
+          "term": "maintainer",
+          "pos": "noun",
+          "translation_fr": "mainteneur",
+          "definition_en": "A person responsible for a project, who reviews and accepts changes.",
+          "explanation_fr": "Très courant. Le « maintainer » décide de ce qui entre dans le projet.",
+          "example_en": "The maintainer accepted my pull request.",
+          "example_fr": "Le mainteneur a accepté ma pull request."
+        },
+        {
+          "term": "issue tracker",
+          "pos": "noun",
+          "translation_fr": "outil de suivi des tickets",
+          "definition_en": "The place where a project lists its bugs and requests.",
+          "explanation_fr": "Très courant. L'« issue tracker » (GitHub Issues, Jira) recense bugs et demandes.",
+          "example_en": "Search the issue tracker before you report a bug.",
+          "example_fr": "Cherche dans l'outil de suivi avant de signaler un bug."
+        },
+        {
+          "term": "changelog",
+          "pos": "noun",
+          "translation_fr": "journal des modifications",
+          "definition_en": "A file that lists the changes in each version.",
+          "explanation_fr": "Très courant. Le « changelog » résume les nouveautés et corrections de chaque version.",
+          "example_en": "The changelog lists three security fixes.",
+          "example_fr": "Le journal des modifications liste trois correctifs de sécurité."
+        },
+        {
+          "term": "code of conduct",
+          "pos": "noun",
+          "translation_fr": "code de conduite",
+          "definition_en": "The rules of behaviour for people in a community.",
+          "explanation_fr": "Plus rare, mais utile. Le « code of conduct » fixe les règles de respect entre contributeurs.",
+          "example_en": "Read the code of conduct before you join the discussion.",
+          "example_fr": "Lis le code de conduite avant de participer à la discussion."
+        },
+        {
+          "term": "upstream",
+          "pos": "adverb",
+          "translation_fr": "en amont (projet d'origine)",
+          "definition_en": "In or towards the original project that others copy from.",
+          "explanation_fr": "Plus rare, mais utile. « Upstream » = le projet d'origine. « Send the fix upstream » = proposer la correction au projet source.",
+          "example_en": "Send your fix upstream so everyone benefits.",
+          "example_fr": "Envoie ta correction au projet d'origine pour que tout le monde en profite."
+        },
+        {
+          "term": "good first issue",
+          "pos": "noun",
+          "translation_fr": "ticket pour débutant",
+          "definition_en": "A simple task labelled for new contributors.",
+          "explanation_fr": "Plus rare, mais utile. Les « good first issues » sont faciles : la meilleure porte d'entrée dans l'open source.",
+          "example_en": "Start with a good first issue to learn the project.",
+          "example_fr": "Commence par un ticket pour débutant pour découvrir le projet."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Anyone can read the source code",
+          "fr": "Tout le monde peut lire le code source"
+        },
+        {
+          "en": "Thank you for your contribution",
+          "fr": "Merci pour ta contribution"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Your first contribution",
+          "lines": [
+            {
+              "speaker": "Friend",
+              "text": "I want to contribute to open source, but I don't know where to start."
+            }
+          ],
+          "options": [
+            "Look for a good first issue on a project you use, and read the contributing guide.",
+            "Rewrite the whole project alone.",
+            "Open source is only for experts."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "« Look for a good first issue » = « Cherche un ticket pour débutant ». La meilleure façon de commencer."
+        }
+      ]
+    },
+    {
+      "title_en": "Documentation & developer tools",
+      "terms": [
+        {
+          "term": "README",
+          "pos": "noun",
+          "translation_fr": "fichier README",
+          "definition_en": "The first file of a project, explaining what it does and how to use it.",
+          "explanation_fr": "Très courant. Le « README » est la vitrine du projet : installation, usage, exemples.",
+          "example_en": "The README explains how to install the app.",
+          "example_fr": "Le README explique comment installer l'appli."
+        },
+        {
+          "term": "tutorial",
+          "pos": "noun",
+          "translation_fr": "tutoriel",
+          "definition_en": "A step-by-step guide to learn how to do something.",
+          "explanation_fr": "Très courant. Un « tutorial » guide pas à pas l'apprentissage d'un outil.",
+          "example_en": "Follow the tutorial to build your first app.",
+          "example_fr": "Suis le tutoriel pour créer ta première appli."
+        },
+        {
+          "term": "code snippet",
+          "pos": "noun",
+          "translation_fr": "extrait de code",
+          "definition_en": "A small piece of code that shows how to do something.",
+          "explanation_fr": "Très courant. Un « code snippet » est un court extrait de code, à copier et adapter.",
+          "example_en": "Copy this code snippet into your project.",
+          "example_fr": "Copie cet extrait de code dans ton projet."
+        },
+        {
+          "term": "SDK",
+          "pos": "noun",
+          "translation_fr": "kit de développement (SDK)",
+          "definition_en": "Software Development Kit: tools and libraries to build for a platform.",
+          "explanation_fr": "Très courant. Un « SDK » (Android SDK, SDK de paiement) fournit tout pour intégrer un service.",
+          "example_en": "The payment company gives us an SDK.",
+          "example_fr": "La société de paiement nous fournit un SDK."
+        },
+        {
+          "term": "API key",
+          "pos": "noun",
+          "translation_fr": "clé d'API",
+          "definition_en": "A secret code that identifies your application when it calls an API.",
+          "explanation_fr": "Très courant. L'« API key » est un secret : ne la publie jamais dans ton code !",
+          "example_en": "Never put your API key on GitHub.",
+          "example_fr": "Ne mets jamais ta clé d'API sur GitHub."
+        },
+        {
+          "term": "webhook",
+          "pos": "noun",
+          "translation_fr": "webhook (notification HTTP)",
+          "definition_en": "A message a service sends automatically to your server when an event happens.",
+          "explanation_fr": "Plus rare, mais utile. Un « webhook » prévient ton serveur, par exemple quand un paiement est validé.",
+          "example_en": "The webhook tells us when a payment succeeds.",
+          "example_fr": "Le webhook nous prévient quand un paiement réussit."
+        },
+        {
+          "term": "sandbox",
+          "pos": "noun",
+          "translation_fr": "bac à sable (environnement de test)",
+          "definition_en": "A safe test environment where nothing real happens.",
+          "explanation_fr": "Plus rare, mais utile. La « sandbox » permet de tester un paiement sans vrai argent.",
+          "example_en": "Test the payments in the sandbox first.",
+          "example_fr": "Teste d'abord les paiements dans l'environnement de test."
+        },
+        {
+          "term": "quickstart",
+          "pos": "noun",
+          "translation_fr": "guide de démarrage rapide",
+          "definition_en": "A short guide to start using a tool in a few minutes.",
+          "explanation_fr": "Plus rare, mais utile. Le « quickstart » donne le minimum pour démarrer en quelques minutes.",
+          "example_en": "The quickstart takes only ten minutes.",
+          "example_fr": "Le guide de démarrage rapide ne prend que dix minutes."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Read the documentation first",
+          "fr": "Lis d'abord la documentation"
+        },
+        {
+          "en": "Keep your keys secret",
+          "fr": "Garde tes clés secrètes"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Security mistake",
+          "lines": [
+            {
+              "speaker": "Colleague",
+              "text": "I pushed our API key to the public repository by mistake."
+            }
+          ],
+          "options": [
+            "Let's revoke that key now, create a new one and store it in an environment variable.",
+            "It's fine, nobody reads GitHub.",
+            "Just delete the line, that is enough."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "« Revoke that key now » = « Révoque cette clé tout de suite ». Une clé publiée est compromise, même supprimée ensuite."
+        }
+      ]
+    }
+  ]
+}

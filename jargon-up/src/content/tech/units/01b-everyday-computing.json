@@ -1,0 +1,322 @@
+{
+  "level": "A2",
+  "title_en": "Everyday computing",
+  "title_fr": "L'informatique au quotidien",
+  "lessons": [
+    {
+      "title_en": "Files & folders",
+      "terms": [
+        {
+          "term": "file",
+          "pos": "noun",
+          "translation_fr": "fichier",
+          "definition_en": "A named piece of data stored on a computer, such as a document or a photo.",
+          "explanation_fr": "Très courant. Un « file » est un fichier : document, photo, programme…",
+          "example_en": "Save the file before you close the window.",
+          "example_fr": "Enregistre le fichier avant de fermer la fenêtre."
+        },
+        {
+          "term": "folder",
+          "pos": "noun",
+          "translation_fr": "dossier",
+          "definition_en": "A place on a computer where you group files together.",
+          "explanation_fr": "Très courant. Un « folder » est un dossier qui range plusieurs fichiers.",
+          "example_en": "Put all the invoices in one folder.",
+          "example_fr": "Mets toutes les factures dans un seul dossier."
+        },
+        {
+          "term": "download",
+          "pos": "verb",
+          "translation_fr": "télécharger (vers son appareil)",
+          "definition_en": "To copy a file from the internet to your device.",
+          "explanation_fr": "Très courant. « Download » = récupérer un fichier depuis Internet. Le contraire est « upload ».",
+          "example_en": "Download the report from the shared link.",
+          "example_fr": "Télécharge le rapport depuis le lien partagé."
+        },
+        {
+          "term": "upload",
+          "pos": "verb",
+          "translation_fr": "téléverser (mettre en ligne)",
+          "definition_en": "To send a file from your device to the internet or a server.",
+          "explanation_fr": "Très courant. « Upload » = envoyer un fichier en ligne, par exemple sur un formulaire ou un drive.",
+          "example_en": "Upload your CV in PDF format.",
+          "example_fr": "Téléverse ton CV au format PDF."
+        },
+        {
+          "term": "rename",
+          "pos": "verb",
+          "translation_fr": "renommer",
+          "definition_en": "To give a file or a folder a new name.",
+          "explanation_fr": "Très courant. « Rename » = changer le nom d'un fichier ou d'un dossier.",
+          "example_en": "Rename the file with today's date.",
+          "example_fr": "Renomme le fichier avec la date du jour."
+        },
+        {
+          "term": "file extension",
+          "pos": "noun",
+          "translation_fr": "extension de fichier",
+          "definition_en": "The letters after the dot in a file name, such as .pdf or .docx.",
+          "explanation_fr": "Plus rare, mais utile. L'extension indique le type de fichier (.pdf, .jpg, .xlsx) : utile quand un fichier refuse de s'ouvrir.",
+          "example_en": "This file extension is .xlsx, so open it with Excel.",
+          "example_fr": "Cette extension de fichier est .xlsx : ouvre-le avec Excel."
+        },
+        {
+          "term": "desktop",
+          "pos": "noun",
+          "translation_fr": "bureau (écran d'accueil)",
+          "definition_en": "The main screen of a computer, where you see icons and windows.",
+          "explanation_fr": "Très courant. Le « desktop » est le bureau de l'ordinateur. Le mot désigne aussi un ordinateur fixe.",
+          "example_en": "I saved the photo on the desktop.",
+          "example_fr": "J'ai enregistré la photo sur le bureau."
+        },
+        {
+          "term": "zip file",
+          "pos": "noun",
+          "translation_fr": "fichier compressé (ZIP)",
+          "definition_en": "One file that contains several compressed files.",
+          "explanation_fr": "Plus rare, mais utile. Un « zip file » regroupe et compresse plusieurs fichiers pour les envoyer plus facilement.",
+          "example_en": "Send me all the photos in a zip file.",
+          "example_fr": "Envoie-moi toutes les photos dans un fichier compressé."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Save your work every ten minutes",
+          "fr": "Enregistre ton travail toutes les dix minutes"
+        },
+        {
+          "en": "I cannot find the folder",
+          "fr": "Je ne trouve pas le dossier"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Office",
+          "lines": [
+            {
+              "speaker": "Colleague",
+              "text": "I need the contract you signed yesterday. Can you send it?"
+            }
+          ],
+          "options": [
+            "Sure, I will upload it to the shared folder now.",
+            "Sure, I will rename my computer.",
+            "No, files are not my job."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "« I will upload it to the shared folder » = « Je vais le téléverser dans le dossier partagé ». Réponse claire et professionnelle."
+        }
+      ]
+    },
+    {
+      "title_en": "Keyboard & mouse",
+      "terms": [
+        {
+          "term": "mouse",
+          "pos": "noun",
+          "translation_fr": "souris",
+          "definition_en": "A small device you move with your hand to point and click on the screen.",
+          "explanation_fr": "Très courant. La « mouse » est la souris de l'ordinateur.",
+          "example_en": "My mouse stopped working this morning.",
+          "example_fr": "Ma souris ne marche plus depuis ce matin."
+        },
+        {
+          "term": "click",
+          "pos": "verb",
+          "translation_fr": "cliquer",
+          "definition_en": "To press a button on the mouse or touch an item on the screen.",
+          "explanation_fr": "Très courant. « Click » = cliquer. « Click on the link » = clique sur le lien.",
+          "example_en": "Click the blue button to continue.",
+          "example_fr": "Clique sur le bouton bleu pour continuer."
+        },
+        {
+          "term": "scroll",
+          "pos": "verb",
+          "translation_fr": "faire défiler",
+          "definition_en": "To move up or down a page on the screen.",
+          "explanation_fr": "Très courant. « Scroll down » = faire défiler vers le bas.",
+          "example_en": "Scroll down to read the rest of the page.",
+          "example_fr": "Fais défiler vers le bas pour lire la suite de la page."
+        },
+        {
+          "term": "copy and paste",
+          "pos": "verb",
+          "translation_fr": "copier-coller",
+          "definition_en": "To copy text or a file and put it somewhere else.",
+          "explanation_fr": "Très courant. « Copy and paste » = copier-coller (Ctrl+C puis Ctrl+V).",
+          "example_en": "Copy and paste the address into the email.",
+          "example_fr": "Copie-colle l'adresse dans l'e-mail."
+        },
+        {
+          "term": "keyboard shortcut",
+          "pos": "noun",
+          "translation_fr": "raccourci clavier",
+          "definition_en": "A combination of keys that does an action quickly.",
+          "explanation_fr": "Très courant. Un « keyboard shortcut » fait gagner du temps : Ctrl+S pour enregistrer, Ctrl+Z pour annuler.",
+          "example_en": "The keyboard shortcut Ctrl+Z cancels your last action.",
+          "example_fr": "Le raccourci clavier Ctrl+Z annule ta dernière action."
+        },
+        {
+          "term": "drag and drop",
+          "pos": "verb",
+          "translation_fr": "glisser-déposer",
+          "definition_en": "To move an item by holding it with the mouse and releasing it somewhere else.",
+          "explanation_fr": "Plus rare, mais utile. « Drag and drop » = glisser-déposer un fichier ou un élément.",
+          "example_en": "Drag and drop the photo into the folder.",
+          "example_fr": "Glisse-dépose la photo dans le dossier."
+        },
+        {
+          "term": "screenshot",
+          "pos": "noun",
+          "translation_fr": "capture d'écran",
+          "definition_en": "A picture of what is on your screen.",
+          "explanation_fr": "Très courant. Un « screenshot » est une capture d'écran : très utile pour montrer un problème au support.",
+          "example_en": "Send me a screenshot of the error.",
+          "example_fr": "Envoie-moi une capture d'écran de l'erreur."
+        },
+        {
+          "term": "right-click",
+          "pos": "verb",
+          "translation_fr": "faire un clic droit",
+          "definition_en": "To press the right button of the mouse to open a menu of options.",
+          "explanation_fr": "Plus rare, mais utile. « Right-click » = clic droit, qui ouvre un menu d'options cachées.",
+          "example_en": "Right-click the file and choose Delete.",
+          "example_fr": "Fais un clic droit sur le fichier et choisis Supprimer."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Click here to open the file",
+          "fr": "Clique ici pour ouvrir le fichier"
+        },
+        {
+          "en": "Take a screenshot of the problem",
+          "fr": "Fais une capture d'écran du problème"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Helping a colleague",
+          "lines": [
+            {
+              "speaker": "Colleague",
+              "text": "How do I copy this table into my report?"
+            }
+          ],
+          "options": [
+            "Select it, then use the keyboard shortcut Ctrl+C and Ctrl+V.",
+            "Print it and type it again.",
+            "Restart the computer twice."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "« Use the keyboard shortcut Ctrl+C and Ctrl+V » = « Utilise le raccourci clavier Ctrl+C puis Ctrl+V » : la méthode la plus rapide."
+        }
+      ]
+    },
+    {
+      "title_en": "System & accounts",
+      "terms": [
+        {
+          "term": "operating system",
+          "pos": "noun",
+          "translation_fr": "système d'exploitation",
+          "definition_en": "The main software that runs a computer, such as Windows, macOS or Android.",
+          "explanation_fr": "Très courant. L'« operating system » (OS) est le logiciel de base qui fait tourner l'appareil.",
+          "example_en": "Which operating system is on your laptop?",
+          "example_fr": "Quel système d'exploitation y a-t-il sur ton ordinateur portable ?"
+        },
+        {
+          "term": "user account",
+          "pos": "noun",
+          "translation_fr": "compte utilisateur",
+          "definition_en": "A personal space on a computer or a website, with a name and a password.",
+          "explanation_fr": "Très courant. Un « user account » est ton compte personnel, avec ton nom et ton mot de passe.",
+          "example_en": "Each employee has a user account.",
+          "example_fr": "Chaque employé a un compte utilisateur."
+        },
+        {
+          "term": "sign out",
+          "pos": "verb",
+          "translation_fr": "se déconnecter",
+          "definition_en": "To leave your account on a website or a computer.",
+          "explanation_fr": "Très courant. « Sign out » (ou « log out ») = se déconnecter. Important sur un ordinateur partagé.",
+          "example_en": "Always sign out on a shared computer.",
+          "example_fr": "Déconnecte-toi toujours sur un ordinateur partagé."
+        },
+        {
+          "term": "default",
+          "pos": "noun",
+          "translation_fr": "valeur par défaut",
+          "definition_en": "The setting a computer uses when you do not choose another one.",
+          "explanation_fr": "Plus rare, mais utile. « By default » = par défaut, sans changement de ta part.",
+          "example_en": "The default language is English, but you can change it.",
+          "example_fr": "La langue par défaut est l'anglais, mais tu peux la changer."
+        },
+        {
+          "term": "task manager",
+          "pos": "noun",
+          "translation_fr": "gestionnaire des tâches",
+          "definition_en": "A tool that shows the programs running and lets you stop them.",
+          "explanation_fr": "Plus rare, mais utile. Le « task manager » (Ctrl+Maj+Échap) permet de fermer un programme bloqué.",
+          "example_en": "Open the task manager to close the frozen program.",
+          "example_fr": "Ouvre le gestionnaire des tâches pour fermer le programme bloqué."
+        },
+        {
+          "term": "administrator",
+          "pos": "noun",
+          "translation_fr": "administrateur",
+          "definition_en": "A person or account with full control over a computer or a system.",
+          "explanation_fr": "Très courant. L'« administrator » (admin) peut installer des logiciels et gérer les comptes.",
+          "example_en": "Ask the administrator to install the software.",
+          "example_fr": "Demande à l'administrateur d'installer le logiciel."
+        },
+        {
+          "term": "restart",
+          "pos": "verb",
+          "translation_fr": "redémarrer",
+          "definition_en": "To turn a computer off and on again.",
+          "explanation_fr": "Très courant. « Restart » = redémarrer. Souvent la première solution à un problème.",
+          "example_en": "Restart your computer after the update.",
+          "example_fr": "Redémarre ton ordinateur après la mise à jour."
+        },
+        {
+          "term": "shut down",
+          "pos": "verb",
+          "translation_fr": "éteindre",
+          "definition_en": "To turn off a computer completely.",
+          "explanation_fr": "Très courant. « Shut down » = éteindre complètement l'ordinateur.",
+          "example_en": "Shut down your computer before you leave.",
+          "example_fr": "Éteins ton ordinateur avant de partir."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Sign out before you leave the office",
+          "fr": "Déconnecte-toi avant de quitter le bureau"
+        },
+        {
+          "en": "The computer will restart in five minutes",
+          "fr": "L'ordinateur va redémarrer dans cinq minutes"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Shared computer",
+          "lines": [
+            {
+              "speaker": "Manager",
+              "text": "You used the reception computer this morning. Your email was still open."
+            }
+          ],
+          "options": [
+            "Sorry, I forgot to sign out. I will be careful next time.",
+            "That is fine, everybody can read my emails.",
+            "The computer is broken."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "« I forgot to sign out » = « J'ai oublié de me déconnecter ». On reconnaît l'erreur et on rassure."
+        }
+      ]
+    }
+  ]
+}

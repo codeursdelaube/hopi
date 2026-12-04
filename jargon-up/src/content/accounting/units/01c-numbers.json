@@ -1,0 +1,322 @@
+{
+  "level": "A2",
+  "title_en": "Numbers & calculations at work",
+  "title_fr": "Les chiffres et les calculs au travail",
+  "lessons": [
+    {
+      "title_en": "Reading numbers",
+      "terms": [
+        {
+          "term": "decimal point",
+          "pos": "noun",
+          "translation_fr": "virgule (décimale)",
+          "definition_en": "The dot that separates whole numbers from parts, as in 2.5.",
+          "explanation_fr": "Très courant. En anglais, la « decimal point » est un point : 2.5 = 2,5 en français.",
+          "example_en": "Be careful: in English the decimal point is a dot.",
+          "example_fr": "Attention : en anglais, la virgule décimale est un point."
+        },
+        {
+          "term": "thousand separator",
+          "pos": "noun",
+          "translation_fr": "séparateur des milliers",
+          "definition_en": "The sign that separates groups of three digits, such as the comma in 1,000.",
+          "explanation_fr": "Plus rare, mais utile. En anglais, le « thousand separator » est une virgule : 1,000,000 = 1 000 000.",
+          "example_en": "The comma is the thousand separator in English.",
+          "example_fr": "La virgule est le séparateur des milliers en anglais."
+        },
+        {
+          "term": "round up",
+          "pos": "verb",
+          "translation_fr": "arrondir au supérieur",
+          "definition_en": "To change a number to the next higher whole number or unit.",
+          "explanation_fr": "Très courant. « Round up » = arrondir vers le haut (2,3 → 3).",
+          "example_en": "Round up the price to the nearest hundred francs.",
+          "example_fr": "Arrondis le prix à la centaine de francs supérieure."
+        },
+        {
+          "term": "round down",
+          "pos": "verb",
+          "translation_fr": "arrondir à l'inférieur",
+          "definition_en": "To change a number to the next lower whole number or unit.",
+          "explanation_fr": "Très courant. « Round down » = arrondir vers le bas (2,7 → 2).",
+          "example_en": "We round down the hours worked.",
+          "example_fr": "Nous arrondissons les heures travaillées à l'inférieur."
+        },
+        {
+          "term": "subtotal",
+          "pos": "noun",
+          "translation_fr": "sous-total",
+          "definition_en": "The total of part of a list, before adding taxes or other items.",
+          "explanation_fr": "Très courant. Le « subtotal » est le montant avant taxes, remises ou frais de livraison.",
+          "example_en": "The subtotal is 50,000 francs before VAT.",
+          "example_fr": "Le sous-total est de 50 000 francs avant TVA."
+        },
+        {
+          "term": "negative number",
+          "pos": "noun",
+          "translation_fr": "nombre négatif",
+          "definition_en": "A number below zero, often shown with a minus sign or in brackets.",
+          "explanation_fr": "Plus rare, mais utile. En finance, un « negative number » s'écrit souvent entre parenthèses : (500) = –500.",
+          "example_en": "A negative number in brackets means a loss.",
+          "example_fr": "Un nombre négatif entre parenthèses signifie une perte."
+        },
+        {
+          "term": "estimate",
+          "pos": "noun",
+          "translation_fr": "estimation",
+          "definition_en": "A calculated guess of a number or a cost.",
+          "explanation_fr": "Très courant. Une « estimate » est une estimation, pas un chiffre définitif.",
+          "example_en": "This is only an estimate, the final cost may change.",
+          "example_fr": "Ce n'est qu'une estimation, le coût final peut changer."
+        },
+        {
+          "term": "grand total",
+          "pos": "noun",
+          "translation_fr": "total général",
+          "definition_en": "The final total after adding all the subtotals.",
+          "explanation_fr": "Très courant. Le « grand total » additionne tous les sous-totaux : c'est le montant à payer.",
+          "example_en": "The grand total includes delivery and taxes.",
+          "example_fr": "Le total général inclut la livraison et les taxes."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Check the figures twice",
+          "fr": "Vérifie les chiffres deux fois"
+        },
+        {
+          "en": "The total is wrong by ten francs",
+          "fr": "Le total est faux de dix francs"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Reading a report",
+          "lines": [
+            {
+              "speaker": "English-speaking client",
+              "text": "Your report says 1.500 dollars. Is that one and a half dollars?"
+            }
+          ],
+          "options": [
+            "Sorry for the confusion. It is one thousand five hundred dollars, so 1,500 in English format.",
+            "Yes, it is one and a half dollars.",
+            "Numbers are the same everywhere."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "En anglais, la virgule sépare les milliers et le point les décimales : 1,500 = mille cinq cents."
+        }
+      ]
+    },
+    {
+      "title_en": "Basic calculations",
+      "terms": [
+        {
+          "term": "add up",
+          "pos": "verb",
+          "translation_fr": "additionner",
+          "definition_en": "To calculate the total of several numbers.",
+          "explanation_fr": "Très courant. « Add up » = additionner. « It doesn't add up » = ça ne colle pas (aussi au sens figuré).",
+          "example_en": "Add up all the receipts of the week.",
+          "example_fr": "Additionne tous les reçus de la semaine."
+        },
+        {
+          "term": "subtract",
+          "pos": "verb",
+          "translation_fr": "soustraire",
+          "definition_en": "To take one number away from another.",
+          "explanation_fr": "Très courant. « Subtract » = soustraire. 10 – 3 = « ten minus three ».",
+          "example_en": "Subtract the discount from the price.",
+          "example_fr": "Soustrais la remise du prix."
+        },
+        {
+          "term": "multiply",
+          "pos": "verb",
+          "translation_fr": "multiplier",
+          "definition_en": "To add a number to itself a certain number of times.",
+          "explanation_fr": "Très courant. « Multiply » = multiplier. 4 × 5 = « four times five ».",
+          "example_en": "Multiply the unit price by the quantity.",
+          "example_fr": "Multiplie le prix unitaire par la quantité."
+        },
+        {
+          "term": "divide",
+          "pos": "verb",
+          "translation_fr": "diviser",
+          "definition_en": "To split a number into equal parts.",
+          "explanation_fr": "Très courant. « Divide » = diviser. 10 ÷ 2 = « ten divided by two ».",
+          "example_en": "Divide the cost by the number of employees.",
+          "example_fr": "Divise le coût par le nombre d'employés."
+        },
+        {
+          "term": "average",
+          "pos": "noun",
+          "translation_fr": "moyenne",
+          "definition_en": "The result of adding numbers and dividing by how many there are.",
+          "explanation_fr": "Très courant. L'« average » (moyenne) : on additionne puis on divise par le nombre de valeurs.",
+          "example_en": "The average sale is 12,000 francs.",
+          "example_fr": "La vente moyenne est de 12 000 francs."
+        },
+        {
+          "term": "ratio",
+          "pos": "noun",
+          "translation_fr": "rapport (ratio)",
+          "definition_en": "A comparison between two numbers, such as 2 to 1.",
+          "explanation_fr": "Très courant. Un « ratio » compare deux grandeurs : 3 clients pour 1 vendeur = un ratio de 3:1.",
+          "example_en": "The ratio of staff to customers is too low.",
+          "example_fr": "Le rapport entre personnel et clients est trop faible."
+        },
+        {
+          "term": "sum",
+          "pos": "noun",
+          "translation_fr": "somme",
+          "definition_en": "The result of adding numbers; also an amount of money.",
+          "explanation_fr": "Très courant. « Sum » = somme (résultat d'une addition ou montant d'argent).",
+          "example_en": "A large sum was paid in cash.",
+          "example_fr": "Une grosse somme a été payée en espèces."
+        },
+        {
+          "term": "fraction",
+          "pos": "noun",
+          "translation_fr": "fraction",
+          "definition_en": "A part of a whole number, such as 1/2 or 3/4.",
+          "explanation_fr": "Plus rare, mais utile. Une « fraction » : 1/2 = « one half », 1/4 = « a quarter », 3/4 = « three quarters ».",
+          "example_en": "Only a small fraction of customers pay late.",
+          "example_fr": "Seule une petite fraction des clients paie en retard."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "These numbers do not add up",
+          "fr": "Ces chiffres ne collent pas"
+        },
+        {
+          "en": "Divide the bill between four people",
+          "fr": "Partage la note entre quatre personnes"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Splitting costs",
+          "lines": [
+            {
+              "speaker": "Colleague",
+              "text": "The team lunch cost 60,000 francs for six people. How much each?"
+            }
+          ],
+          "options": [
+            "We divide 60,000 by 6, so each person pays 10,000 francs.",
+            "We multiply 60,000 by 6.",
+            "Everybody pays 60,000."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "« We divide 60,000 by 6 » = « On divise 60 000 par 6 ». Résultat : 10 000 francs chacun."
+        }
+      ]
+    },
+    {
+      "title_en": "Growth & comparison",
+      "terms": [
+        {
+          "term": "growth rate",
+          "pos": "noun",
+          "translation_fr": "taux de croissance",
+          "definition_en": "The percentage by which something increases over a period.",
+          "explanation_fr": "Très courant. Le « growth rate » mesure l'augmentation en pourcentage sur une période.",
+          "example_en": "Our growth rate this year is 8 percent.",
+          "example_fr": "Notre taux de croissance cette année est de 8 pour cent."
+        },
+        {
+          "term": "double",
+          "pos": "verb",
+          "translation_fr": "doubler",
+          "definition_en": "To become twice as big.",
+          "explanation_fr": "Très courant. « Double » = doubler (× 2).",
+          "example_en": "Sales will double during the holidays.",
+          "example_fr": "Les ventes vont doubler pendant les fêtes."
+        },
+        {
+          "term": "halve",
+          "pos": "verb",
+          "translation_fr": "diviser par deux",
+          "definition_en": "To reduce something to half its size.",
+          "explanation_fr": "Plus rare, mais utile. « Halve » (prononcé « hav ») = réduire de moitié.",
+          "example_en": "We must halve our transport costs.",
+          "example_fr": "Nous devons diviser par deux nos coûts de transport."
+        },
+        {
+          "term": "decline",
+          "pos": "noun",
+          "translation_fr": "baisse (déclin)",
+          "definition_en": "A decrease in quantity, value or quality.",
+          "explanation_fr": "Très courant. « Decline » = baisse. On l'utilise aussi comme verbe : sales declined.",
+          "example_en": "There was a sharp decline in orders in August.",
+          "example_fr": "Il y a eu une forte baisse des commandes en août."
+        },
+        {
+          "term": "percentage point",
+          "pos": "noun",
+          "translation_fr": "point de pourcentage",
+          "definition_en": "The simple difference between two percentages.",
+          "explanation_fr": "Plus rare, mais utile. Passer de 10 % à 12 % = +2 « percentage points », mais +20 % en relatif. Une nuance clé !",
+          "example_en": "The margin rose by one percentage point.",
+          "example_fr": "La marge a augmenté d'un point de pourcentage."
+        },
+        {
+          "term": "year-on-year",
+          "pos": "adjective",
+          "translation_fr": "sur un an (en glissement annuel)",
+          "definition_en": "Compared with the same period of the previous year.",
+          "explanation_fr": "Plus rare, mais utile. « Year-on-year » (YoY) compare avec la même période l'an dernier : mars 2026 vs mars 2025.",
+          "example_en": "Year-on-year sales grew by 15 percent.",
+          "example_fr": "Les ventes ont augmenté de 15 pour cent sur un an."
+        },
+        {
+          "term": "peak",
+          "pos": "noun",
+          "translation_fr": "pic (sommet)",
+          "definition_en": "The highest point or level.",
+          "explanation_fr": "Très courant. Le « peak » est le point le plus haut : « peak season » = haute saison.",
+          "example_en": "December is the peak of our sales.",
+          "example_fr": "Décembre est le pic de nos ventes."
+        },
+        {
+          "term": "month-on-month",
+          "pos": "adjective",
+          "translation_fr": "d'un mois sur l'autre",
+          "definition_en": "Compared with the previous month.",
+          "explanation_fr": "Plus rare, mais utile. « Month-on-month » (MoM) compare un mois au mois précédent.",
+          "example_en": "Month-on-month costs fell slightly.",
+          "example_fr": "D'un mois sur l'autre, les coûts ont légèrement baissé."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Sales increased last quarter",
+          "fr": "Les ventes ont augmenté au dernier trimestre"
+        },
+        {
+          "en": "Costs fell by five percent",
+          "fr": "Les coûts ont baissé de cinq pour cent"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Presenting results",
+          "lines": [
+            {
+              "speaker": "Manager",
+              "text": "How did sales do compared with last year?"
+            }
+          ],
+          "options": [
+            "Year-on-year, sales grew by 12 percent, with a peak in December.",
+            "Sales did things.",
+            "I don't compare numbers."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "« Year-on-year, sales grew by 12 percent » = « Sur un an, les ventes ont progressé de 12 % ». Chiffre, période, tendance : la réponse complète."
+        }
+      ]
+    }
+  ]
+}

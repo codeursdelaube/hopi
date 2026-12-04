@@ -1,0 +1,322 @@
+{
+  "level": "A2",
+  "title_en": "Visual communication",
+  "title_fr": "Communication visuelle",
+  "lessons": [
+    {
+      "title_en": "Photos & images",
+      "terms": [
+        {
+          "term": "photo shoot",
+          "pos": "noun",
+          "translation_fr": "séance photo",
+          "definition_en": "A planned session to take professional photos.",
+          "explanation_fr": "Très courant. Le « photo shoot » se prépare : lieu, lumière, tenues, liste des images.",
+          "example_en": "The photo shoot for the new menu is on Tuesday.",
+          "example_fr": "La séance photo du nouveau menu a lieu mardi."
+        },
+        {
+          "term": "lighting",
+          "pos": "noun",
+          "translation_fr": "éclairage",
+          "definition_en": "The light used to take a photo or a video.",
+          "explanation_fr": "Très courant. Le « lighting » fait la qualité d'une image : la lumière naturelle est souvent la meilleure.",
+          "example_en": "Good lighting makes the food look delicious.",
+          "example_fr": "Un bon éclairage rend la nourriture appétissante."
+        },
+        {
+          "term": "background",
+          "pos": "noun",
+          "translation_fr": "arrière-plan (fond)",
+          "definition_en": "The area behind the main subject of an image.",
+          "explanation_fr": "Très courant. Le « background » doit rester simple pour mettre le sujet en valeur.",
+          "example_en": "Use a plain background for product photos.",
+          "example_fr": "Utilise un fond uni pour les photos de produits."
+        },
+        {
+          "term": "resolution",
+          "pos": "noun",
+          "translation_fr": "résolution",
+          "definition_en": "The quality of an image, measured in pixels.",
+          "explanation_fr": "Très courant. La « resolution » : basse pour le web, haute pour l'impression.",
+          "example_en": "This image has a low resolution, it will look blurry on the poster.",
+          "example_fr": "Cette image a une faible résolution, elle sera floue sur l'affiche."
+        },
+        {
+          "term": "stock photo",
+          "pos": "noun",
+          "translation_fr": "photo de banque d'images",
+          "definition_en": "A ready-made photo you can buy or use from a library.",
+          "explanation_fr": "Très courant. La « stock photo » dépanne, mais des photos réelles de ton équipe inspirent plus confiance.",
+          "example_en": "We used a stock photo for the website banner.",
+          "example_fr": "Nous avons utilisé une photo de banque d'images pour la bannière du site."
+        },
+        {
+          "term": "watermark",
+          "pos": "noun",
+          "translation_fr": "filigrane",
+          "definition_en": "A faint logo or text on an image to protect it.",
+          "explanation_fr": "Plus rare, mais utile. Le « watermark » signale la propriété d'une image et décourage le vol.",
+          "example_en": "Add a watermark before you share the photos.",
+          "example_fr": "Ajoute un filigrane avant de partager les photos."
+        },
+        {
+          "term": "crop",
+          "pos": "verb",
+          "translation_fr": "recadrer",
+          "definition_en": "To cut the edges of an image to improve it.",
+          "explanation_fr": "Très courant. « Crop » = recadrer une photo pour garder l'essentiel.",
+          "example_en": "Crop the photo to make it square.",
+          "example_fr": "Recadre la photo pour qu'elle soit carrée."
+        },
+        {
+          "term": "alt text",
+          "pos": "noun",
+          "translation_fr": "texte alternatif",
+          "definition_en": "A short description of an image for blind users and search engines.",
+          "explanation_fr": "Plus rare, mais utile. L'« alt text » rend une image accessible aux personnes malvoyantes et lisible par Google.",
+          "example_en": "Add alt text to every image on the website.",
+          "example_fr": "Ajoute un texte alternatif à chaque image du site."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "The photo is too dark",
+          "fr": "La photo est trop sombre"
+        },
+        {
+          "en": "Take the picture near the window",
+          "fr": "Prends la photo près de la fenêtre"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Product photo",
+          "lines": [
+            {
+              "speaker": "Shop owner",
+              "text": "I took photos of my bags at night on the bed. They look bad."
+            }
+          ],
+          "options": [
+            "Try again in daylight near a window, with a plain background.",
+            "Use the dark photos, it's fine.",
+            "Don't show your products."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "« In daylight near a window, with a plain background » = « À la lumière du jour, près d'une fenêtre, sur un fond uni ». Les trois clés d'une photo produit."
+        }
+      ]
+    },
+    {
+      "title_en": "Design basics",
+      "terms": [
+        {
+          "term": "layout",
+          "pos": "noun",
+          "translation_fr": "mise en page",
+          "definition_en": "The way text and images are arranged on a page.",
+          "explanation_fr": "Très courant. Le « layout » organise l'espace : titres, images, colonnes.",
+          "example_en": "The layout of the flyer is too busy.",
+          "example_fr": "La mise en page du flyer est trop chargée."
+        },
+        {
+          "term": "typography",
+          "pos": "noun",
+          "translation_fr": "typographie",
+          "definition_en": "The style and arrangement of letters and text.",
+          "explanation_fr": "Très courant. La « typography » : choix des polices, tailles, espacements. Deux polices maximum !",
+          "example_en": "Good typography makes the text easy to read.",
+          "example_fr": "Une bonne typographie rend le texte facile à lire."
+        },
+        {
+          "term": "contrast",
+          "pos": "noun",
+          "translation_fr": "contraste",
+          "definition_en": "The difference between colours, for example dark text on a light background.",
+          "explanation_fr": "Très courant. Le « contrast » assure la lisibilité : texte foncé sur fond clair.",
+          "example_en": "There is not enough contrast between the text and the background.",
+          "example_fr": "Il n'y a pas assez de contraste entre le texte et le fond."
+        },
+        {
+          "term": "alignment",
+          "pos": "noun",
+          "translation_fr": "alignement",
+          "definition_en": "Placing elements along the same line.",
+          "explanation_fr": "Très courant. L'« alignment » donne une impression d'ordre et de professionnalisme.",
+          "example_en": "Check the alignment of the titles.",
+          "example_fr": "Vérifie l'alignement des titres."
+        },
+        {
+          "term": "white space",
+          "pos": "noun",
+          "translation_fr": "espace blanc (espace vide)",
+          "definition_en": "Empty space around text and images.",
+          "explanation_fr": "Plus rare, mais utile. Le « white space » laisse respirer le design : le vide n'est pas du gaspillage.",
+          "example_en": "More white space makes the page elegant.",
+          "example_fr": "Plus d'espace blanc rend la page élégante."
+        },
+        {
+          "term": "mood board",
+          "pos": "noun",
+          "translation_fr": "planche d'inspiration (moodboard)",
+          "definition_en": "A collection of images, colours and styles to show the feeling of a project.",
+          "explanation_fr": "Plus rare, mais utile. Le « mood board » aligne client et designer sur l'ambiance visuelle avant de créer.",
+          "example_en": "The designer showed us a mood board first.",
+          "example_fr": "Le designer nous a d'abord montré une planche d'inspiration."
+        },
+        {
+          "term": "mockup",
+          "pos": "noun",
+          "translation_fr": "maquette",
+          "definition_en": "A model that shows what a design will look like.",
+          "explanation_fr": "Très courant. La « mockup » montre le rendu final : un logo sur un t-shirt, un site sur un téléphone.",
+          "example_en": "The mockup shows the logo on our delivery van.",
+          "example_fr": "La maquette montre le logo sur notre camionnette de livraison."
+        },
+        {
+          "term": "visual identity",
+          "pos": "noun",
+          "translation_fr": "identité visuelle",
+          "definition_en": "The colours, fonts and images that make a brand recognisable.",
+          "explanation_fr": "Très courant. La « visual identity » rend une marque reconnaissable au premier coup d'œil.",
+          "example_en": "Our visual identity uses orange and dark blue.",
+          "example_fr": "Notre identité visuelle utilise l'orange et le bleu foncé."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Less is more",
+          "fr": "Moins, c'est mieux"
+        },
+        {
+          "en": "Use two fonts maximum",
+          "fr": "Utilise deux polices au maximum"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Design feedback",
+          "lines": [
+            {
+              "speaker": "Client",
+              "text": "I want more text, more colours and more pictures on the flyer."
+            }
+          ],
+          "options": [
+            "I understand. But if we add more, nobody will read it. Let's keep white space and highlight one key message.",
+            "Sure, let's fill every space.",
+            "Flyers are useless."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "Garder de l'espace blanc et un seul message clé rend un support efficace. Le designer argumente, sans refuser sèchement."
+        }
+      ]
+    },
+    {
+      "title_en": "Printed materials",
+      "terms": [
+        {
+          "term": "brochure",
+          "pos": "noun",
+          "translation_fr": "brochure (plaquette)",
+          "definition_en": "A small printed booklet that presents a company or a product.",
+          "explanation_fr": "Très courant. La « brochure » présente l'offre en détail, sur plusieurs pages.",
+          "example_en": "Give the brochure to every visitor.",
+          "example_fr": "Donne la brochure à chaque visiteur."
+        },
+        {
+          "term": "leaflet",
+          "pos": "noun",
+          "translation_fr": "dépliant (tract)",
+          "definition_en": "A single printed sheet with information, often given for free.",
+          "explanation_fr": "Très courant. Le « leaflet » est distribué en grand nombre : une info, un appel à l'action.",
+          "example_en": "Give a leaflet to every customer at the market.",
+          "example_fr": "Donne un dépliant à chaque client au marché."
+        },
+        {
+          "term": "business card",
+          "pos": "noun",
+          "translation_fr": "carte de visite",
+          "definition_en": "A small card with your name, job and contact details.",
+          "explanation_fr": "Très courant. La « business card » reste essentielle dans les salons et rendez-vous en Afrique.",
+          "example_en": "Never go to an event without a business card.",
+          "example_fr": "Ne va jamais à un événement sans carte de visite."
+        },
+        {
+          "term": "letterhead",
+          "pos": "noun",
+          "translation_fr": "papier à en-tête",
+          "definition_en": "Paper with the company name, logo and address printed at the top.",
+          "explanation_fr": "Très courant. Le « letterhead » donne un aspect officiel aux courriers.",
+          "example_en": "Print the official letter on letterhead.",
+          "example_fr": "Imprime le courrier officiel sur papier à en-tête."
+        },
+        {
+          "term": "signage",
+          "pos": "noun",
+          "translation_fr": "signalétique",
+          "definition_en": "Signs that give information or directions in a place.",
+          "explanation_fr": "Plus rare, mais utile. La « signage » guide les visiteurs : panneaux, enseignes, flèches.",
+          "example_en": "Better signage helps customers find the shop.",
+          "example_fr": "Une meilleure signalétique aide les clients à trouver la boutique."
+        },
+        {
+          "term": "roll-up banner",
+          "pos": "noun",
+          "translation_fr": "kakémono (roll-up)",
+          "definition_en": "A tall printed banner that rolls into a stand.",
+          "explanation_fr": "Plus rare, mais utile. Le « roll-up banner » se transporte facilement pour les salons et conférences.",
+          "example_en": "Put the roll-up banner next to the stage.",
+          "example_fr": "Place le kakémono à côté de la scène."
+        },
+        {
+          "term": "print shop",
+          "pos": "noun",
+          "translation_fr": "imprimerie",
+          "definition_en": "A business that prints documents for customers.",
+          "explanation_fr": "Très courant. La « print shop » imprime flyers, cartes et affiches. Demande toujours un BAT (épreuve) avant tirage.",
+          "example_en": "Send the files to the print shop today.",
+          "example_fr": "Envoie les fichiers à l'imprimerie aujourd'hui."
+        },
+        {
+          "term": "print run",
+          "pos": "noun",
+          "translation_fr": "tirage",
+          "definition_en": "The number of copies printed at one time.",
+          "explanation_fr": "Plus rare, mais utile. Le « print run » : plus il est grand, plus le prix unitaire baisse.",
+          "example_en": "The first print run is 500 brochures.",
+          "example_fr": "Le premier tirage est de 500 brochures."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Check the proof before printing",
+          "fr": "Vérifie l'épreuve avant l'impression"
+        },
+        {
+          "en": "The colours look different on paper",
+          "fr": "Les couleurs paraissent différentes sur papier"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "At the print shop",
+          "lines": [
+            {
+              "speaker": "Printer",
+              "text": "Your file is ready. Shall we print the 1,000 brochures now?"
+            }
+          ],
+          "options": [
+            "Can you show me a printed proof first? I want to check the colours and the phone number.",
+            "Yes, print everything without checking.",
+            "Print 10,000 instead."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "Vérifier une épreuve avant le tirage évite de payer 1 000 brochures avec une erreur."
+        }
+      ]
+    }
+  ]
+}

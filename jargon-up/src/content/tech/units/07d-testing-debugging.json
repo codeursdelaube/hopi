@@ -1,0 +1,322 @@
+{
+  "level": "B1",
+  "title_en": "Testing & debugging",
+  "title_fr": "Tests et débogage",
+  "lessons": [
+    {
+      "title_en": "Types of tests",
+      "terms": [
+        {
+          "term": "integration test",
+          "pos": "noun",
+          "translation_fr": "test d'intégration",
+          "definition_en": "A test that checks that several parts work well together.",
+          "explanation_fr": "Très courant. L'« integration test » vérifie que les modules communiquent bien (ex. code + base de données).",
+          "example_en": "The integration test checks the API and the database.",
+          "example_fr": "Le test d'intégration vérifie l'API et la base de données."
+        },
+        {
+          "term": "end-to-end test",
+          "pos": "noun",
+          "translation_fr": "test de bout en bout",
+          "definition_en": "A test that follows a complete user journey in the real application.",
+          "explanation_fr": "Très courant. L'« end-to-end test » (E2E) simule un vrai utilisateur : connexion, achat, paiement.",
+          "example_en": "The end-to-end test buys a product like a real user.",
+          "example_fr": "Le test de bout en bout achète un produit comme un vrai utilisateur."
+        },
+        {
+          "term": "test case",
+          "pos": "noun",
+          "translation_fr": "cas de test",
+          "definition_en": "One situation to test, with its input and the expected result.",
+          "explanation_fr": "Très courant. Un « test case » décrit une situation précise et le résultat attendu.",
+          "example_en": "Add a test case for an empty password.",
+          "example_fr": "Ajoute un cas de test pour un mot de passe vide."
+        },
+        {
+          "term": "assertion",
+          "pos": "noun",
+          "translation_fr": "assertion",
+          "definition_en": "A line in a test that checks that a result is correct.",
+          "explanation_fr": "Très courant. L'« assertion » (expect(total).toBe(10)) fait échouer le test si le résultat est faux.",
+          "example_en": "The assertion failed because the total was wrong.",
+          "example_fr": "L'assertion a échoué car le total était faux."
+        },
+        {
+          "term": "code coverage",
+          "pos": "noun",
+          "translation_fr": "couverture de code",
+          "definition_en": "The percentage of the code that tests execute.",
+          "explanation_fr": "Très courant. La « code coverage » mesure la part du code testée. 100 % ne garantit pas zéro bug !",
+          "example_en": "Our code coverage is 80 percent.",
+          "example_fr": "Notre couverture de code est de 80 pour cent."
+        },
+        {
+          "term": "test-driven development",
+          "pos": "noun",
+          "translation_fr": "développement piloté par les tests (TDD)",
+          "definition_en": "Writing the test first, then the code that makes it pass.",
+          "explanation_fr": "Plus rare, mais utile. Le « test-driven development » (TDD) : on écrit le test, il échoue, puis on code.",
+          "example_en": "We practise test-driven development on this project.",
+          "example_fr": "Nous pratiquons le développement piloté par les tests sur ce projet."
+        },
+        {
+          "term": "mock",
+          "pos": "noun",
+          "translation_fr": "simulacre (mock)",
+          "definition_en": "A fake object that imitates a real one during a test.",
+          "explanation_fr": "Très courant. Un « mock » remplace un vrai service (paiement, e-mail) pendant les tests.",
+          "example_en": "Use a mock instead of the real payment service.",
+          "example_fr": "Utilise un simulacre à la place du vrai service de paiement."
+        },
+        {
+          "term": "flaky test",
+          "pos": "noun",
+          "translation_fr": "test instable",
+          "definition_en": "A test that sometimes passes and sometimes fails without any code change.",
+          "explanation_fr": "Plus rare, mais utile. Un « flaky test » est imprévisible : souvent un problème de temps ou d'ordre d'exécution.",
+          "example_en": "This flaky test fails one time out of ten.",
+          "example_fr": "Ce test instable échoue une fois sur dix."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "All the tests passed",
+          "fr": "Tous les tests sont passés"
+        },
+        {
+          "en": "Write a test before you fix the bug",
+          "fr": "Écris un test avant de corriger le bug"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Before the release",
+          "lines": [
+            {
+              "speaker": "Manager",
+              "text": "Are we ready to release on Friday?"
+            }
+          ],
+          "options": [
+            "Almost. Two tests fail, I will fix them and run the full test suite again.",
+            "Yes, I did not run the tests.",
+            "Tests are optional."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "« I will run the full test suite again » = « Je relancerai toute la suite de tests ». On ne livre pas avec des tests en échec."
+        }
+      ]
+    },
+    {
+      "title_en": "Hunting bugs",
+      "terms": [
+        {
+          "term": "reproduce",
+          "pos": "verb",
+          "translation_fr": "reproduire",
+          "definition_en": "To make a bug happen again on purpose, to study it.",
+          "explanation_fr": "Très courant. « Reproduce » : un bug qu'on sait reproduire est à moitié corrigé.",
+          "example_en": "I cannot reproduce the bug on my computer.",
+          "example_fr": "Je n'arrive pas à reproduire le bug sur mon ordinateur."
+        },
+        {
+          "term": "root cause",
+          "pos": "noun",
+          "translation_fr": "cause profonde",
+          "definition_en": "The real, original reason for a problem.",
+          "explanation_fr": "Très courant. La « root cause » est la vraie origine du problème, pas seulement son symptôme.",
+          "example_en": "We fixed the symptom, but not the root cause.",
+          "example_fr": "Nous avons corrigé le symptôme, mais pas la cause profonde."
+        },
+        {
+          "term": "memory leak",
+          "pos": "noun",
+          "translation_fr": "fuite de mémoire",
+          "definition_en": "When a program keeps using more memory without releasing it.",
+          "explanation_fr": "Très courant. Une « memory leak » fait ralentir puis planter l'appli au fil du temps.",
+          "example_en": "The app gets slower every hour, maybe a memory leak.",
+          "example_fr": "L'appli ralentit d'heure en heure, peut-être une fuite de mémoire."
+        },
+        {
+          "term": "race condition",
+          "pos": "noun",
+          "translation_fr": "situation de concurrence",
+          "definition_en": "A bug that happens when two operations run at the same time in the wrong order.",
+          "explanation_fr": "Plus rare, mais utile. Une « race condition » survient quand deux traitements simultanés se marchent dessus.",
+          "example_en": "A race condition created two orders for one payment.",
+          "example_fr": "Une situation de concurrence a créé deux commandes pour un paiement."
+        },
+        {
+          "term": "off-by-one error",
+          "pos": "noun",
+          "translation_fr": "erreur de décalage d'un",
+          "definition_en": "A bug where a loop or an index is wrong by one.",
+          "explanation_fr": "Plus rare, mais utile. L'« off-by-one error » : compter de 1 au lieu de 0, oublier le dernier élément…",
+          "example_en": "The last item is missing because of an off-by-one error.",
+          "example_fr": "Le dernier élément manque à cause d'une erreur de décalage d'un."
+        },
+        {
+          "term": "rubber duck debugging",
+          "pos": "noun",
+          "translation_fr": "débogage par canard en plastique",
+          "definition_en": "Explaining your code line by line, even to an object, to find the bug.",
+          "explanation_fr": "Plus rare, mais utile. Le « rubber duck debugging » : en expliquant ton code à voix haute, tu trouves souvent l'erreur toi-même.",
+          "example_en": "Rubber duck debugging helped me find the mistake.",
+          "example_fr": "Le débogage par canard en plastique m'a aidé à trouver l'erreur."
+        },
+        {
+          "term": "null",
+          "pos": "noun",
+          "translation_fr": "null (valeur nulle)",
+          "definition_en": "A special value that means nothing or no object.",
+          "explanation_fr": "Très courant. « Null » signifie « aucune valeur ». Une erreur classique : utiliser une variable null.",
+          "example_en": "The app crashed because the user was null.",
+          "example_fr": "L'appli a planté car l'utilisateur était null."
+        },
+        {
+          "term": "infinite loop",
+          "pos": "noun",
+          "translation_fr": "boucle infinie",
+          "definition_en": "A loop that never stops.",
+          "explanation_fr": "Très courant. Une « infinite loop » bloque le programme : la condition d'arrêt n'est jamais atteinte.",
+          "example_en": "The page froze because of an infinite loop.",
+          "example_fr": "La page s'est figée à cause d'une boucle infinie."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "I found the root cause",
+          "fr": "J'ai trouvé la cause profonde"
+        },
+        {
+          "en": "The bug only happens on Android",
+          "fr": "Le bug n'arrive que sur Android"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Strange bug",
+          "lines": [
+            {
+              "speaker": "Tester",
+              "text": "Sometimes customers are charged twice, but not always."
+            }
+          ],
+          "options": [
+            "It sounds like a race condition. Let's check what happens when two requests arrive together.",
+            "It is the customers' fault.",
+            "Let's ignore it, it is rare."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "« It sounds like a race condition » = « Ça ressemble à une situation de concurrence ». Les bugs aléatoires viennent souvent d'opérations simultanées."
+        }
+      ]
+    },
+    {
+      "title_en": "Performance",
+      "terms": [
+        {
+          "term": "response time",
+          "pos": "noun",
+          "translation_fr": "temps de réponse",
+          "definition_en": "The time a system takes to answer a request.",
+          "explanation_fr": "Très courant. Le « response time » se mesure en millisecondes ; au-delà de 2 secondes, l'utilisateur s'impatiente.",
+          "example_en": "The response time of the API is 200 milliseconds.",
+          "example_fr": "Le temps de réponse de l'API est de 200 millisecondes."
+        },
+        {
+          "term": "throughput",
+          "pos": "noun",
+          "translation_fr": "débit (traitement)",
+          "definition_en": "The amount of work a system can handle in a given time.",
+          "explanation_fr": "Très courant. Le « throughput » mesure combien de requêtes par seconde le système traite.",
+          "example_en": "The new server doubled our throughput.",
+          "example_fr": "Le nouveau serveur a doublé notre débit."
+        },
+        {
+          "term": "load test",
+          "pos": "noun",
+          "translation_fr": "test de charge",
+          "definition_en": "A test that simulates many users at the same time.",
+          "explanation_fr": "Très courant. Le « load test » vérifie que l'appli tient quand beaucoup d'utilisateurs arrivent.",
+          "example_en": "Run a load test before the big promotion.",
+          "example_fr": "Lance un test de charge avant la grande promotion."
+        },
+        {
+          "term": "memory usage",
+          "pos": "noun",
+          "translation_fr": "consommation de mémoire",
+          "definition_en": "How much memory a program uses.",
+          "explanation_fr": "Très courant. La « memory usage » trop élevée ralentit le serveur ou le téléphone.",
+          "example_en": "The memory usage doubled after the update.",
+          "example_fr": "La consommation de mémoire a doublé après la mise à jour."
+        },
+        {
+          "term": "profiler",
+          "pos": "noun",
+          "translation_fr": "profileur",
+          "definition_en": "A tool that measures which parts of the code are slow.",
+          "explanation_fr": "Plus rare, mais utile. Le « profiler » montre où le programme passe son temps.",
+          "example_en": "The profiler shows that one function takes 70 percent of the time.",
+          "example_fr": "Le profileur montre qu'une fonction prend 70 pour cent du temps."
+        },
+        {
+          "term": "stress test",
+          "pos": "noun",
+          "translation_fr": "test de résistance",
+          "definition_en": "A test that pushes a system beyond its normal limits to see when it breaks.",
+          "explanation_fr": "Plus rare, mais utile. Le « stress test » cherche le point de rupture du système.",
+          "example_en": "The stress test broke the server at 5,000 users.",
+          "example_fr": "Le test de résistance a fait tomber le serveur à 5 000 utilisateurs."
+        },
+        {
+          "term": "slow query",
+          "pos": "noun",
+          "translation_fr": "requête lente",
+          "definition_en": "A database request that takes too much time.",
+          "explanation_fr": "Très courant. Une « slow query » se corrige souvent avec un index.",
+          "example_en": "An index fixed the slow query.",
+          "example_fr": "Un index a corrigé la requête lente."
+        },
+        {
+          "term": "garbage collection",
+          "pos": "noun",
+          "translation_fr": "ramasse-miettes",
+          "definition_en": "The automatic process that frees memory that is no longer used.",
+          "explanation_fr": "Plus rare, mais utile. La « garbage collection » libère la mémoire inutilisée (Java, JavaScript, Python…).",
+          "example_en": "Garbage collection pauses can slow down the app.",
+          "example_fr": "Les pauses du ramasse-miettes peuvent ralentir l'appli."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "The page loads in two seconds",
+          "fr": "La page se charge en deux secondes"
+        },
+        {
+          "en": "Measure before you optimize",
+          "fr": "Mesure avant d'optimiser"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Slow website",
+          "lines": [
+            {
+              "speaker": "Product owner",
+              "text": "The site is very slow since Monday."
+            }
+          ],
+          "options": [
+            "I will use the profiler to find the slow part before changing anything.",
+            "Let's buy ten new servers now.",
+            "Users must be patient."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "« I will use the profiler before changing anything » = « J'utiliserai le profileur avant de changer quoi que ce soit ». On mesure d'abord, on optimise ensuite."
+        }
+      ]
+    }
+  ]
+}

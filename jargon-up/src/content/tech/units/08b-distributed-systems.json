@@ -1,0 +1,322 @@
+{
+  "level": "B2",
+  "title_en": "Distributed systems & scalability",
+  "title_fr": "Systèmes distribués et montée en charge",
+  "lessons": [
+    {
+      "title_en": "Microservices",
+      "terms": [
+        {
+          "term": "microservice",
+          "pos": "noun",
+          "translation_fr": "microservice",
+          "definition_en": "A small, independent service that does one job in a larger application.",
+          "explanation_fr": "Très courant. Un « microservice » gère une seule fonction (paiement, notifications) et se déploie seul.",
+          "example_en": "The payment microservice can be deployed alone.",
+          "example_fr": "Le microservice de paiement peut être déployé seul."
+        },
+        {
+          "term": "distributed system",
+          "pos": "noun",
+          "translation_fr": "système distribué",
+          "definition_en": "A system whose parts run on several computers that work together.",
+          "explanation_fr": "Très courant. Un « distributed system » répartit le travail sur plusieurs machines : plus robuste, mais plus complexe.",
+          "example_en": "A distributed system must survive the loss of one server.",
+          "example_fr": "Un système distribué doit survivre à la perte d'un serveur."
+        },
+        {
+          "term": "API gateway",
+          "pos": "noun",
+          "translation_fr": "passerelle d'API",
+          "definition_en": "A single entry point that routes requests to the right services.",
+          "explanation_fr": "Très courant. L'« API gateway » reçoit toutes les requêtes et les envoie au bon service (avec authentification, limites…).",
+          "example_en": "All mobile requests go through the API gateway.",
+          "example_fr": "Toutes les requêtes mobiles passent par la passerelle d'API."
+        },
+        {
+          "term": "message queue",
+          "pos": "noun",
+          "translation_fr": "file de messages",
+          "definition_en": "A system that stores messages until a service is ready to process them.",
+          "explanation_fr": "Très courant. La « message queue » (RabbitMQ, Kafka) découple les services : rien n'est perdu si l'un est lent.",
+          "example_en": "Orders wait in a message queue during peak hours.",
+          "example_fr": "Les commandes attendent dans une file de messages aux heures de pointe."
+        },
+        {
+          "term": "event-driven",
+          "pos": "adjective",
+          "translation_fr": "piloté par les événements",
+          "definition_en": "Describes a system where services react to events instead of calling each other directly.",
+          "explanation_fr": "Plus rare, mais utile. Une architecture « event-driven » : « commande payée » déclenche l'e-mail, la facture, la livraison.",
+          "example_en": "Our event-driven system sends the invoice after each payment.",
+          "example_fr": "Notre système piloté par les événements envoie la facture après chaque paiement."
+        },
+        {
+          "term": "service mesh",
+          "pos": "noun",
+          "translation_fr": "maillage de services (service mesh)",
+          "definition_en": "An infrastructure layer that manages communication between microservices.",
+          "explanation_fr": "Plus rare, mais utile. Le « service mesh » (Istio, Linkerd) gère sécurité, routage et suivi entre microservices.",
+          "example_en": "The service mesh encrypts traffic between services.",
+          "example_fr": "Le maillage de services chiffre le trafic entre services."
+        },
+        {
+          "term": "monolith",
+          "pos": "noun",
+          "translation_fr": "monolithe",
+          "definition_en": "An application built as one single large block of code.",
+          "explanation_fr": "Très courant. Le « monolith » est une appli d'un seul bloc. Pas forcément mauvais : souvent le bon choix au début.",
+          "example_en": "We started with a monolith and split it later.",
+          "example_fr": "Nous avons commencé par un monolithe avant de le découper."
+        },
+        {
+          "term": "idempotent",
+          "pos": "adjective",
+          "translation_fr": "idempotent",
+          "definition_en": "Describes an operation that gives the same result if repeated several times.",
+          "explanation_fr": "Plus rare, mais utile. Une opération « idempotent » peut être rejouée sans danger : payer deux fois la même requête ne débite qu'une fois.",
+          "example_en": "The payment endpoint must be idempotent.",
+          "example_fr": "Le point d'accès de paiement doit être idempotent."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Each service owns its data",
+          "fr": "Chaque service possède ses données"
+        },
+        {
+          "en": "Start simple and split later",
+          "fr": "Commence simple et découpe plus tard"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Architecture choice",
+          "lines": [
+            {
+              "speaker": "CTO",
+              "text": "We are three developers. Should we start with twenty microservices?"
+            }
+          ],
+          "options": [
+            "I would start with a well-organised monolith and split it when the team grows.",
+            "Yes, one microservice per developer at least.",
+            "We should not write any code."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "« Start with a well-organised monolith » = « Commencer par un monolithe bien organisé ». Les microservices coûtent cher en complexité pour une petite équipe."
+        }
+      ]
+    },
+    {
+      "title_en": "Scaling & reliability",
+      "terms": [
+        {
+          "term": "horizontal scaling",
+          "pos": "noun",
+          "translation_fr": "montée en charge horizontale",
+          "definition_en": "Adding more machines to handle more traffic.",
+          "explanation_fr": "Très courant. L'« horizontal scaling » ajoute des serveurs. Le « vertical scaling » rend un serveur plus puissant.",
+          "example_en": "Horizontal scaling lets us add servers during sales.",
+          "example_fr": "La montée en charge horizontale nous permet d'ajouter des serveurs pendant les soldes."
+        },
+        {
+          "term": "vertical scaling",
+          "pos": "noun",
+          "translation_fr": "montée en charge verticale",
+          "definition_en": "Making one machine more powerful, with more CPU or memory.",
+          "explanation_fr": "Très courant. Le « vertical scaling » est simple mais limité : une machine ne grandit pas à l'infini.",
+          "example_en": "Vertical scaling is the quickest fix, but it has limits.",
+          "example_fr": "La montée en charge verticale est la solution la plus rapide, mais elle a des limites."
+        },
+        {
+          "term": "high availability",
+          "pos": "noun",
+          "translation_fr": "haute disponibilité",
+          "definition_en": "The ability of a system to keep running almost all the time.",
+          "explanation_fr": "Très courant. La « high availability » vise 99,9 % de disponibilité ou plus, grâce à la redondance.",
+          "example_en": "High availability needs servers in two regions.",
+          "example_fr": "La haute disponibilité exige des serveurs dans deux régions."
+        },
+        {
+          "term": "single point of failure",
+          "pos": "noun",
+          "translation_fr": "point de défaillance unique",
+          "definition_en": "One part whose failure stops the whole system.",
+          "explanation_fr": "Très courant. Un « single point of failure » (un seul serveur, une seule personne qui sait…) est à éliminer.",
+          "example_en": "Our only database is a single point of failure.",
+          "example_fr": "Notre unique base de données est un point de défaillance unique."
+        },
+        {
+          "term": "replication",
+          "pos": "noun",
+          "translation_fr": "réplication",
+          "definition_en": "Keeping copies of data on several servers.",
+          "explanation_fr": "Très courant. La « replication » copie les données en continu sur d'autres serveurs.",
+          "example_en": "Replication keeps a copy of the data in another city.",
+          "example_fr": "La réplication garde une copie des données dans une autre ville."
+        },
+        {
+          "term": "sharding",
+          "pos": "noun",
+          "translation_fr": "partitionnement horizontal (sharding)",
+          "definition_en": "Splitting a large database into smaller parts stored on different servers.",
+          "explanation_fr": "Plus rare, mais utile. Le « sharding » répartit les données (par pays, par client) entre plusieurs bases.",
+          "example_en": "Sharding by country reduced the load on each database.",
+          "example_fr": "Le partitionnement par pays a réduit la charge de chaque base."
+        },
+        {
+          "term": "failover",
+          "pos": "noun",
+          "translation_fr": "basculement",
+          "definition_en": "Automatically switching to a backup system when the main one fails.",
+          "explanation_fr": "Très courant. Le « failover » bascule vers le serveur de secours sans intervention humaine.",
+          "example_en": "The failover took only ten seconds.",
+          "example_fr": "Le basculement n'a pris que dix secondes."
+        },
+        {
+          "term": "circuit breaker",
+          "pos": "noun",
+          "translation_fr": "disjoncteur (circuit breaker)",
+          "definition_en": "A pattern that stops calling a failing service for a while to protect the system.",
+          "explanation_fr": "Plus rare, mais utile. Le « circuit breaker » coupe les appels vers un service en panne, comme un disjoncteur électrique.",
+          "example_en": "The circuit breaker stopped the errors from spreading.",
+          "example_fr": "Le disjoncteur a empêché les erreurs de se propager."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "The system must never stop",
+          "fr": "Le système ne doit jamais s'arrêter"
+        },
+        {
+          "en": "We need a backup in another region",
+          "fr": "Il nous faut une sauvegarde dans une autre région"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Post-incident meeting",
+          "lines": [
+            {
+              "speaker": "Manager",
+              "text": "Why did the whole app stop yesterday?"
+            }
+          ],
+          "options": [
+            "Our only database crashed. It is a single point of failure, so we will add replication and automatic failover.",
+            "Bad luck, it will not happen again.",
+            "The users broke it."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "« It is a single point of failure » = « C'est un point de défaillance unique ». On nomme la cause et la solution."
+        }
+      ]
+    },
+    {
+      "title_en": "Data at scale",
+      "terms": [
+        {
+          "term": "CDN",
+          "pos": "noun",
+          "translation_fr": "réseau de diffusion de contenu (CDN)",
+          "definition_en": "Content Delivery Network: servers around the world that deliver files close to users.",
+          "explanation_fr": "Très courant. Le « CDN » (Cloudflare…) rapproche images et vidéos des utilisateurs : pages plus rapides.",
+          "example_en": "The CDN serves our images from Lagos and Paris.",
+          "example_fr": "Le CDN sert nos images depuis Lagos et Paris."
+        },
+        {
+          "term": "data lake",
+          "pos": "noun",
+          "translation_fr": "lac de données",
+          "definition_en": "A large storage place for raw data of all kinds.",
+          "explanation_fr": "Très courant. Le « data lake » stocke des données brutes en masse, à analyser plus tard.",
+          "example_en": "All the logs go into the data lake.",
+          "example_fr": "Tous les journaux vont dans le lac de données."
+        },
+        {
+          "term": "ETL",
+          "pos": "noun",
+          "translation_fr": "ETL (extraction, transformation, chargement)",
+          "definition_en": "Extract, Transform, Load: moving data from sources into a data warehouse.",
+          "explanation_fr": "Très courant. L'« ETL » extrait les données, les nettoie, puis les charge pour l'analyse.",
+          "example_en": "The ETL runs every night.",
+          "example_fr": "L'ETL tourne chaque nuit."
+        },
+        {
+          "term": "read replica",
+          "pos": "noun",
+          "translation_fr": "réplica en lecture",
+          "definition_en": "A copy of a database used only for reading, to share the load.",
+          "explanation_fr": "Plus rare, mais utile. Le « read replica » absorbe les lectures (rapports, recherches) pour soulager la base principale.",
+          "example_en": "Reports now use a read replica.",
+          "example_fr": "Les rapports utilisent désormais un réplica en lecture."
+        },
+        {
+          "term": "cache invalidation",
+          "pos": "noun",
+          "translation_fr": "invalidation du cache",
+          "definition_en": "Removing old data from a cache when the real data changes.",
+          "explanation_fr": "Plus rare, mais utile. La « cache invalidation » est réputée être l'un des problèmes les plus difficiles de l'informatique.",
+          "example_en": "Bad cache invalidation showed old prices to customers.",
+          "example_fr": "Une mauvaise invalidation du cache a montré d'anciens prix aux clients."
+        },
+        {
+          "term": "eventual consistency",
+          "pos": "noun",
+          "translation_fr": "cohérence à terme",
+          "definition_en": "When all copies of data become identical after a short delay, not instantly.",
+          "explanation_fr": "Plus rare, mais utile. L'« eventual consistency » accepte un court décalage entre les copies, en échange de la rapidité.",
+          "example_en": "With eventual consistency, a new comment may appear a few seconds later.",
+          "example_fr": "Avec la cohérence à terme, un nouveau commentaire peut apparaître quelques secondes plus tard."
+        },
+        {
+          "term": "partition",
+          "pos": "noun",
+          "translation_fr": "partition",
+          "definition_en": "A separate part of a large set of data or of a network.",
+          "explanation_fr": "Très courant. Une « partition » découpe les données ; une « network partition » coupe le réseau en deux.",
+          "example_en": "Each partition holds one year of data.",
+          "example_fr": "Chaque partition contient une année de données."
+        },
+        {
+          "term": "CAP theorem",
+          "pos": "noun",
+          "translation_fr": "théorème CAP",
+          "definition_en": "The rule that a distributed system cannot fully guarantee consistency, availability and partition tolerance at once.",
+          "explanation_fr": "Plus rare, mais utile. Le « CAP theorem » : en cas de coupure réseau, il faut choisir entre cohérence et disponibilité.",
+          "example_en": "The CAP theorem forces us to choose during a network failure.",
+          "example_fr": "Le théorème CAP nous oblige à choisir pendant une panne réseau."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "The data is copied every night",
+          "fr": "Les données sont copiées chaque nuit"
+        },
+        {
+          "en": "Customers saw the old price",
+          "fr": "Les clients ont vu l'ancien prix"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Data question",
+          "lines": [
+            {
+              "speaker": "Analyst",
+              "text": "The dashboard shows yesterday's numbers, not today's. Is it broken?"
+            }
+          ],
+          "options": [
+            "No, the ETL runs every night, so the data is updated once a day.",
+            "Yes, everything is broken.",
+            "Numbers are never correct."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "« The ETL runs every night » = « L'ETL tourne chaque nuit ». On explique le fonctionnement avant de parler de panne."
+        }
+      ]
+    }
+  ]
+}

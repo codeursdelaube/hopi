@@ -1,0 +1,325 @@
+{
+  "level": "A2",
+  "title_en": "Administrative procedures",
+  "title_fr": "Démarches administratives",
+  "lessons": [
+    {
+      "title_en": "At the town hall",
+      "terms": [
+        {
+          "term": "town hall",
+          "pos": "noun",
+          "translation_fr": "mairie",
+          "definition_en": "The building where the local government works.",
+          "explanation_fr": "Très courant. Au « town hall », on demande actes d'état civil, certificats de résidence, etc.",
+          "example_en": "I need to go to the town hall for my documents.",
+          "example_fr": "Je dois aller à la mairie pour mes papiers."
+        },
+        {
+          "term": "civil registry",
+          "pos": "noun",
+          "translation_fr": "état civil",
+          "definition_en": "The office that records births, marriages and deaths.",
+          "explanation_fr": "Plus rare, mais utile. Le « civil registry » enregistre les grands événements de la vie.",
+          "example_en": "Births must be declared at the civil registry.",
+          "example_fr": "Les naissances doivent être déclarées à l'état civil."
+        },
+        {
+          "term": "certified copy",
+          "pos": "noun",
+          "translation_fr": "copie certifiée conforme",
+          "definition_en": "A copy officially confirmed to match the original.",
+          "explanation_fr": "Très courant. La « certified copy » est demandée pour la plupart des dossiers.",
+          "example_en": "Bring a certified copy of your diploma.",
+          "example_fr": "Apportez une copie certifiée conforme de votre diplôme."
+        },
+        {
+          "term": "legalisation",
+          "pos": "noun",
+          "translation_fr": "légalisation (de signature)",
+          "definition_en": "Official confirmation that a signature or document is genuine.",
+          "explanation_fr": "Plus rare, mais utile. La « legalisation » d'une signature se fait en mairie ou dans une administration.",
+          "example_en": "The letter needs legalisation at the town hall.",
+          "example_fr": "La lettre doit être légalisée à la mairie.",
+          "accept": ["legalization"]
+        },
+        {
+          "term": "proof of address",
+          "pos": "noun",
+          "translation_fr": "justificatif de domicile",
+          "definition_en": "A document that shows where you live.",
+          "explanation_fr": "Très courant. La « proof of address » : facture d'eau ou d'électricité, certificat de résidence…",
+          "example_en": "An electricity bill is accepted as proof of address.",
+          "example_fr": "Une facture d'électricité est acceptée comme justificatif de domicile."
+        },
+        {
+          "term": "nationality certificate",
+          "pos": "noun",
+          "translation_fr": "certificat de nationalité",
+          "definition_en": "A document that proves your nationality.",
+          "explanation_fr": "Plus rare, mais utile. Le « nationality certificate » est délivré par le tribunal et exigé pour passeport ou concours.",
+          "example_en": "You need a nationality certificate for the passport.",
+          "example_fr": "Il te faut un certificat de nationalité pour le passeport."
+        },
+        {
+          "term": "marriage certificate",
+          "pos": "noun",
+          "translation_fr": "acte de mariage",
+          "definition_en": "The official record of a marriage.",
+          "explanation_fr": "Très courant. Le « marriage certificate » prouve le mariage civil.",
+          "example_en": "The bank asked for our marriage certificate.",
+          "example_fr": "La banque a demandé notre acte de mariage."
+        },
+        {
+          "term": "death certificate",
+          "pos": "noun",
+          "translation_fr": "acte de décès",
+          "definition_en": "The official record of a person's death.",
+          "explanation_fr": "Très courant. Le « death certificate » est nécessaire pour la succession.",
+          "example_en": "The family requested a death certificate.",
+          "example_fr": "La famille a demandé un acte de décès."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "I need a list of the documents",
+          "fr": "J'ai besoin de la liste des documents"
+        },
+        {
+          "en": "The office opens at eight",
+          "fr": "Le bureau ouvre à huit heures"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Passport file",
+          "lines": [
+            {
+              "speaker": "Clerk",
+              "text": "Your file is incomplete. You need a nationality certificate and a proof of address."
+            }
+          ],
+          "options": [
+            "Thank you. Where can I get the nationality certificate, and is an electricity bill accepted as proof of address?",
+            "Can't you just accept it?",
+            "I'll come back without them."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "Demander précisément où obtenir chaque pièce fait gagner un temps précieux."
+        }
+      ]
+    },
+    {
+      "title_en": "Deadlines & documents",
+      "terms": [
+        {
+          "term": "renewal",
+          "pos": "noun",
+          "translation_fr": "renouvellement",
+          "definition_en": "Making a document valid again for a new period.",
+          "explanation_fr": "Très courant. La « renewal » d'un passeport se demande plusieurs semaines avant l'expiration.",
+          "example_en": "Passport renewal takes about a month.",
+          "example_fr": "Le renouvellement du passeport prend environ un mois."
+        },
+        {
+          "term": "expiry date",
+          "pos": "noun",
+          "translation_fr": "date d'expiration",
+          "definition_en": "The date after which a document is no longer valid.",
+          "explanation_fr": "Très courant. L'« expiry date » (US : expiration date) figure sur toutes les pièces d'identité.",
+          "example_en": "Check the expiry date on your ID card.",
+          "example_fr": "Vérifie la date d'expiration de ta carte d'identité.",
+          "accept": ["expiration date"]
+        },
+        {
+          "term": "processing time",
+          "pos": "noun",
+          "translation_fr": "délai de traitement",
+          "definition_en": "How long an office takes to handle a request.",
+          "explanation_fr": "Très courant. Le « processing time » peut aller de quelques jours à plusieurs mois.",
+          "example_en": "The processing time is three weeks.",
+          "example_fr": "Le délai de traitement est de trois semaines."
+        },
+        {
+          "term": "appointment",
+          "pos": "noun",
+          "translation_fr": "rendez-vous",
+          "definition_en": "An arranged time to meet an official.",
+          "explanation_fr": "Très courant. L'« appointment » se prend de plus en plus en ligne.",
+          "example_en": "I booked an appointment at the embassy.",
+          "example_fr": "J'ai pris rendez-vous à l'ambassade."
+        },
+        {
+          "term": "receipt",
+          "pos": "noun",
+          "translation_fr": "récépissé (reçu)",
+          "definition_en": "A paper proving you submitted a file or paid.",
+          "explanation_fr": "Très courant. Le « receipt » (récépissé) prouve le dépôt du dossier : il vaut parfois titre provisoire.",
+          "example_en": "Keep the receipt until your card is ready.",
+          "example_fr": "Garde le récépissé jusqu'à ce que ta carte soit prête."
+        },
+        {
+          "term": "original document",
+          "pos": "noun",
+          "translation_fr": "original (document original)",
+          "definition_en": "The first, real version of a document, not a copy.",
+          "explanation_fr": "Très courant. L'« original document » doit souvent être présenté avec les copies.",
+          "example_en": "Bring the original document and two copies.",
+          "example_fr": "Apportez l'original et deux copies."
+        },
+        {
+          "term": "sworn translation",
+          "pos": "noun",
+          "translation_fr": "traduction assermentée",
+          "definition_en": "A translation done and certified by an official translator.",
+          "explanation_fr": "Plus rare, mais utile. La « sworn translation » est exigée pour les documents officiels étrangers.",
+          "example_en": "The embassy requires a sworn translation of your diploma.",
+          "example_fr": "L'ambassade exige une traduction assermentée de ton diplôme."
+        },
+        {
+          "term": "supporting document",
+          "pos": "noun",
+          "translation_fr": "pièce justificative",
+          "definition_en": "A document that proves information in an application.",
+          "explanation_fr": "Très courant. Les « supporting documents » complètent le formulaire.",
+          "example_en": "Each supporting document must be signed.",
+          "example_fr": "Chaque pièce justificative doit être signée."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "My card expires next month",
+          "fr": "Ma carte expire le mois prochain"
+        },
+        {
+          "en": "Make copies before you go",
+          "fr": "Fais des copies avant d'y aller"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Embassy visa",
+          "lines": [
+            {
+              "speaker": "Student",
+              "text": "My visa interview is in two weeks, but my passport expires in three months."
+            }
+          ],
+          "options": [
+            "Check the embassy's rules: many require six months of validity. Start the passport renewal now.",
+            "It's fine, three months is enough everywhere.",
+            "Change the expiry date yourself."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "Vérifier la règle de validité et anticiper le renouvellement évite un refus."
+        }
+      ]
+    },
+    {
+      "title_en": "Official formalities",
+      "terms": [
+        {
+          "term": "affidavit",
+          "pos": "noun",
+          "translation_fr": "déclaration sous serment (attestation sur l'honneur)",
+          "definition_en": "A written statement confirmed by oath.",
+          "explanation_fr": "Plus rare, mais utile. L'« affidavit » remplace parfois un document manquant ; mentir dedans est un délit.",
+          "example_en": "He signed an affidavit before a lawyer.",
+          "example_fr": "Il a signé une déclaration sous serment devant un avocat."
+        },
+        {
+          "term": "apostille",
+          "pos": "noun",
+          "translation_fr": "apostille",
+          "definition_en": "A certificate that makes a public document valid in other countries.",
+          "explanation_fr": "Plus rare, mais utile. L'« apostille » simplifie la reconnaissance des documents entre pays signataires de la Convention de La Haye.",
+          "example_en": "The birth certificate needs an apostille for Canada.",
+          "example_fr": "L'acte de naissance doit être apostillé pour le Canada."
+        },
+        {
+          "term": "public servant",
+          "pos": "noun",
+          "translation_fr": "fonctionnaire (agent public)",
+          "definition_en": "A person who works for the government.",
+          "explanation_fr": "Très courant. Le « public servant » (civil servant) doit servir l'usager avec neutralité.",
+          "example_en": "A public servant cannot ask for a bribe.",
+          "example_fr": "Un fonctionnaire ne peut pas demander de pot-de-vin.",
+          "accept": ["civil servant"]
+        },
+        {
+          "term": "administrative court",
+          "pos": "noun",
+          "translation_fr": "tribunal administratif",
+          "definition_en": "A court that judges disputes between citizens and the state.",
+          "explanation_fr": "Plus rare, mais utile. L'« administrative court » peut annuler une décision illégale de l'administration.",
+          "example_en": "He challenged the decision in the administrative court.",
+          "example_fr": "Il a contesté la décision devant le tribunal administratif."
+        },
+        {
+          "term": "official gazette",
+          "pos": "noun",
+          "translation_fr": "journal officiel",
+          "definition_en": "The government publication where new laws are published.",
+          "explanation_fr": "Plus rare, mais utile. L'« official gazette » : une loi n'entre en vigueur qu'après sa publication.",
+          "example_en": "The new law was published in the official gazette.",
+          "example_fr": "La nouvelle loi a été publiée au journal officiel."
+        },
+        {
+          "term": "decree",
+          "pos": "noun",
+          "translation_fr": "décret",
+          "definition_en": "An official order made by a president or government.",
+          "explanation_fr": "Très courant. Le « decree » précise souvent l'application d'une loi.",
+          "example_en": "The president signed a decree.",
+          "example_fr": "Le président a signé un décret."
+        },
+        {
+          "term": "red tape",
+          "pos": "noun",
+          "translation_fr": "paperasserie (lourdeurs administratives)",
+          "definition_en": "Too many complicated official rules and forms.",
+          "explanation_fr": "Très courant. La « red tape » décourage les entrepreneurs et favorise la corruption.",
+          "example_en": "Too much red tape slows down business.",
+          "example_fr": "Trop de paperasserie freine les affaires."
+        },
+        {
+          "term": "one-stop shop",
+          "pos": "noun",
+          "translation_fr": "guichet unique",
+          "definition_en": "One office where you can do all the steps of a procedure.",
+          "explanation_fr": "Plus rare, mais utile. Le « one-stop shop » (ex. CFE) réunit toutes les formalités de création d'entreprise.",
+          "example_en": "You can register your business at the one-stop shop.",
+          "example_fr": "Tu peux immatriculer ton entreprise au guichet unique."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "This procedure is free",
+          "fr": "Cette démarche est gratuite"
+        },
+        {
+          "en": "Many procedures are now online",
+          "fr": "Beaucoup de démarches se font désormais en ligne"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Unofficial fee",
+          "lines": [
+            {
+              "speaker": "Officer at the counter",
+              "text": "Give me 5,000 francs extra and your file will be faster."
+            }
+          ],
+          "options": [
+            "Is that an official fee? If so, please give me a receipt. Otherwise I'll wait for the normal processing time.",
+            "Here is 10,000 to be sure.",
+            "Give me your name, I'll fight you."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "Exiger un reçu pour tout frais protège contre les paiements illégaux."
+        }
+      ]
+    }
+  ]
+}

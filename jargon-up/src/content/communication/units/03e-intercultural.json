@@ -1,0 +1,323 @@
+{
+  "level": "B2",
+  "title_en": "Intercultural & inclusive communication",
+  "title_fr": "Communication interculturelle et inclusive",
+  "lessons": [
+    {
+      "title_en": "Culture & communication styles",
+      "terms": [
+        {
+          "term": "intercultural communication",
+          "pos": "noun",
+          "translation_fr": "communication interculturelle",
+          "definition_en": "Communication between people from different cultures.",
+          "explanation_fr": "Très courant. L'« intercultural communication » demande d'adapter style, codes et rythme.",
+          "example_en": "Intercultural communication is key in our pan-African team.",
+          "example_fr": "La communication interculturelle est essentielle dans notre équipe panafricaine."
+        },
+        {
+          "term": "cultural awareness",
+          "pos": "noun",
+          "translation_fr": "conscience culturelle",
+          "definition_en": "Understanding that cultures have different values and habits.",
+          "explanation_fr": "Très courant. La « cultural awareness » évite de juger l'autre selon ses propres codes.",
+          "example_en": "Cultural awareness training helped the new expats.",
+          "example_fr": "La formation à la conscience culturelle a aidé les nouveaux expatriés."
+        },
+        {
+          "term": "high-context culture",
+          "pos": "noun",
+          "translation_fr": "culture à contexte riche (implicite)",
+          "definition_en": "A culture where much meaning comes from context, relationships and what is not said.",
+          "explanation_fr": "Plus rare, mais utile. Dans une « high-context culture » (beaucoup de pays d'Afrique et d'Asie), le non-dit et la relation comptent beaucoup.",
+          "example_en": "In a high-context culture, \"maybe\" can mean \"no\".",
+          "example_fr": "Dans une culture à contexte riche, « peut-être » peut vouloir dire « non »."
+        },
+        {
+          "term": "low-context culture",
+          "pos": "noun",
+          "translation_fr": "culture à contexte pauvre (explicite)",
+          "definition_en": "A culture where people say things directly and explicitly.",
+          "explanation_fr": "Plus rare, mais utile. Dans une « low-context culture » (Allemagne, États-Unis), on dit les choses explicitement.",
+          "example_en": "In a low-context culture, people write everything in the contract.",
+          "example_fr": "Dans une culture à contexte pauvre, on écrit tout dans le contrat."
+        },
+        {
+          "term": "directness",
+          "pos": "noun",
+          "translation_fr": "franchise (caractère direct)",
+          "definition_en": "Saying things clearly and openly, without softening.",
+          "explanation_fr": "Très courant. La « directness » est appréciée dans certaines cultures, jugée brutale dans d'autres.",
+          "example_en": "His directness surprised his new colleagues.",
+          "example_fr": "Sa franchise a surpris ses nouveaux collègues."
+        },
+        {
+          "term": "face-saving",
+          "pos": "adjective",
+          "translation_fr": "qui permet de sauver la face",
+          "definition_en": "Allowing someone to avoid embarrassment or loss of respect.",
+          "explanation_fr": "Plus rare, mais utile. Une solution « face-saving » permet à chacun de garder sa dignité, essentiel dans de nombreuses cultures.",
+          "example_en": "We found a face-saving solution for both sides.",
+          "example_fr": "Nous avons trouvé une solution qui sauve la face des deux parties."
+        },
+        {
+          "term": "stereotype",
+          "pos": "noun",
+          "translation_fr": "stéréotype",
+          "definition_en": "A fixed, simplified idea about a group of people.",
+          "explanation_fr": "Très courant. Le « stereotype » enferme les personnes dans une image simpliste et souvent fausse.",
+          "example_en": "Avoid every stereotype about other countries.",
+          "example_fr": "Évite tout stéréotype sur les autres pays."
+        },
+        {
+          "term": "etiquette",
+          "pos": "noun",
+          "translation_fr": "étiquette (règles de politesse)",
+          "definition_en": "The rules of polite behaviour in a group or a situation.",
+          "explanation_fr": "Très courant. L'« etiquette » des affaires varie : salutations, titres, cartes de visite, ponctualité.",
+          "example_en": "Learn the business etiquette before you travel.",
+          "example_fr": "Apprends l'étiquette des affaires avant de voyager."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Ask before you assume",
+          "fr": "Demande avant de supposer"
+        },
+        {
+          "en": "Respect local customs",
+          "fr": "Respecte les coutumes locales"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "International team",
+          "lines": [
+            {
+              "speaker": "German manager",
+              "text": "In the meeting, nobody from the Lomé team said no to my plan, but nothing was done."
+            }
+          ],
+          "options": [
+            "In a high-context culture, silence or \"we will see\" can mean disagreement. Let's ask open questions in smaller groups.",
+            "They are just lazy.",
+            "Shout louder next time."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "Comprendre les codes de communication évite les malentendus et les stéréotypes."
+        }
+      ]
+    },
+    {
+      "title_en": "Global & remote teams",
+      "terms": [
+        {
+          "term": "remote team",
+          "pos": "noun",
+          "translation_fr": "équipe à distance",
+          "definition_en": "A team whose members work from different places.",
+          "explanation_fr": "Très courant. La « remote team » s'organise autour d'outils et de règles de communication claires.",
+          "example_en": "Our remote team works across four countries.",
+          "example_fr": "Notre équipe à distance travaille dans quatre pays."
+        },
+        {
+          "term": "asynchronous communication",
+          "pos": "noun",
+          "translation_fr": "communication asynchrone",
+          "definition_en": "Communication where people answer when they can, not at the same time.",
+          "explanation_fr": "Très courant. L'« asynchronous communication » (messages, documents partagés) respecte les fuseaux horaires.",
+          "example_en": "Asynchronous communication reduces meetings.",
+          "example_fr": "La communication asynchrone réduit les réunions."
+        },
+        {
+          "term": "time difference",
+          "pos": "noun",
+          "translation_fr": "décalage horaire",
+          "definition_en": "The difference in hours between two places.",
+          "explanation_fr": "Très courant. Le « time difference » impose de choisir des horaires justes pour tous.",
+          "example_en": "The time difference with Toronto is five hours.",
+          "example_fr": "Le décalage horaire avec Toronto est de cinq heures."
+        },
+        {
+          "term": "check-in",
+          "pos": "noun",
+          "translation_fr": "point rapide (suivi)",
+          "definition_en": "A short, regular conversation to see how someone is doing.",
+          "explanation_fr": "Très courant. Le « check-in » maintient le lien humain dans une équipe à distance.",
+          "example_en": "We have a weekly check-in on Monday.",
+          "example_fr": "Nous avons un point rapide chaque lundi."
+        },
+        {
+          "term": "overcommunicate",
+          "pos": "verb",
+          "translation_fr": "surcommuniquer (communiquer plus que nécessaire)",
+          "definition_en": "To share more information than usual, to avoid confusion.",
+          "explanation_fr": "Plus rare, mais utile. « Overcommunicate » est une bonne pratique à distance : mieux vaut trop d'informations que pas assez.",
+          "example_en": "In a remote team, it is better to overcommunicate.",
+          "example_fr": "Dans une équipe à distance, mieux vaut surcommuniquer."
+        },
+        {
+          "term": "lingua franca",
+          "pos": "noun",
+          "translation_fr": "langue commune (lingua franca)",
+          "definition_en": "A common language used by people with different native languages.",
+          "explanation_fr": "Plus rare, mais utile. La « lingua franca » (souvent l'anglais) relie des équipes de langues maternelles différentes.",
+          "example_en": "English is the lingua franca of the project.",
+          "example_fr": "L'anglais est la langue commune du projet."
+        },
+        {
+          "term": "misunderstanding",
+          "pos": "noun",
+          "translation_fr": "malentendu",
+          "definition_en": "A failure to understand something correctly.",
+          "explanation_fr": "Très courant. Le « misunderstanding » est fréquent entre cultures et à distance : reformuler aide.",
+          "example_en": "A small misunderstanding delayed the delivery.",
+          "example_fr": "Un petit malentendu a retardé la livraison."
+        },
+        {
+          "term": "video fatigue",
+          "pos": "noun",
+          "translation_fr": "fatigue des visioconférences",
+          "definition_en": "Tiredness caused by too many video calls.",
+          "explanation_fr": "Plus rare, mais utile. La « video fatigue » est réelle : alterner avec des appels audio et des messages.",
+          "example_en": "Too many calls caused video fatigue in the team.",
+          "example_fr": "Trop d'appels ont causé une fatigue des visioconférences dans l'équipe."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Let's write down what we agreed",
+          "fr": "Écrivons ce que nous avons décidé"
+        },
+        {
+          "en": "Choose a time that works for everyone",
+          "fr": "Choisis un horaire qui convient à tout le monde"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Global meeting",
+          "lines": [
+            {
+              "speaker": "Colleague in Nairobi",
+              "text": "The weekly meeting is always at 7 p.m. for me."
+            }
+          ],
+          "options": [
+            "You are right, that's not fair. Let's rotate the time each month and share notes for those who can't attend.",
+            "That's your problem.",
+            "Just wake up earlier."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "Alterner les horaires et partager des notes : l'équité dans une équipe internationale."
+        }
+      ]
+    },
+    {
+      "title_en": "Inclusive communication",
+      "terms": [
+        {
+          "term": "inclusive language",
+          "pos": "noun",
+          "translation_fr": "langage inclusif",
+          "definition_en": "Words that respect and include all people.",
+          "explanation_fr": "Très courant. L'« inclusive language » évite les termes qui excluent ou blessent un groupe.",
+          "example_en": "Our guide promotes inclusive language.",
+          "example_fr": "Notre guide encourage le langage inclusif."
+        },
+        {
+          "term": "gender-neutral",
+          "pos": "adjective",
+          "translation_fr": "neutre (non genré)",
+          "definition_en": "Not referring to men or women only.",
+          "explanation_fr": "Très courant. Un terme « gender-neutral » : « chairperson » plutôt que « chairman ».",
+          "example_en": "Use gender-neutral job titles in the ad.",
+          "example_fr": "Utilise des intitulés de poste neutres dans l'annonce."
+        },
+        {
+          "term": "accessibility",
+          "pos": "noun",
+          "translation_fr": "accessibilité",
+          "definition_en": "Making content usable by everyone, including people with disabilities.",
+          "explanation_fr": "Très courant. L'« accessibility » : sous-titres, contrastes, textes alternatifs, documents lisibles.",
+          "example_en": "Subtitles improve the accessibility of our videos.",
+          "example_fr": "Les sous-titres améliorent l'accessibilité de nos vidéos."
+        },
+        {
+          "term": "localisation",
+          "pos": "noun",
+          "translation_fr": "localisation (adaptation locale)",
+          "definition_en": "Adapting content to a local language and culture.",
+          "explanation_fr": "Très courant. La « localisation » va au-delà de la traduction : exemples, prix, images, humour adaptés.",
+          "example_en": "Localisation of the app took three months.",
+          "example_fr": "La localisation de l'appli a pris trois mois.",
+          "accept": ["localization"]
+        },
+        {
+          "term": "sign language",
+          "pos": "noun",
+          "translation_fr": "langue des signes",
+          "definition_en": "A language that uses hand movements for deaf people.",
+          "explanation_fr": "Très courant. La « sign language » rend les événements et vidéos accessibles aux personnes sourdes.",
+          "example_en": "The ceremony had a sign language interpreter.",
+          "example_fr": "La cérémonie avait un interprète en langue des signes."
+        },
+        {
+          "term": "easy read",
+          "pos": "noun",
+          "translation_fr": "facile à lire et à comprendre (FALC)",
+          "definition_en": "A format with simple words and pictures for people with learning difficulties.",
+          "explanation_fr": "Plus rare, mais utile. L'« easy read » (FALC) rend l'information accessible à tous, notamment aux personnes ayant un handicap intellectuel.",
+          "example_en": "We published an easy read version of the guide.",
+          "example_fr": "Nous avons publié une version facile à lire du guide."
+        },
+        {
+          "term": "translation",
+          "pos": "noun",
+          "translation_fr": "traduction",
+          "definition_en": "Changing text from one language into another.",
+          "explanation_fr": "Très courant. La « translation » doit être relue par un locuteur natif, surtout pour un message public.",
+          "example_en": "The translation of the slogan was a disaster.",
+          "example_fr": "La traduction du slogan a été un désastre."
+        },
+        {
+          "term": "unconscious bias",
+          "pos": "noun",
+          "translation_fr": "biais inconscient",
+          "definition_en": "Hidden attitudes that affect our judgements without our knowledge.",
+          "explanation_fr": "Plus rare, mais utile. L'« unconscious bias » influence recrutements et décisions : en prendre conscience aide à le corriger.",
+          "example_en": "Training on unconscious bias changed how we recruit.",
+          "example_fr": "La formation sur les biais inconscients a changé notre façon de recruter."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Everyone should feel welcome",
+          "fr": "Tout le monde doit se sentir bienvenu"
+        },
+        {
+          "en": "Add subtitles to every video",
+          "fr": "Ajoute des sous-titres à chaque vidéo"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Job advert",
+          "lines": [
+            {
+              "speaker": "HR assistant",
+              "text": "Our ad says \"We are looking for a dynamic young salesman\"."
+            }
+          ],
+          "options": [
+            "Let's use inclusive language: \"We are looking for a dynamic salesperson\". We don't want to exclude women or older candidates.",
+            "Perfect, keep it.",
+            "Add \"only men\"."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "Un intitulé neutre et sans critère d'âge élargit les candidatures et respecte la loi contre les discriminations."
+        }
+      ]
+    }
+  ]
+}

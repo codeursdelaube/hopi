@@ -1,0 +1,322 @@
+{
+  "level": "A2",
+  "title_en": "Reading economic news",
+  "title_fr": "Lire l'actualité économique",
+  "lessons": [
+    {
+      "title_en": "Numbers in the news",
+      "terms": [
+        {
+          "term": "statistics",
+          "pos": "noun",
+          "translation_fr": "statistiques",
+          "definition_en": "Numbers collected to describe a situation.",
+          "explanation_fr": "Très courant. Les « statistics » décrivent l'économie : croissance, prix, emploi…",
+          "example_en": "The new statistics show growth is slowing.",
+          "example_fr": "Les nouvelles statistiques montrent un ralentissement de la croissance."
+        },
+        {
+          "term": "data",
+          "pos": "noun",
+          "translation_fr": "données",
+          "definition_en": "Facts and numbers collected for analysis.",
+          "explanation_fr": "Très courant. « Data » est souvent indénombrable : « the data is clear ».",
+          "example_en": "The data comes from the national institute of statistics.",
+          "example_fr": "Les données viennent de l'institut national de la statistique."
+        },
+        {
+          "term": "official figures",
+          "pos": "noun",
+          "translation_fr": "chiffres officiels",
+          "definition_en": "Numbers published by the government or official agencies.",
+          "explanation_fr": "Très courant. Les « official figures » sont publiés par l'État ; ils peuvent différer des estimations privées.",
+          "example_en": "Official figures show inflation at 3 percent.",
+          "example_fr": "Les chiffres officiels montrent une inflation de 3 pour cent."
+        },
+        {
+          "term": "rate",
+          "pos": "noun",
+          "translation_fr": "taux",
+          "definition_en": "A measure of how fast or how often something happens, often in percent.",
+          "explanation_fr": "Très courant. Le « rate » : taux de chômage, taux d'intérêt, taux de change…",
+          "example_en": "The unemployment rate fell slightly.",
+          "example_fr": "Le taux de chômage a légèrement baissé."
+        },
+        {
+          "term": "record high",
+          "pos": "noun",
+          "translation_fr": "niveau record",
+          "definition_en": "The highest level ever reached.",
+          "explanation_fr": "Très courant. Un « record high » est le plus haut niveau jamais atteint.",
+          "example_en": "The price of cocoa reached a record high.",
+          "example_fr": "Le prix du cacao a atteint un niveau record."
+        },
+        {
+          "term": "all-time low",
+          "pos": "noun",
+          "translation_fr": "plus bas historique",
+          "definition_en": "The lowest level ever reached.",
+          "explanation_fr": "Plus rare, mais utile. Un « all-time low » est le niveau le plus bas jamais enregistré.",
+          "example_en": "The currency fell to an all-time low.",
+          "example_fr": "La monnaie est tombée à son plus bas historique."
+        },
+        {
+          "term": "quarter",
+          "pos": "noun",
+          "translation_fr": "trimestre",
+          "definition_en": "A period of three months.",
+          "explanation_fr": "Très courant. Un « quarter » = 3 mois. Q1 = janvier-mars.",
+          "example_en": "Growth was strong in the first quarter.",
+          "example_fr": "La croissance a été forte au premier trimestre."
+        },
+        {
+          "term": "census",
+          "pos": "noun",
+          "translation_fr": "recensement",
+          "definition_en": "An official count of the population.",
+          "explanation_fr": "Très courant. Le « census » compte la population, tous les dix ans environ.",
+          "example_en": "The last census counted 8 million people.",
+          "example_fr": "Le dernier recensement a compté 8 millions d'habitants."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "The numbers are better than expected",
+          "fr": "Les chiffres sont meilleurs que prévu"
+        },
+        {
+          "en": "Prices rose for the third month",
+          "fr": "Les prix ont augmenté pour le troisième mois"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "News discussion",
+          "lines": [
+            {
+              "speaker": "Colleague",
+              "text": "The radio said inflation is at a record high. What does that mean for us?"
+            }
+          ],
+          "options": [
+            "It means prices are rising faster than ever before. Our salaries buy less, so we should watch our spending.",
+            "It means prices are falling.",
+            "It means nothing."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "Comprendre un titre économique, c'est le relier à son quotidien : pouvoir d'achat, dépenses."
+        }
+      ]
+    },
+    {
+      "title_en": "Up and down",
+      "terms": [
+        {
+          "term": "rise",
+          "pos": "verb",
+          "translation_fr": "augmenter (monter)",
+          "definition_en": "To go up.",
+          "explanation_fr": "Très courant. « Rise » = augmenter. Nom : « a rise in prices ». Passé : rose, risen.",
+          "example_en": "Fuel prices will rise next month.",
+          "example_fr": "Les prix du carburant vont augmenter le mois prochain."
+        },
+        {
+          "term": "fall",
+          "pos": "verb",
+          "translation_fr": "baisser (chuter)",
+          "definition_en": "To go down.",
+          "explanation_fr": "Très courant. « Fall » = baisser. Passé : fell, fallen.",
+          "example_en": "Exports may fall by 10 percent this year.",
+          "example_fr": "Les exportations pourraient baisser de 10 pour cent cette année."
+        },
+        {
+          "term": "surge",
+          "pos": "noun",
+          "translation_fr": "envolée (forte hausse)",
+          "definition_en": "A sudden, large increase.",
+          "explanation_fr": "Très courant. La « surge » est une hausse brusque et forte.",
+          "example_en": "There was a surge in demand for rice.",
+          "example_fr": "Il y a eu une envolée de la demande de riz."
+        },
+        {
+          "term": "slump",
+          "pos": "noun",
+          "translation_fr": "effondrement (forte baisse)",
+          "definition_en": "A sudden, large fall in prices, sales or activity.",
+          "explanation_fr": "Très courant. Le « slump » est une forte chute : ventes, prix, activité.",
+          "example_en": "The tourism sector had a slump during the crisis.",
+          "example_fr": "Le secteur du tourisme s'est effondré pendant la crise."
+        },
+        {
+          "term": "stagnate",
+          "pos": "verb",
+          "translation_fr": "stagner",
+          "definition_en": "To stay at the same level without growing.",
+          "explanation_fr": "Plus rare, mais utile. « Stagnate » = stagner, ne pas progresser.",
+          "example_en": "Wages stagnate while prices rise.",
+          "example_fr": "Les salaires stagnent alors que les prix augmentent."
+        },
+        {
+          "term": "plummet",
+          "pos": "verb",
+          "translation_fr": "dégringoler (s'effondrer)",
+          "definition_en": "To fall very quickly and suddenly.",
+          "explanation_fr": "Plus rare, mais utile. « Plummet » est plus fort que « fall » : une chute brutale.",
+          "example_en": "Share prices plummet after bad news.",
+          "example_fr": "Les cours de Bourse dégringolent après une mauvaise nouvelle."
+        },
+        {
+          "term": "boom",
+          "pos": "noun",
+          "translation_fr": "essor (boom)",
+          "definition_en": "A period of fast economic growth.",
+          "explanation_fr": "Très courant. Le « boom » est une période de forte croissance ; il peut être suivi d'un « bust ».",
+          "example_en": "The construction boom created many jobs.",
+          "example_fr": "L'essor de la construction a créé beaucoup d'emplois."
+        },
+        {
+          "term": "rebound",
+          "pos": "noun",
+          "translation_fr": "rebond (reprise)",
+          "definition_en": "A rise after a fall.",
+          "explanation_fr": "Très courant. Le « rebound » marque la reprise après une baisse.",
+          "example_en": "Tourism saw a strong rebound this year.",
+          "example_fr": "Le tourisme a connu un fort rebond cette année."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Prices went up again",
+          "fr": "Les prix ont encore augmenté"
+        },
+        {
+          "en": "Sales dropped sharply in July",
+          "fr": "Les ventes ont fortement baissé en juillet"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Reading a headline",
+          "lines": [
+            {
+              "speaker": "Student",
+              "text": "The headline says \"Cotton exports plummet\". Is it bad?"
+            }
+          ],
+          "options": [
+            "Yes, it means cotton exports fell very quickly. Farmers and the country will earn less foreign currency.",
+            "No, it means they grew.",
+            "It's about the weather."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "« Plummet » = chuter brutalement : un verbe fort qui signale une mauvaise nouvelle."
+        }
+      ]
+    },
+    {
+      "title_en": "Who's who in the economy",
+      "terms": [
+        {
+          "term": "finance minister",
+          "pos": "noun",
+          "translation_fr": "ministre des Finances",
+          "definition_en": "The government member in charge of the budget and public money.",
+          "explanation_fr": "Très courant. Le « finance minister » prépare le budget et gère les finances publiques.",
+          "example_en": "The finance minister presented the new budget.",
+          "example_fr": "Le ministre des Finances a présenté le nouveau budget."
+        },
+        {
+          "term": "IMF",
+          "pos": "noun",
+          "translation_fr": "FMI (Fonds monétaire international)",
+          "definition_en": "International Monetary Fund: helps countries with financial difficulties.",
+          "explanation_fr": "Très courant. L'« IMF » prête aux pays en difficulté, en échange de réformes.",
+          "example_en": "The IMF approved a new loan for the country.",
+          "example_fr": "Le FMI a approuvé un nouveau prêt pour le pays."
+        },
+        {
+          "term": "World Bank",
+          "pos": "noun",
+          "translation_fr": "Banque mondiale",
+          "definition_en": "An international bank that finances development projects.",
+          "explanation_fr": "Très courant. La « World Bank » finance routes, écoles, santé, énergie dans les pays en développement.",
+          "example_en": "The World Bank is funding the new road.",
+          "example_fr": "La Banque mondiale finance la nouvelle route."
+        },
+        {
+          "term": "BCEAO",
+          "pos": "noun",
+          "translation_fr": "BCEAO (Banque centrale des États de l'Afrique de l'Ouest)",
+          "definition_en": "The central bank of the eight West African countries that use the CFA franc.",
+          "explanation_fr": "Plus rare, mais utile. La « BCEAO » fixe la politique monétaire de l'UEMOA, dont le Togo.",
+          "example_en": "The BCEAO raised its interest rates.",
+          "example_fr": "La BCEAO a relevé ses taux d'intérêt."
+        },
+        {
+          "term": "WAEMU",
+          "pos": "noun",
+          "translation_fr": "UEMOA (Union économique et monétaire ouest-africaine)",
+          "definition_en": "West African Economic and Monetary Union: eight countries sharing the CFA franc.",
+          "explanation_fr": "Plus rare, mais utile. La « WAEMU » (UEMOA) regroupe huit pays avec une monnaie commune.",
+          "example_en": "Togo is a member of WAEMU.",
+          "example_fr": "Le Togo est membre de l'UEMOA."
+        },
+        {
+          "term": "think tank",
+          "pos": "noun",
+          "translation_fr": "groupe de réflexion (think tank)",
+          "definition_en": "An organisation that studies policies and gives advice.",
+          "explanation_fr": "Plus rare, mais utile. Le « think tank » produit études et propositions sur l'économie et la société.",
+          "example_en": "A think tank published a report on youth jobs.",
+          "example_fr": "Un groupe de réflexion a publié un rapport sur l'emploi des jeunes."
+        },
+        {
+          "term": "economist",
+          "pos": "noun",
+          "translation_fr": "économiste",
+          "definition_en": "An expert who studies the economy.",
+          "explanation_fr": "Très courant. L'« economist » analyse et prévoit : croissance, prix, emploi.",
+          "example_en": "The economist expects growth of 5 percent.",
+          "example_fr": "L'économiste prévoit une croissance de 5 pour cent."
+        },
+        {
+          "term": "chamber of commerce",
+          "pos": "noun",
+          "translation_fr": "chambre de commerce",
+          "definition_en": "An organisation that represents and supports local businesses.",
+          "explanation_fr": "Très courant. La « chamber of commerce » accompagne et défend les entreprises.",
+          "example_en": "The chamber of commerce organised a trade fair.",
+          "example_fr": "La chambre de commerce a organisé une foire commerciale."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "The central bank decides the interest rate",
+          "fr": "La banque centrale décide du taux d'intérêt"
+        },
+        {
+          "en": "Experts expect slower growth",
+          "fr": "Les experts prévoient une croissance plus lente"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Understanding the news",
+          "lines": [
+            {
+              "speaker": "Friend",
+              "text": "Why does the news always talk about the BCEAO and interest rates?"
+            }
+          ],
+          "options": [
+            "The BCEAO is our central bank. When it changes interest rates, loans for families and businesses become cheaper or more expensive.",
+            "Because it is a football club.",
+            "It has nothing to do with us."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "La politique de la banque centrale touche directement le coût du crédit pour tous."
+        }
+      ]
+    }
+  ]
+}

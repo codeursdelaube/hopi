@@ -1,0 +1,323 @@
+{
+  "level": "B1",
+  "title_en": "Digital & informal economy",
+  "title_fr": "Économie numérique et informelle",
+  "lessons": [
+    {
+      "title_en": "The digital economy",
+      "terms": [
+        {
+          "term": "digital economy",
+          "pos": "noun",
+          "translation_fr": "économie numérique",
+          "definition_en": "Economic activity based on digital technologies and the internet.",
+          "explanation_fr": "Très courant. La « digital economy » couvre e-commerce, paiements mobiles, services en ligne…",
+          "example_en": "The digital economy creates new jobs for young people.",
+          "example_fr": "L'économie numérique crée de nouveaux emplois pour les jeunes."
+        },
+        {
+          "term": "e-commerce",
+          "pos": "noun",
+          "translation_fr": "commerce en ligne",
+          "definition_en": "Buying and selling goods or services online.",
+          "explanation_fr": "Très courant. L'« e-commerce » se développe vite, souvent avec paiement à la livraison ou mobile money.",
+          "example_en": "E-commerce grew fast during the pandemic.",
+          "example_fr": "Le commerce en ligne a progressé rapidement pendant la pandémie."
+        },
+        {
+          "term": "platform economy",
+          "pos": "noun",
+          "translation_fr": "économie de plateforme",
+          "definition_en": "Activities organised through digital platforms that connect buyers and sellers.",
+          "explanation_fr": "Plus rare, mais utile. La « platform economy » (VTC, livraison, location) met en relation offre et demande via une appli.",
+          "example_en": "The platform economy changed how taxis work.",
+          "example_fr": "L'économie de plateforme a changé le fonctionnement des taxis."
+        },
+        {
+          "term": "gig economy",
+          "pos": "noun",
+          "translation_fr": "économie des petits boulots (gig economy)",
+          "definition_en": "Work made of short tasks or jobs, often through apps, without a fixed contract.",
+          "explanation_fr": "Très courant. La « gig economy » offre flexibilité mais peu de protection sociale.",
+          "example_en": "Delivery riders work in the gig economy.",
+          "example_fr": "Les livreurs travaillent dans l'économie des petits boulots."
+        },
+        {
+          "term": "digital divide",
+          "pos": "noun",
+          "translation_fr": "fracture numérique",
+          "definition_en": "The gap between people who have access to digital technology and those who do not.",
+          "explanation_fr": "Très courant. Le « digital divide » sépare villes et campagnes, riches et pauvres, jeunes et âgés.",
+          "example_en": "The digital divide is wide between cities and villages.",
+          "example_fr": "La fracture numérique est grande entre villes et villages."
+        },
+        {
+          "term": "internet penetration",
+          "pos": "noun",
+          "translation_fr": "taux de pénétration d'Internet",
+          "definition_en": "The share of the population that uses the internet.",
+          "explanation_fr": "Plus rare, mais utile. L'« internet penetration » mesure la diffusion d'Internet dans la population.",
+          "example_en": "Internet penetration reached 40 percent.",
+          "example_fr": "Le taux de pénétration d'Internet a atteint 40 pour cent."
+        },
+        {
+          "term": "fintech",
+          "pos": "noun",
+          "translation_fr": "fintech (technologie financière)",
+          "definition_en": "Companies that use technology to offer financial services.",
+          "explanation_fr": "Très courant. Les « fintech » (paiement mobile, microcrédit en ligne) bousculent les banques traditionnelles.",
+          "example_en": "A local fintech offers loans through the phone.",
+          "example_fr": "Une fintech locale propose des prêts par téléphone."
+        },
+        {
+          "term": "cashless",
+          "pos": "adjective",
+          "translation_fr": "sans espèces",
+          "definition_en": "Using electronic payments instead of cash.",
+          "explanation_fr": "Très courant. Une économie « cashless » réduit les vols et facilite le suivi des transactions.",
+          "example_en": "The market is moving towards cashless payments.",
+          "example_fr": "Le marché évolue vers les paiements sans espèces."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Many young people sell online",
+          "fr": "Beaucoup de jeunes vendent en ligne"
+        },
+        {
+          "en": "Not everyone has internet access",
+          "fr": "Tout le monde n'a pas accès à Internet"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Opening an online shop",
+          "lines": [
+            {
+              "speaker": "Seamstress",
+              "text": "I want to sell my clothes online, but my customers don't have bank cards."
+            }
+          ],
+          "options": [
+            "Accept mobile money and cash on delivery. That's how most e-commerce works here.",
+            "Only accept bank cards.",
+            "Online selling is impossible here."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "Adapter les moyens de paiement aux habitudes locales est la clé du e-commerce en Afrique."
+        }
+      ]
+    },
+    {
+      "title_en": "The informal economy",
+      "terms": [
+        {
+          "term": "informal trader",
+          "pos": "noun",
+          "translation_fr": "commerçant informel",
+          "definition_en": "A person who sells goods without being officially registered.",
+          "explanation_fr": "Très courant. L'« informal trader » fait vivre une grande partie des ménages urbains.",
+          "example_en": "An informal trader has no access to bank loans.",
+          "example_fr": "Un commerçant informel n'a pas accès aux prêts bancaires."
+        },
+        {
+          "term": "street vendor",
+          "pos": "noun",
+          "translation_fr": "vendeur ambulant",
+          "definition_en": "A person who sells goods in the street.",
+          "explanation_fr": "Très courant. Le « street vendor » vend dans la rue, souvent sans autorisation.",
+          "example_en": "The street vendor sells water at the traffic lights.",
+          "example_fr": "Le vendeur ambulant vend de l'eau aux feux rouges."
+        },
+        {
+          "term": "unregistered",
+          "pos": "adjective",
+          "translation_fr": "non déclaré (non enregistré)",
+          "definition_en": "Not officially recorded with the authorities.",
+          "explanation_fr": "Très courant. Une activité « unregistered » échappe aux impôts… mais aussi à la protection et au crédit bancaire.",
+          "example_en": "Unregistered businesses cannot get bank loans.",
+          "example_fr": "Les entreprises non déclarées ne peuvent pas obtenir de prêts bancaires."
+        },
+        {
+          "term": "cross-border trade",
+          "pos": "noun",
+          "translation_fr": "commerce transfrontalier",
+          "definition_en": "Buying and selling goods across national borders.",
+          "explanation_fr": "Très courant. Le « cross-border trade » est intense entre le Togo, le Ghana, le Bénin et le Nigeria.",
+          "example_en": "Cross-border trade with Ghana is very active.",
+          "example_fr": "Le commerce transfrontalier avec le Ghana est très actif."
+        },
+        {
+          "term": "formalisation",
+          "pos": "noun",
+          "translation_fr": "formalisation",
+          "definition_en": "The process of officially registering an informal business.",
+          "explanation_fr": "Plus rare, mais utile. La « formalisation » donne accès au crédit et aux marchés publics, mais doit rester simple et peu coûteuse.",
+          "example_en": "Formalisation gives access to bank loans.",
+          "example_fr": "La formalisation donne accès aux prêts bancaires.",
+          "accept": ["formalization"]
+        },
+        {
+          "term": "tax net",
+          "pos": "noun",
+          "translation_fr": "assiette fiscale (filet fiscal)",
+          "definition_en": "All the people and businesses that pay tax.",
+          "explanation_fr": "Plus rare, mais utile. Élargir le « tax net » : faire contribuer plus de personnes, plutôt que de taxer davantage les mêmes.",
+          "example_en": "The government wants to widen the tax net.",
+          "example_fr": "Le gouvernement veut élargir l'assiette fiscale."
+        },
+        {
+          "term": "smuggling",
+          "pos": "noun",
+          "translation_fr": "contrebande",
+          "definition_en": "Moving goods across a border illegally.",
+          "explanation_fr": "Très courant. Le « smuggling » (carburant, riz…) prive l'État de recettes douanières.",
+          "example_en": "Fuel smuggling is common at the border.",
+          "example_fr": "La contrebande de carburant est courante à la frontière."
+        },
+        {
+          "term": "informal credit",
+          "pos": "noun",
+          "translation_fr": "crédit informel",
+          "definition_en": "Loans from friends, family, tontines or moneylenders, outside banks.",
+          "explanation_fr": "Plus rare, mais utile. L'« informal credit » finance la plupart des petites activités, à des conditions très variables.",
+          "example_en": "Informal credit is fast but often expensive.",
+          "example_fr": "Le crédit informel est rapide mais souvent cher."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Most people work in the informal sector",
+          "fr": "La plupart des gens travaillent dans le secteur informel"
+        },
+        {
+          "en": "Registering a business should be easy",
+          "fr": "Créer une entreprise devrait être simple"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Policy meeting",
+          "lines": [
+            {
+              "speaker": "Official",
+              "text": "Informal traders don't pay taxes. Let's ban them from the streets."
+            }
+          ],
+          "options": [
+            "A ban would destroy many family incomes. Simple, cheap formalisation with access to credit would bring them into the tax net.",
+            "Yes, arrest them all.",
+            "Ignore the informal sector."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "La formalisation progressive est plus efficace et plus juste que l'interdiction."
+        }
+      ]
+    },
+    {
+      "title_en": "Startups & innovation",
+      "terms": [
+        {
+          "term": "venture capital",
+          "pos": "noun",
+          "translation_fr": "capital-risque",
+          "definition_en": "Money invested in young companies with high growth potential.",
+          "explanation_fr": "Très courant. Le « venture capital » finance les startups en échange de parts, en acceptant beaucoup de risque.",
+          "example_en": "The startup raised venture capital from Lagos.",
+          "example_fr": "La startup a levé du capital-risque à Lagos."
+        },
+        {
+          "term": "incubator",
+          "pos": "noun",
+          "translation_fr": "incubateur",
+          "definition_en": "An organisation that helps new startups with space, training and advice.",
+          "explanation_fr": "Très courant. L'« incubator » accompagne les entrepreneurs dans leurs premiers pas.",
+          "example_en": "Our startup joined an incubator in Lomé.",
+          "example_fr": "Notre startup a rejoint un incubateur à Lomé."
+        },
+        {
+          "term": "business angel",
+          "pos": "noun",
+          "translation_fr": "investisseur providentiel (business angel)",
+          "definition_en": "A wealthy person who invests in a startup at an early stage.",
+          "explanation_fr": "Plus rare, mais utile. Le « business angel » apporte argent, réseau et conseils aux tout débuts.",
+          "example_en": "A business angel invested 10 million francs.",
+          "example_fr": "Un investisseur providentiel a investi 10 millions de francs."
+        },
+        {
+          "term": "seed funding",
+          "pos": "noun",
+          "translation_fr": "financement d'amorçage",
+          "definition_en": "The first money raised to start a business.",
+          "explanation_fr": "Très courant. Le « seed funding » finance le prototype et les premiers clients.",
+          "example_en": "We are looking for seed funding.",
+          "example_fr": "Nous cherchons un financement d'amorçage."
+        },
+        {
+          "term": "scale up",
+          "pos": "verb",
+          "translation_fr": "passer à l'échelle (se développer rapidement)",
+          "definition_en": "To grow a business quickly to a much larger size.",
+          "explanation_fr": "Très courant. « Scale up » : passer de 100 à 100 000 clients sans s'effondrer.",
+          "example_en": "We need more money to scale up.",
+          "example_fr": "Nous avons besoin de plus d'argent pour passer à l'échelle."
+        },
+        {
+          "term": "unicorn",
+          "pos": "noun",
+          "translation_fr": "licorne",
+          "definition_en": "A startup valued at more than one billion dollars.",
+          "explanation_fr": "Plus rare, mais utile. La « unicorn » est une startup valorisée plus d'un milliard de dollars (ex. Wave, Flutterwave).",
+          "example_en": "Africa now has several fintech unicorns; Wave became a unicorn in 2021.",
+          "example_fr": "L'Afrique compte désormais plusieurs licornes de la fintech ; Wave est devenue une licorne en 2021."
+        },
+        {
+          "term": "innovation",
+          "pos": "noun",
+          "translation_fr": "innovation",
+          "definition_en": "A new idea, product or method.",
+          "explanation_fr": "Très courant. L'« innovation » n'est pas que technologique : elle peut être commerciale ou sociale.",
+          "example_en": "Mobile money is an African innovation.",
+          "example_fr": "Le mobile money est une innovation africaine."
+        },
+        {
+          "term": "start-up ecosystem",
+          "pos": "noun",
+          "translation_fr": "écosystème entrepreneurial",
+          "definition_en": "All the people and organisations that support startups in a place.",
+          "explanation_fr": "Plus rare, mais utile. Le « start-up ecosystem » réunit entrepreneurs, investisseurs, incubateurs, universités et État.",
+          "example_en": "Lomé's start-up ecosystem is growing.",
+          "example_fr": "L'écosystème entrepreneurial de Lomé se développe."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "We solve a real problem",
+          "fr": "Nous résolvons un vrai problème"
+        },
+        {
+          "en": "Investors want to see growth",
+          "fr": "Les investisseurs veulent voir de la croissance"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Pitch to investors",
+          "lines": [
+            {
+              "speaker": "Investor",
+              "text": "Why should I put money into your startup?"
+            }
+          ],
+          "options": [
+            "We solve a real problem: farmers lose 30 percent of their harvest. We already have 500 paying users and grow 20 percent a month.",
+            "Because I need money.",
+            "Because startups always succeed."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "Un problème réel, une preuve de traction, une croissance chiffrée : ce que cherchent les investisseurs."
+        }
+      ]
+    }
+  ]
+}

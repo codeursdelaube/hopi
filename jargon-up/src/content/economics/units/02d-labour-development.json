@@ -1,0 +1,326 @@
+{
+  "level": "B1",
+  "title_en": "Labour & human development",
+  "title_fr": "Travail et développement humain",
+  "lessons": [
+    {
+      "title_en": "The labour force",
+      "terms": [
+        {
+          "term": "labour force",
+          "pos": "noun",
+          "translation_fr": "population active",
+          "definition_en": "All the people who work or are looking for work.",
+          "explanation_fr": "Très courant. La « labour force » (US : labor force) = actifs occupés + chômeurs.",
+          "example_en": "Women make up half of the labour force.",
+          "example_fr": "Les femmes représentent la moitié de la population active.",
+          "accept": ["labor force"]
+        },
+        {
+          "term": "participation rate",
+          "pos": "noun",
+          "translation_fr": "taux d'activité",
+          "definition_en": "The share of working-age people who work or look for work.",
+          "explanation_fr": "Plus rare, mais utile. Le « participation rate » mesure la part de la population en âge de travailler qui est active.",
+          "example_en": "The participation rate of young women is rising.",
+          "example_fr": "Le taux d'activité des jeunes femmes augmente."
+        },
+        {
+          "term": "underemployment",
+          "pos": "noun",
+          "translation_fr": "sous-emploi",
+          "definition_en": "When people work fewer hours or in lower jobs than they want.",
+          "explanation_fr": "Très courant. L'« underemployment » est souvent plus répandu que le chômage en Afrique : on travaille, mais pas assez.",
+          "example_en": "Underemployment is a bigger problem than unemployment here.",
+          "example_fr": "Ici, le sous-emploi est un problème plus grave que le chômage."
+        },
+        {
+          "term": "informal employment",
+          "pos": "noun",
+          "translation_fr": "emploi informel",
+          "definition_en": "Work that is not registered or protected by law.",
+          "explanation_fr": "Très courant. L'« informal employment » concerne plus de 80 % des travailleurs dans beaucoup de pays africains.",
+          "example_en": "Informal employment offers no pension or health insurance.",
+          "example_fr": "L'emploi informel n'offre ni retraite ni assurance santé."
+        },
+        {
+          "term": "job creation",
+          "pos": "noun",
+          "translation_fr": "création d'emplois",
+          "definition_en": "The making of new jobs in an economy.",
+          "explanation_fr": "Très courant. La « job creation » est la priorité de nombreux gouvernements face à une population jeune.",
+          "example_en": "The new port boosted job creation.",
+          "example_fr": "Le nouveau port a stimulé la création d'emplois."
+        },
+        {
+          "term": "skills gap",
+          "pos": "noun",
+          "translation_fr": "inadéquation des compétences",
+          "definition_en": "The difference between the skills employers need and the skills workers have.",
+          "explanation_fr": "Très courant. Le « skills gap » : des diplômés sans emploi et des entreprises qui ne trouvent pas de profils.",
+          "example_en": "There is a skills gap in digital jobs.",
+          "example_fr": "Il y a une inadéquation des compétences dans les métiers du numérique."
+        },
+        {
+          "term": "brain drain",
+          "pos": "noun",
+          "translation_fr": "fuite des cerveaux",
+          "definition_en": "When educated people leave their country to work abroad.",
+          "explanation_fr": "Très courant. Le « brain drain » prive un pays de ses médecins, ingénieurs, enseignants formés.",
+          "example_en": "Brain drain affects doctors and nurses.",
+          "example_fr": "La fuite des cerveaux touche les médecins et les infirmiers."
+        },
+        {
+          "term": "vocational training",
+          "pos": "noun",
+          "translation_fr": "formation professionnelle",
+          "definition_en": "Training for a specific trade or job.",
+          "explanation_fr": "Très courant. La « vocational training » (mécanique, couture, électricité) répond aux besoins concrets des entreprises.",
+          "example_en": "Vocational training helps young people find jobs.",
+          "example_fr": "La formation professionnelle aide les jeunes à trouver un emploi."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Many graduates cannot find jobs",
+          "fr": "Beaucoup de diplômés ne trouvent pas d'emploi"
+        },
+        {
+          "en": "Companies need practical skills",
+          "fr": "Les entreprises ont besoin de compétences pratiques"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Career choice",
+          "lines": [
+            {
+              "speaker": "Young cousin",
+              "text": "I have a degree but no job. Should I go abroad?"
+            }
+          ],
+          "options": [
+            "That's possible, but look at the skills gap first: a short vocational training in solar installation or coding could open jobs here.",
+            "Yes, everyone must leave.",
+            "Stay home and wait."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "Repérer les compétences demandées localement est une alternative à l'émigration."
+        }
+      ]
+    },
+    {
+      "title_en": "Measuring human development",
+      "terms": [
+        {
+          "term": "life expectancy",
+          "pos": "noun",
+          "translation_fr": "espérance de vie",
+          "definition_en": "The average number of years people are expected to live.",
+          "explanation_fr": "Très courant. La « life expectancy » reflète santé, nutrition et conditions de vie.",
+          "example_en": "Life expectancy has increased by ten years.",
+          "example_fr": "L'espérance de vie a augmenté de dix ans."
+        },
+        {
+          "term": "literacy rate",
+          "pos": "noun",
+          "translation_fr": "taux d'alphabétisation",
+          "definition_en": "The share of people who can read and write.",
+          "explanation_fr": "Très courant. Le « literacy rate » mesure la part de la population sachant lire et écrire.",
+          "example_en": "The literacy rate is higher in cities.",
+          "example_fr": "Le taux d'alphabétisation est plus élevé en ville."
+        },
+        {
+          "term": "Human Development Index",
+          "pos": "noun",
+          "translation_fr": "indice de développement humain (IDH)",
+          "definition_en": "A UN measure combining income, health and education.",
+          "explanation_fr": "Très courant. Le « Human Development Index » (HDI) dépasse le PIB : il mesure aussi santé et éducation.",
+          "example_en": "The country rose in the Human Development Index.",
+          "example_fr": "Le pays a progressé dans l'indice de développement humain."
+        },
+        {
+          "term": "school enrolment",
+          "pos": "noun",
+          "translation_fr": "scolarisation (taux d'inscription)",
+          "definition_en": "The number or share of children registered at school.",
+          "explanation_fr": "Très courant. La « school enrolment » mesure l'accès à l'école ; la qualité de l'enseignement est un autre défi.",
+          "example_en": "School enrolment of girls has improved.",
+          "example_fr": "La scolarisation des filles s'est améliorée.",
+          "accept": ["school enrollment"]
+        },
+        {
+          "term": "infant mortality",
+          "pos": "noun",
+          "translation_fr": "mortalité infantile",
+          "definition_en": "The number of babies who die before their first birthday.",
+          "explanation_fr": "Très courant. L'« infant mortality » est un indicateur clé de la santé d'un pays.",
+          "example_en": "Vaccination reduced infant mortality.",
+          "example_fr": "La vaccination a réduit la mortalité infantile."
+        },
+        {
+          "term": "gender gap",
+          "pos": "noun",
+          "translation_fr": "écart entre les sexes",
+          "definition_en": "A difference between men and women in opportunities or results.",
+          "explanation_fr": "Très courant. Le « gender gap » existe dans l'éducation, l'emploi, les salaires, la politique…",
+          "example_en": "The gender gap in secondary school is closing.",
+          "example_fr": "L'écart entre filles et garçons au secondaire se réduit."
+        },
+        {
+          "term": "malnutrition",
+          "pos": "noun",
+          "translation_fr": "malnutrition",
+          "definition_en": "A health condition caused by not eating enough or not eating well.",
+          "explanation_fr": "Très courant. La « malnutrition » freine le développement physique et intellectuel des enfants.",
+          "example_en": "Malnutrition affects one child in four in the region.",
+          "example_fr": "La malnutrition touche un enfant sur quatre dans la région."
+        },
+        {
+          "term": "demographic dividend",
+          "pos": "noun",
+          "translation_fr": "dividende démographique",
+          "definition_en": "The economic boost when a country has many working-age people and fewer dependants.",
+          "explanation_fr": "Plus rare, mais utile. Le « demographic dividend » n'est pas automatique : il faut éduquer et employer la jeunesse.",
+          "example_en": "Africa could benefit from a demographic dividend.",
+          "example_fr": "L'Afrique pourrait bénéficier d'un dividende démographique."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Health and education matter as much as income",
+          "fr": "La santé et l'éducation comptent autant que le revenu"
+        },
+        {
+          "en": "More girls go to school today",
+          "fr": "Plus de filles vont à l'école aujourd'hui"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Debate",
+          "lines": [
+            {
+              "speaker": "Student",
+              "text": "Our GDP is growing, so everyone is better off, right?"
+            }
+          ],
+          "options": [
+            "Not necessarily. We should also look at the Human Development Index: life expectancy, literacy, school enrolment.",
+            "Yes, GDP says everything.",
+            "No country can measure development."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "Le PIB mesure la production ; l'IDH ajoute santé et éducation pour mieux mesurer le bien-être."
+        }
+      ]
+    },
+    {
+      "title_en": "Fair work",
+      "terms": [
+        {
+          "term": "gender pay gap",
+          "pos": "noun",
+          "translation_fr": "écart salarial entre femmes et hommes",
+          "definition_en": "The difference between the average pay of men and women.",
+          "explanation_fr": "Très courant. Le « gender pay gap » persiste même à poste égal dans beaucoup de pays.",
+          "example_en": "The company published its gender pay gap.",
+          "example_fr": "L'entreprise a publié son écart salarial entre femmes et hommes."
+        },
+        {
+          "term": "collective bargaining",
+          "pos": "noun",
+          "translation_fr": "négociation collective",
+          "definition_en": "Negotiation between employers and unions about pay and conditions.",
+          "explanation_fr": "Plus rare, mais utile. La « collective bargaining » aboutit à des conventions collectives.",
+          "example_en": "Collective bargaining raised wages in the sector.",
+          "example_fr": "La négociation collective a augmenté les salaires du secteur."
+        },
+        {
+          "term": "decent work",
+          "pos": "noun",
+          "translation_fr": "travail décent",
+          "definition_en": "Work that is productive, fairly paid, safe and respects rights.",
+          "explanation_fr": "Plus rare, mais utile. Le « decent work » est un objectif de l'OIT et des ODD.",
+          "example_en": "Decent work is one of the Sustainable Development Goals.",
+          "example_fr": "Le travail décent est l'un des objectifs de développement durable."
+        },
+        {
+          "term": "living wage",
+          "pos": "noun",
+          "translation_fr": "salaire décent (salaire vital)",
+          "definition_en": "A wage high enough to cover basic needs.",
+          "explanation_fr": "Plus rare, mais utile. Le « living wage » couvre les besoins réels (logement, nourriture, santé) ; il dépasse souvent le salaire minimum.",
+          "example_en": "The minimum wage is lower than a living wage.",
+          "example_fr": "Le salaire minimum est inférieur à un salaire décent."
+        },
+        {
+          "term": "labour rights",
+          "pos": "noun",
+          "translation_fr": "droits des travailleurs",
+          "definition_en": "The legal rights of workers.",
+          "explanation_fr": "Très courant. Les « labour rights » : salaire, repos, sécurité, liberté syndicale.",
+          "example_en": "The union defends labour rights.",
+          "example_fr": "Le syndicat défend les droits des travailleurs.",
+          "accept": ["labor rights"]
+        },
+        {
+          "term": "social dialogue",
+          "pos": "noun",
+          "translation_fr": "dialogue social",
+          "definition_en": "Discussion between government, employers and workers.",
+          "explanation_fr": "Plus rare, mais utile. Le « social dialogue » réunit État, patronat et syndicats autour des grandes décisions.",
+          "example_en": "Social dialogue avoided a general strike.",
+          "example_fr": "Le dialogue social a évité une grève générale."
+        },
+        {
+          "term": "child labour",
+          "pos": "noun",
+          "translation_fr": "travail des enfants",
+          "definition_en": "Work that harms children or stops them from going to school.",
+          "explanation_fr": "Très courant. Le « child labour » reste présent dans certaines filières agricoles et minières.",
+          "example_en": "Cocoa companies must fight child labour.",
+          "example_fr": "Les entreprises du cacao doivent lutter contre le travail des enfants.",
+          "accept": ["child labor"]
+        },
+        {
+          "term": "occupational safety",
+          "pos": "noun",
+          "translation_fr": "sécurité au travail",
+          "definition_en": "Protecting workers from accidents and health risks at work.",
+          "explanation_fr": "Très courant. L'« occupational safety » : équipements, formation, règles pour éviter accidents et maladies.",
+          "example_en": "Occupational safety training is mandatory.",
+          "example_fr": "La formation à la sécurité au travail est obligatoire."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Every worker deserves fair pay",
+          "fr": "Chaque travailleur mérite un salaire juste"
+        },
+        {
+          "en": "Children belong in school",
+          "fr": "La place des enfants est à l'école"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Supplier audit",
+          "lines": [
+            {
+              "speaker": "Buyer",
+              "text": "The cocoa supplier is cheaper than others. Should we sign?"
+            }
+          ],
+          "options": [
+            "First, let's check for child labour and occupational safety. A low price can hide abuses that damage our reputation.",
+            "Yes, cheaper is always better.",
+            "Don't ask questions."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "Vérifier les conditions de travail chez un fournisseur protège les droits humains et la réputation de l'acheteur."
+        }
+      ]
+    }
+  ]
+}

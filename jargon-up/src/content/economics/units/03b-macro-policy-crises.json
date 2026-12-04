@@ -1,0 +1,322 @@
+{
+  "level": "B2",
+  "title_en": "Macroeconomic policy & crises",
+  "title_fr": "Politique macroéconomique et crises",
+  "lessons": [
+    {
+      "title_en": "The business cycle",
+      "terms": [
+        {
+          "term": "business cycle",
+          "pos": "noun",
+          "translation_fr": "cycle économique (conjoncture)",
+          "definition_en": "The regular rise and fall of economic activity over time.",
+          "explanation_fr": "Très courant. Le « business cycle » alterne expansion, pic, ralentissement et creux.",
+          "example_en": "Tourism follows the business cycle closely.",
+          "example_fr": "Le tourisme suit de près le cycle économique."
+        },
+        {
+          "term": "downturn",
+          "pos": "noun",
+          "translation_fr": "retournement (baisse d'activité)",
+          "definition_en": "A period when economic activity falls.",
+          "explanation_fr": "Très courant. Le « downturn » est une baisse d'activité, moins grave qu'une récession déclarée.",
+          "example_en": "Exporters were hit hard by the downturn.",
+          "example_fr": "Les exportateurs ont été durement touchés par le retournement."
+        },
+        {
+          "term": "recovery",
+          "pos": "noun",
+          "translation_fr": "reprise",
+          "definition_en": "A period when the economy grows again after a fall.",
+          "explanation_fr": "Très courant. La « recovery » suit la crise ; on parle de reprise en V, en U ou en K selon sa forme.",
+          "example_en": "The recovery was faster than expected.",
+          "example_fr": "La reprise a été plus rapide que prévu."
+        },
+        {
+          "term": "stagflation",
+          "pos": "noun",
+          "translation_fr": "stagflation",
+          "definition_en": "High inflation combined with weak growth and high unemployment.",
+          "explanation_fr": "Plus rare, mais utile. La « stagflation » est un cauchemar pour les banques centrales : baisser les taux nourrit l'inflation, les monter tue la croissance.",
+          "example_en": "The oil shock caused stagflation in the 1970s.",
+          "example_fr": "Le choc pétrolier a provoqué une stagflation dans les années 1970."
+        },
+        {
+          "term": "soft landing",
+          "pos": "noun",
+          "translation_fr": "atterrissage en douceur",
+          "definition_en": "When growth slows enough to reduce inflation without causing a recession.",
+          "explanation_fr": "Plus rare, mais utile. Le « soft landing » est l'objectif d'une banque centrale qui resserre sa politique.",
+          "example_en": "The central bank hopes for a soft landing.",
+          "example_fr": "La banque centrale espère un atterrissage en douceur."
+        },
+        {
+          "term": "output gap",
+          "pos": "noun",
+          "translation_fr": "écart de production",
+          "definition_en": "The difference between actual output and the economy's potential output.",
+          "explanation_fr": "Plus rare, mais utile. L'« output gap » positif signale une surchauffe ; négatif, des capacités inutilisées.",
+          "example_en": "A negative output gap means the economy is producing below its potential.",
+          "example_fr": "Un écart de production négatif signifie que l'économie produit sous son potentiel."
+        },
+        {
+          "term": "slowdown",
+          "pos": "noun",
+          "translation_fr": "ralentissement",
+          "definition_en": "A period when the economy grows more slowly.",
+          "explanation_fr": "Très courant. Le « slowdown » n'est pas une baisse : la croissance continue, mais moins vite.",
+          "example_en": "China's slowdown reduced demand for our minerals.",
+          "example_fr": "Le ralentissement de la Chine a réduit la demande pour nos minerais."
+        },
+        {
+          "term": "leading indicator",
+          "pos": "noun",
+          "translation_fr": "indicateur avancé",
+          "definition_en": "A statistic that changes before the economy as a whole changes.",
+          "explanation_fr": "Plus rare, mais utile. Le « leading indicator » (commandes, confiance des entreprises) annonce l'évolution future de l'activité.",
+          "example_en": "Business confidence is a useful leading indicator.",
+          "example_fr": "La confiance des entreprises est un indicateur avancé utile."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Growth is slowing but not falling",
+          "fr": "La croissance ralentit mais ne baisse pas"
+        },
+        {
+          "en": "Economies move in cycles",
+          "fr": "Les économies évoluent par cycles"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Reading the cycle",
+          "lines": [
+            {
+              "speaker": "Minister",
+              "text": "Exports fell this quarter. Are we in a recession?"
+            }
+          ],
+          "options": [
+            "Not yet. It's a slowdown. Leading indicators such as orders and business confidence will tell us if a real downturn is coming.",
+            "Yes, the economy has collapsed.",
+            "Exports never matter."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "Distinguer ralentissement et récession, et regarder les indicateurs avancés : une lecture prudente du cycle."
+        }
+      ]
+    },
+    {
+      "title_en": "Policy tools",
+      "terms": [
+        {
+          "term": "policy rate",
+          "pos": "noun",
+          "translation_fr": "taux directeur",
+          "definition_en": "The main interest rate set by the central bank.",
+          "explanation_fr": "Très courant. Le « policy rate » de la BCEAO influence le coût du crédit dans toute l'UEMOA.",
+          "example_en": "The BCEAO kept its policy rate unchanged.",
+          "example_fr": "La BCEAO a maintenu son taux directeur inchangé."
+        },
+        {
+          "term": "rate hike",
+          "pos": "noun",
+          "translation_fr": "hausse des taux",
+          "definition_en": "An increase in the central bank's interest rate.",
+          "explanation_fr": "Très courant. La « rate hike » vise à freiner l'inflation en renchérissant le crédit.",
+          "example_en": "A rate hike makes loans more expensive.",
+          "example_fr": "Une hausse des taux rend les prêts plus chers."
+        },
+        {
+          "term": "inflation target",
+          "pos": "noun",
+          "translation_fr": "cible d'inflation",
+          "definition_en": "The level of inflation a central bank aims for.",
+          "explanation_fr": "Très courant. L'« inflation target » de la BCEAO est une fourchette de 1 à 3 %.",
+          "example_en": "Inflation is above the inflation target.",
+          "example_fr": "L'inflation dépasse la cible d'inflation."
+        },
+        {
+          "term": "quantitative easing",
+          "pos": "noun",
+          "translation_fr": "assouplissement quantitatif",
+          "definition_en": "When a central bank buys large amounts of bonds to put money into the economy.",
+          "explanation_fr": "Plus rare, mais utile. Le « quantitative easing » (QE) a été massivement utilisé après 2008 et pendant la pandémie.",
+          "example_en": "The European Central Bank used quantitative easing for years.",
+          "example_fr": "La Banque centrale européenne a utilisé l'assouplissement quantitatif pendant des années."
+        },
+        {
+          "term": "fiscal space",
+          "pos": "noun",
+          "translation_fr": "marge de manœuvre budgétaire",
+          "definition_en": "The room a government has to spend more without harming its finances.",
+          "explanation_fr": "Plus rare, mais utile. Le « fiscal space » se réduit quand la dette et les intérêts pèsent déjà lourd.",
+          "example_en": "High interest payments leave little fiscal space.",
+          "example_fr": "Des intérêts élevés laissent peu de marge de manœuvre budgétaire."
+        },
+        {
+          "term": "multiplier",
+          "pos": "noun",
+          "translation_fr": "multiplicateur",
+          "definition_en": "How much total output changes for each unit of extra public spending.",
+          "explanation_fr": "Plus rare, mais utile. Le « multiplier » : si 1 franc dépensé crée 1,5 franc d'activité, le multiplicateur vaut 1,5.",
+          "example_en": "The multiplier is larger for infrastructure spending.",
+          "example_fr": "Le multiplicateur est plus élevé pour les dépenses d'infrastructure."
+        },
+        {
+          "term": "stimulus",
+          "pos": "noun",
+          "translation_fr": "plan de relance (stimulus)",
+          "definition_en": "Government spending or tax cuts to boost the economy.",
+          "explanation_fr": "Très courant. Le « stimulus » soutient la demande en période de crise.",
+          "example_en": "The stimulus helped small businesses survive.",
+          "example_fr": "Le plan de relance a aidé les petites entreprises à survivre."
+        },
+        {
+          "term": "crowding out",
+          "pos": "noun",
+          "translation_fr": "effet d'éviction",
+          "definition_en": "When government borrowing reduces the money available for private investment.",
+          "explanation_fr": "Plus rare, mais utile. Le « crowding out » : quand l'État emprunte massivement, les banques prêtent moins aux entreprises.",
+          "example_en": "Heavy state borrowing can cause crowding out.",
+          "example_fr": "Un fort endettement de l'État peut provoquer un effet d'éviction."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "The central bank fights inflation",
+          "fr": "La banque centrale lutte contre l'inflation"
+        },
+        {
+          "en": "Public spending can support growth",
+          "fr": "Les dépenses publiques peuvent soutenir la croissance"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Policy choice",
+          "lines": [
+            {
+              "speaker": "Adviser",
+              "text": "Inflation is 8 percent, above the target. What should the central bank do?"
+            }
+          ],
+          "options": [
+            "A rate hike is likely, to cool demand. But it should explain its decision clearly, because higher rates also hurt borrowers.",
+            "Print more money.",
+            "Cut rates to zero."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "Une hausse des taux combat l'inflation ; la communication limite le choc pour l'économie."
+        }
+      ]
+    },
+    {
+      "title_en": "Financial crises",
+      "terms": [
+        {
+          "term": "financial crisis",
+          "pos": "noun",
+          "translation_fr": "crise financière",
+          "definition_en": "A sudden collapse of banks, markets or asset prices.",
+          "explanation_fr": "Très courant. La « financial crisis » de 2008 est partie des crédits immobiliers américains.",
+          "example_en": "The financial crisis spread around the world.",
+          "example_fr": "La crise financière s'est propagée dans le monde entier."
+        },
+        {
+          "term": "bailout",
+          "pos": "noun",
+          "translation_fr": "plan de sauvetage",
+          "definition_en": "Money given to save a failing company, bank or country.",
+          "explanation_fr": "Très courant. Le « bailout » évite une faillite, mais pose la question de la responsabilité des dirigeants.",
+          "example_en": "The government organised a bailout of the bank.",
+          "example_fr": "Le gouvernement a organisé un plan de sauvetage de la banque."
+        },
+        {
+          "term": "sovereign debt",
+          "pos": "noun",
+          "translation_fr": "dette souveraine",
+          "definition_en": "Debt owed by a national government.",
+          "explanation_fr": "Très courant. La « sovereign debt » est émise par un État (obligations, prêts).",
+          "example_en": "Sovereign debt has risen across Africa.",
+          "example_fr": "La dette souveraine a augmenté dans toute l'Afrique."
+        },
+        {
+          "term": "contagion",
+          "pos": "noun",
+          "translation_fr": "contagion",
+          "definition_en": "When a crisis spreads from one country or market to others.",
+          "explanation_fr": "Plus rare, mais utile. La « contagion » : la panique se propage même vers des économies saines.",
+          "example_en": "Investors feared contagion to neighbouring countries.",
+          "example_fr": "Les investisseurs craignaient une contagion aux pays voisins."
+        },
+        {
+          "term": "credit crunch",
+          "pos": "noun",
+          "translation_fr": "resserrement du crédit",
+          "definition_en": "A sudden drop in the availability of loans.",
+          "explanation_fr": "Plus rare, mais utile. Le « credit crunch » : les banques ne prêtent plus, l'économie s'asphyxie.",
+          "example_en": "The credit crunch forced firms to cancel projects.",
+          "example_fr": "Le resserrement du crédit a forcé des entreprises à annuler des projets."
+        },
+        {
+          "term": "debt sustainability",
+          "pos": "noun",
+          "translation_fr": "soutenabilité de la dette",
+          "definition_en": "A country's ability to pay its debt without default or major adjustment.",
+          "explanation_fr": "Plus rare, mais utile. La « debt sustainability » est évaluée par le FMI à partir de la croissance, des taux et des recettes.",
+          "example_en": "The IMF assessed the country's debt sustainability.",
+          "example_fr": "Le FMI a évalué la soutenabilité de la dette du pays."
+        },
+        {
+          "term": "bubble",
+          "pos": "noun",
+          "translation_fr": "bulle (spéculative)",
+          "definition_en": "When prices rise far above real value, then usually crash.",
+          "explanation_fr": "Très courant. La « bubble » finit par éclater (immobilier, crypto-actifs…).",
+          "example_en": "The housing bubble burst in 2008.",
+          "example_fr": "La bulle immobilière a éclaté en 2008."
+        },
+        {
+          "term": "systemic risk",
+          "pos": "noun",
+          "translation_fr": "risque systémique",
+          "definition_en": "The risk that one failure brings down the whole financial system.",
+          "explanation_fr": "Plus rare, mais utile. Le « systemic risk » justifie la supervision renforcée des grandes banques.",
+          "example_en": "A large bank failure creates systemic risk.",
+          "example_fr": "La faillite d'une grande banque crée un risque systémique."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "The crisis spread quickly",
+          "fr": "La crise s'est propagée rapidement"
+        },
+        {
+          "en": "Prices cannot rise forever",
+          "fr": "Les prix ne peuvent pas monter éternellement"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Crisis meeting",
+          "lines": [
+            {
+              "speaker": "Banker",
+              "text": "Property prices doubled in two years. Everyone is borrowing to buy."
+            }
+          ],
+          "options": [
+            "That looks like a bubble. We should tighten lending rules before it bursts and creates systemic risk.",
+            "Lend more, prices will rise forever.",
+            "Property never loses value."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "Repérer une bulle tôt et resserrer le crédit limite les dégâts d'un éclatement."
+        }
+      ]
+    }
+  ]
+}

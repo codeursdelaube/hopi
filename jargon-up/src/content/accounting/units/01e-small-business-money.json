@@ -1,0 +1,322 @@
+{
+  "level": "A2",
+  "title_en": "Small business money",
+  "title_fr": "L'argent de la petite entreprise",
+  "lessons": [
+    {
+      "title_en": "Starting a small business",
+      "terms": [
+        {
+          "term": "sole trader",
+          "pos": "noun",
+          "translation_fr": "entrepreneur individuel",
+          "definition_en": "A person who owns and runs a business alone.",
+          "explanation_fr": "Très courant. Le « sole trader » exerce seul et répond des dettes sur ses biens personnels.",
+          "example_en": "She is a sole trader with a small shop.",
+          "example_fr": "Elle est entrepreneuse individuelle avec une petite boutique."
+        },
+        {
+          "term": "start-up costs",
+          "pos": "noun",
+          "translation_fr": "coûts de démarrage",
+          "definition_en": "The money needed to start a business.",
+          "explanation_fr": "Très courant. Les « start-up costs » : équipement, stock de départ, loyer, enregistrement…",
+          "example_en": "Our start-up costs were two million francs.",
+          "example_fr": "Nos coûts de démarrage étaient de deux millions de francs."
+        },
+        {
+          "term": "business plan",
+          "pos": "noun",
+          "translation_fr": "plan d'affaires (business plan)",
+          "definition_en": "A document that describes a business, its goals and its financial forecasts.",
+          "explanation_fr": "Très courant. Le « business plan » est exigé par les banques et les investisseurs.",
+          "example_en": "The bank asked for a business plan.",
+          "example_fr": "La banque a demandé un plan d'affaires."
+        },
+        {
+          "term": "cash book",
+          "pos": "noun",
+          "translation_fr": "livre de caisse",
+          "definition_en": "A book where you record all the cash coming in and going out.",
+          "explanation_fr": "Très courant. Le « cash book » est l'outil de base d'un petit commerce : chaque entrée et sortie est notée.",
+          "example_en": "Write every sale in the cash book.",
+          "example_fr": "Note chaque vente dans le livre de caisse."
+        },
+        {
+          "term": "takings",
+          "pos": "noun",
+          "translation_fr": "recette (du jour)",
+          "definition_en": "The money a shop receives from sales in a period.",
+          "explanation_fr": "Plus rare, mais utile. Les « takings » sont la recette encaissée, par exemple sur la journée.",
+          "example_en": "Today's takings are 85,000 francs.",
+          "example_fr": "La recette d'aujourd'hui est de 85 000 francs."
+        },
+        {
+          "term": "float",
+          "pos": "noun",
+          "translation_fr": "fonds de caisse",
+          "definition_en": "A small amount of cash kept in the till to give change.",
+          "explanation_fr": "Plus rare, mais utile. Le « float » est la monnaie laissée en caisse en début de journée.",
+          "example_en": "Start the day with a float of 10,000 francs.",
+          "example_fr": "Commence la journée avec un fonds de caisse de 10 000 francs."
+        },
+        {
+          "term": "turnover",
+          "pos": "noun",
+          "translation_fr": "chiffre d'affaires",
+          "definition_en": "The total value of sales over a period.",
+          "explanation_fr": "Très courant. En anglais britannique, « turnover » = chiffre d'affaires (en américain : « revenue » ou « sales »). Attention, il signifie aussi « rotation du personnel ».",
+          "example_en": "Our turnover doubled in two years.",
+          "example_fr": "Notre chiffre d'affaires a doublé en deux ans."
+        },
+        {
+          "term": "cash count",
+          "pos": "noun",
+          "translation_fr": "comptage de caisse",
+          "definition_en": "Counting the money in the till at the end of the day.",
+          "explanation_fr": "Plus rare, mais utile. Le « cash count » compare l'argent réel avec les ventes enregistrées.",
+          "example_en": "The cash count shows 2,000 francs missing.",
+          "example_fr": "Le comptage de caisse montre qu'il manque 2 000 francs."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Keep business and personal money apart",
+          "fr": "Sépare l'argent de l'entreprise et l'argent personnel"
+        },
+        {
+          "en": "Write down every sale",
+          "fr": "Note chaque vente"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Advice to a shop owner",
+          "lines": [
+            {
+              "speaker": "Shop owner",
+              "text": "At the end of the month, I never know if I made money."
+            }
+          ],
+          "options": [
+            "Keep a cash book and do a cash count every evening. You will see your real takings.",
+            "Just look at your pocket.",
+            "Close the shop."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "« Keep a cash book and do a cash count every evening » = « Tiens un livre de caisse et compte ta caisse chaque soir ». La base d'une gestion saine."
+        }
+      ]
+    },
+    {
+      "title_en": "Getting paid",
+      "terms": [
+        {
+          "term": "mobile money",
+          "pos": "noun",
+          "translation_fr": "mobile money (argent mobile)",
+          "definition_en": "A service to send, receive and store money with a mobile phone.",
+          "explanation_fr": "Très courant. Le « mobile money » (Flooz, T-Money, M-Pesa…) est devenu le moyen de paiement principal de nombreux commerces.",
+          "example_en": "Customers can pay by mobile money.",
+          "example_fr": "Les clients peuvent payer par mobile money."
+        },
+        {
+          "term": "cash sale",
+          "pos": "noun",
+          "translation_fr": "vente au comptant",
+          "definition_en": "A sale paid immediately.",
+          "explanation_fr": "Très courant. La « cash sale » est payée tout de suite (espèces, carte ou mobile money).",
+          "example_en": "A cash sale is safer for a small shop.",
+          "example_fr": "Une vente au comptant est plus sûre pour une petite boutique."
+        },
+        {
+          "term": "credit sale",
+          "pos": "noun",
+          "translation_fr": "vente à crédit",
+          "definition_en": "A sale where the customer pays later.",
+          "explanation_fr": "Très courant. La « credit sale » crée une créance : le client doit payer plus tard.",
+          "example_en": "Only allow a credit sale to trusted customers.",
+          "example_fr": "N'accepte une vente à crédit qu'avec des clients de confiance."
+        },
+        {
+          "term": "bill",
+          "pos": "noun",
+          "translation_fr": "facture (note)",
+          "definition_en": "A document that shows how much you must pay.",
+          "explanation_fr": "Très courant. « Bill » = facture du quotidien (électricité, restaurant). « Invoice » est plus formel, entre entreprises.",
+          "example_en": "The electricity bill is due on Monday.",
+          "example_fr": "La facture d'électricité est à payer lundi."
+        },
+        {
+          "term": "creditor",
+          "pos": "noun",
+          "translation_fr": "créancier",
+          "definition_en": "A person or company that is owed money.",
+          "explanation_fr": "Très courant. Le « creditor » est celui à qui l'on doit de l'argent.",
+          "example_en": "Our main creditor is the bank.",
+          "example_fr": "Notre principal créancier est la banque."
+        },
+        {
+          "term": "IOU",
+          "pos": "noun",
+          "translation_fr": "reconnaissance de dette",
+          "definition_en": "A written note saying \"I owe you\" a sum of money.",
+          "explanation_fr": "Plus rare, mais utile. Un « IOU » (I owe you) est une reconnaissance de dette informelle.",
+          "example_en": "He gave me an IOU for 50,000 francs.",
+          "example_fr": "Il m'a signé une reconnaissance de dette de 50 000 francs."
+        },
+        {
+          "term": "debtor",
+          "pos": "noun",
+          "translation_fr": "débiteur",
+          "definition_en": "A person or company that owes money.",
+          "explanation_fr": "Très courant. Le « debtor » (prononcé « dètor ») doit de l'argent. C'est l'inverse de « creditor ».",
+          "example_en": "This debtor has not paid for three months.",
+          "example_fr": "Ce débiteur n'a pas payé depuis trois mois."
+        },
+        {
+          "term": "QR code payment",
+          "pos": "noun",
+          "translation_fr": "paiement par QR code",
+          "definition_en": "Paying by scanning a code with a phone.",
+          "explanation_fr": "Très courant. Le « QR code payment » permet de payer en scannant un code, sans espèces.",
+          "example_en": "The shop accepts QR code payment.",
+          "example_fr": "La boutique accepte le paiement par QR code."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "You can pay by phone",
+          "fr": "Tu peux payer par téléphone"
+        },
+        {
+          "en": "He still owes us money",
+          "fr": "Il nous doit encore de l'argent"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Regular customer",
+          "lines": [
+            {
+              "speaker": "Regular customer",
+              "text": "I forgot my money. Can I take the goods and pay next week?"
+            }
+          ],
+          "options": [
+            "Of course. I will write it down as a credit sale, and you can pay by mobile money next week.",
+            "No problem, you never need to pay.",
+            "Never come back."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "« I will write it down as a credit sale » = « Je le note comme vente à crédit ». On garde une trace de chaque créance."
+        }
+      ]
+    },
+    {
+      "title_en": "Financing a small business",
+      "terms": [
+        {
+          "term": "microcredit",
+          "pos": "noun",
+          "translation_fr": "microcrédit",
+          "definition_en": "A small loan given to people or small businesses that banks often refuse.",
+          "explanation_fr": "Très courant. Le « microcredit » finance les petits entrepreneurs, souvent via des institutions de microfinance.",
+          "example_en": "She started her business with a microcredit.",
+          "example_fr": "Elle a lancé son activité avec un microcrédit."
+        },
+        {
+          "term": "savings account",
+          "pos": "noun",
+          "translation_fr": "compte d'épargne",
+          "definition_en": "A bank account that earns interest on the money you keep.",
+          "explanation_fr": "Très courant. Le « savings account » rapporte des intérêts et sert de réserve.",
+          "example_en": "Put part of the profit into a savings account.",
+          "example_fr": "Mets une partie du bénéfice sur un compte d'épargne."
+        },
+        {
+          "term": "business loan",
+          "pos": "noun",
+          "translation_fr": "prêt professionnel",
+          "definition_en": "A loan used to finance a company's activity.",
+          "explanation_fr": "Très courant. Le « business loan » finance équipement, stock ou développement.",
+          "example_en": "The business loan will pay for a new oven.",
+          "example_fr": "Le prêt professionnel paiera un nouveau four."
+        },
+        {
+          "term": "loan repayment",
+          "pos": "noun",
+          "translation_fr": "remboursement de prêt",
+          "definition_en": "Paying back money that was borrowed.",
+          "explanation_fr": "Très courant. Le « loan repayment » inclut capital et intérêts, souvent chaque mois.",
+          "example_en": "The loan repayment is 100,000 francs a month.",
+          "example_fr": "Le remboursement du prêt est de 100 000 francs par mois."
+        },
+        {
+          "term": "grace period",
+          "pos": "noun",
+          "translation_fr": "différé de remboursement (délai de grâce)",
+          "definition_en": "A period at the start of a loan when you do not have to repay yet.",
+          "explanation_fr": "Plus rare, mais utile. La « grace period » laisse le temps à l'activité de démarrer avant les remboursements.",
+          "example_en": "The loan has a three-month grace period.",
+          "example_fr": "Le prêt a un différé de trois mois."
+        },
+        {
+          "term": "interest-free",
+          "pos": "adjective",
+          "translation_fr": "sans intérêt",
+          "definition_en": "With no interest to pay.",
+          "explanation_fr": "Plus rare, mais utile. Un prêt « interest-free » ne coûte que le capital emprunté.",
+          "example_en": "My uncle gave me an interest-free loan.",
+          "example_fr": "Mon oncle m'a fait un prêt sans intérêt."
+        },
+        {
+          "term": "guarantor",
+          "pos": "noun",
+          "translation_fr": "garant (caution)",
+          "definition_en": "A person who promises to pay if the borrower cannot.",
+          "explanation_fr": "Très courant. Le « guarantor » s'engage à rembourser si l'emprunteur fait défaut.",
+          "example_en": "The bank asked for a guarantor.",
+          "example_fr": "La banque a demandé un garant."
+        },
+        {
+          "term": "crowdfunding",
+          "pos": "noun",
+          "translation_fr": "financement participatif",
+          "definition_en": "Raising money from many people, often online.",
+          "explanation_fr": "Plus rare, mais utile. Le « crowdfunding » collecte de petites sommes auprès de nombreux contributeurs.",
+          "example_en": "We raised one million francs through crowdfunding.",
+          "example_fr": "Nous avons levé un million de francs grâce au financement participatif."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "I want to borrow money for my shop",
+          "fr": "Je veux emprunter de l'argent pour ma boutique"
+        },
+        {
+          "en": "Pay back the loan on time",
+          "fr": "Rembourse le prêt à temps"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "At the microfinance office",
+          "lines": [
+            {
+              "speaker": "Loan officer",
+              "text": "How will you repay this loan?"
+            }
+          ],
+          "options": [
+            "My business plan shows a monthly profit of 150,000 francs, so I can repay 60,000 each month.",
+            "I will find the money somehow.",
+            "I don't plan to repay."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "Montrer un plan chiffré prouve la capacité de remboursement : c'est ce que veut entendre le conseiller."
+        }
+      ]
+    }
+  ]
+}

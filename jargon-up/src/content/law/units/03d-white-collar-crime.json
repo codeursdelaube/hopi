@@ -1,0 +1,322 @@
+{
+  "level": "B2",
+  "title_en": "White-collar crime",
+  "title_fr": "Criminalité économique et financière",
+  "lessons": [
+    {
+      "title_en": "Corruption",
+      "terms": [
+        {
+          "term": "corruption",
+          "pos": "noun",
+          "translation_fr": "corruption",
+          "definition_en": "Dishonest use of power for personal gain.",
+          "explanation_fr": "Très courant. La « corruption » mine la confiance, les investissements et les services publics.",
+          "example_en": "The new agency fights corruption.",
+          "example_fr": "La nouvelle agence lutte contre la corruption."
+        },
+        {
+          "term": "bribery",
+          "pos": "noun",
+          "translation_fr": "corruption (versement de pots-de-vin)",
+          "definition_en": "Offering or accepting money to influence a decision.",
+          "explanation_fr": "Très courant. La « bribery » punit aussi bien celui qui donne que celui qui reçoit.",
+          "example_en": "Bribery of officials is a crime.",
+          "example_fr": "Corrompre des agents publics est un délit."
+        },
+        {
+          "term": "influence peddling",
+          "pos": "noun",
+          "translation_fr": "trafic d'influence",
+          "definition_en": "Using one's influence over decision-makers in exchange for advantages.",
+          "explanation_fr": "Plus rare, mais utile. L'« influence peddling » : monnayer ses relations auprès des décideurs.",
+          "example_en": "The former minister was charged with influence peddling.",
+          "example_fr": "L'ancien ministre a été inculpé de trafic d'influence."
+        },
+        {
+          "term": "misappropriation of public funds",
+          "pos": "noun",
+          "translation_fr": "détournement de deniers publics",
+          "definition_en": "Illegally using public money for personal purposes.",
+          "explanation_fr": "Plus rare, mais utile. La « misappropriation of public funds » est l'une des infractions les plus graves pour un agent public.",
+          "example_en": "He was convicted of misappropriation of public funds.",
+          "example_fr": "Il a été condamné pour détournement de deniers publics."
+        },
+        {
+          "term": "abuse of office",
+          "pos": "noun",
+          "translation_fr": "abus de fonction",
+          "definition_en": "Using an official position illegally for one's own benefit.",
+          "explanation_fr": "Plus rare, mais utile. L'« abuse of office » : un agent utilise son poste pour obtenir un avantage indu.",
+          "example_en": "The mayor was accused of abuse of office.",
+          "example_fr": "Le maire a été accusé d'abus de fonction."
+        },
+        {
+          "term": "kickback",
+          "pos": "noun",
+          "translation_fr": "rétrocommission (dessous-de-table)",
+          "definition_en": "An illegal payment returned to someone who helped win a contract.",
+          "explanation_fr": "Très courant. Le « kickback » est une partie du prix reversée secrètement au décideur.",
+          "example_en": "The contractor paid a kickback to the official.",
+          "example_fr": "L'entrepreneur a versé une rétrocommission au fonctionnaire."
+        },
+        {
+          "term": "embezzlement",
+          "pos": "noun",
+          "translation_fr": "détournement de fonds (abus de confiance)",
+          "definition_en": "Stealing money that you were trusted to manage.",
+          "explanation_fr": "Très courant. L'« embezzlement » est commis par celui à qui l'argent a été confié.",
+          "example_en": "The treasurer was arrested for embezzlement.",
+          "example_fr": "Le trésorier a été arrêté pour détournement de fonds."
+        },
+        {
+          "term": "illicit enrichment",
+          "pos": "noun",
+          "translation_fr": "enrichissement illicite",
+          "definition_en": "A large increase in wealth that an official cannot explain legally.",
+          "explanation_fr": "Plus rare, mais utile. L'« illicit enrichment » inverse la logique : l'agent doit justifier l'origine de sa fortune.",
+          "example_en": "The judge investigated illicit enrichment.",
+          "example_fr": "Le juge a enquêté sur un enrichissement illicite."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Corruption hurts everyone",
+          "fr": "La corruption nuit à tout le monde"
+        },
+        {
+          "en": "Report it to the anti-corruption agency",
+          "fr": "Signale-le à l'agence anticorruption"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Gift offer",
+          "lines": [
+            {
+              "speaker": "Supplier",
+              "text": "Here's an envelope for you, a small thank-you for choosing us."
+            }
+          ],
+          "options": [
+            "Thank you, but I can't accept it. Our rules forbid gifts from suppliers, and it could be seen as bribery.",
+            "Thanks, next time make it bigger.",
+            "Give it to my brother instead."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "Refuser poliment un cadeau d'un fournisseur évite tout soupçon de corruption."
+        }
+      ]
+    },
+    {
+      "title_en": "Financial crime",
+      "terms": [
+        {
+          "term": "forgery",
+          "pos": "noun",
+          "translation_fr": "faux et usage de faux",
+          "definition_en": "Making a false document or signature to deceive.",
+          "explanation_fr": "Très courant. La « forgery » : faux diplôme, fausse signature, faux document officiel.",
+          "example_en": "The diploma was a forgery.",
+          "example_fr": "Le diplôme était un faux."
+        },
+        {
+          "term": "insider trading",
+          "pos": "noun",
+          "translation_fr": "délit d'initié",
+          "definition_en": "Trading shares using secret information not available to the public.",
+          "explanation_fr": "Plus rare, mais utile. L'« insider trading » : profiter d'une information confidentielle pour gagner en Bourse.",
+          "example_en": "The director was accused of insider trading.",
+          "example_fr": "Le directeur a été accusé de délit d'initié."
+        },
+        {
+          "term": "market manipulation",
+          "pos": "noun",
+          "translation_fr": "manipulation de marché (de cours)",
+          "definition_en": "Artificially influencing the price of shares or goods.",
+          "explanation_fr": "Plus rare, mais utile. La « market manipulation » : fausses rumeurs ou ordres fictifs pour faire bouger les cours.",
+          "example_en": "Spreading false news to move prices is market manipulation.",
+          "example_fr": "Diffuser de fausses nouvelles pour faire bouger les cours est une manipulation de marché."
+        },
+        {
+          "term": "money laundering",
+          "pos": "noun",
+          "translation_fr": "blanchiment d'argent",
+          "definition_en": "Hiding the illegal origin of money.",
+          "explanation_fr": "Très courant. Le « money laundering » fait passer de l'argent sale pour de l'argent propre.",
+          "example_en": "Banks must report suspected money laundering.",
+          "example_fr": "Les banques doivent signaler tout soupçon de blanchiment d'argent."
+        },
+        {
+          "term": "tax evasion",
+          "pos": "noun",
+          "translation_fr": "fraude fiscale",
+          "definition_en": "Illegally not paying taxes that are due.",
+          "explanation_fr": "Très courant. La « tax evasion » est illégale, contrairement à l'optimisation fiscale.",
+          "example_en": "Tax evasion is punished by fines and prison.",
+          "example_fr": "La fraude fiscale est punie d'amendes et de prison."
+        },
+        {
+          "term": "Ponzi scheme",
+          "pos": "noun",
+          "translation_fr": "système de Ponzi (pyramide financière)",
+          "definition_en": "A fraud that pays old investors with money from new investors.",
+          "explanation_fr": "Très courant. Le « Ponzi scheme » s'effondre quand les nouveaux entrants manquent.",
+          "example_en": "Thousands lost money in the Ponzi scheme.",
+          "example_fr": "Des milliers de personnes ont perdu de l'argent dans la pyramide de Ponzi."
+        },
+        {
+          "term": "shell company",
+          "pos": "noun",
+          "translation_fr": "société-écran",
+          "definition_en": "A company with no real activity, often used to hide money.",
+          "explanation_fr": "Plus rare, mais utile. La « shell company » sert à dissimuler les vrais propriétaires ou les flux d'argent.",
+          "example_en": "The money passed through a shell company.",
+          "example_fr": "L'argent est passé par une société-écran."
+        },
+        {
+          "term": "beneficial owner",
+          "pos": "noun",
+          "translation_fr": "bénéficiaire effectif",
+          "definition_en": "The real person who ultimately owns or controls a company.",
+          "explanation_fr": "Plus rare, mais utile. Le « beneficial owner » est la personne physique derrière les montages ; les registres doivent l'identifier.",
+          "example_en": "Banks must identify the beneficial owner.",
+          "example_fr": "Les banques doivent identifier le bénéficiaire effectif."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Follow the money",
+          "fr": "Suis l'argent"
+        },
+        {
+          "en": "Banks must know their customers",
+          "fr": "Les banques doivent connaître leurs clients"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Bank compliance",
+          "lines": [
+            {
+              "speaker": "New client",
+              "text": "I want to deposit 200 million francs in cash. Please don't ask where it comes from."
+            }
+          ],
+          "options": [
+            "I'm sorry, the law requires us to verify the origin of funds and the beneficial owner. Can you provide the documents?",
+            "No problem, welcome.",
+            "Split it into small deposits."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "Les règles anti-blanchiment imposent de vérifier l'origine des fonds."
+        }
+      ]
+    },
+    {
+      "title_en": "Investigation & sanctions",
+      "terms": [
+        {
+          "term": "asset recovery",
+          "pos": "noun",
+          "translation_fr": "recouvrement des avoirs",
+          "definition_en": "Finding and returning stolen money or property to the victim or state.",
+          "explanation_fr": "Plus rare, mais utile. L'« asset recovery » permet de restituer les biens mal acquis, parfois depuis l'étranger.",
+          "example_en": "Asset recovery returned 10 million dollars to the state.",
+          "example_fr": "Le recouvrement des avoirs a restitué 10 millions de dollars à l'État."
+        },
+        {
+          "term": "freezing order",
+          "pos": "noun",
+          "translation_fr": "ordonnance de gel (gel des avoirs)",
+          "definition_en": "A court order that stops someone from moving their assets.",
+          "explanation_fr": "Plus rare, mais utile. La « freezing order » empêche le suspect de faire disparaître l'argent pendant l'enquête.",
+          "example_en": "The court issued a freezing order on his accounts.",
+          "example_fr": "Le tribunal a ordonné le gel de ses comptes."
+        },
+        {
+          "term": "confiscation",
+          "pos": "noun",
+          "translation_fr": "confiscation",
+          "definition_en": "The taking of property by the state as a penalty.",
+          "explanation_fr": "Très courant. La « confiscation » des biens issus du crime est une peine complémentaire.",
+          "example_en": "The court ordered confiscation of the villa.",
+          "example_fr": "Le tribunal a ordonné la confiscation de la villa."
+        },
+        {
+          "term": "plea bargain",
+          "pos": "noun",
+          "translation_fr": "plaider-coupable (négociation de peine)",
+          "definition_en": "An agreement where the accused admits guilt for a lighter sentence.",
+          "explanation_fr": "Plus rare, mais utile. La « plea bargain » accélère la procédure en échange d'une peine réduite.",
+          "example_en": "He accepted a plea bargain.",
+          "example_fr": "Il a accepté un plaider-coupable."
+        },
+        {
+          "term": "accomplice",
+          "pos": "noun",
+          "translation_fr": "complice",
+          "definition_en": "A person who helps someone commit a crime.",
+          "explanation_fr": "Très courant. L'« accomplice » est puni comme l'auteur principal dans de nombreux systèmes.",
+          "example_en": "The accountant was an accomplice in the fraud.",
+          "example_fr": "Le comptable était complice de la fraude."
+        },
+        {
+          "term": "aggravating circumstance",
+          "pos": "noun",
+          "translation_fr": "circonstance aggravante",
+          "definition_en": "A fact that makes a crime more serious.",
+          "explanation_fr": "Plus rare, mais utile. L'« aggravating circumstance » (abus de fonction, bande organisée) alourdit la peine.",
+          "example_en": "Being a public official is an aggravating circumstance.",
+          "example_fr": "Être agent public est une circonstance aggravante."
+        },
+        {
+          "term": "mitigating circumstance",
+          "pos": "noun",
+          "translation_fr": "circonstance atténuante",
+          "definition_en": "A fact that makes a crime less serious.",
+          "explanation_fr": "Plus rare, mais utile. La « mitigating circumstance » (aveux, remboursement) réduit la peine.",
+          "example_en": "Repaying the money was a mitigating circumstance.",
+          "example_fr": "Le remboursement de l'argent a été une circonstance atténuante."
+        },
+        {
+          "term": "mens rea",
+          "pos": "noun",
+          "translation_fr": "élément intentionnel (intention coupable)",
+          "definition_en": "Latin for \"guilty mind\": the intention to commit a crime.",
+          "explanation_fr": "Plus rare, mais utile. La « mens rea » : sans intention coupable, certaines infractions ne sont pas constituées.",
+          "example_en": "The prosecutor must prove mens rea.",
+          "example_fr": "Le procureur doit prouver l'intention coupable."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "The accounts were frozen",
+          "fr": "Les comptes ont été gelés"
+        },
+        {
+          "en": "Stolen money must be returned",
+          "fr": "L'argent volé doit être restitué"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Investigation",
+          "lines": [
+            {
+              "speaker": "Journalist",
+              "text": "Why freeze the minister's accounts before the trial? He's presumed innocent."
+            }
+          ],
+          "options": [
+            "He is presumed innocent, but a freezing order prevents the money from disappearing during the investigation. It's not a conviction.",
+            "Because he's guilty already.",
+            "Freezing is a punishment."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "Le gel des avoirs est une mesure conservatoire, compatible avec la présomption d'innocence."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,324 @@
+{
+  "level": "B1",
+  "title_en": "Inventory & cost accounting",
+  "title_fr": "Stocks et comptabilité analytique",
+  "lessons": [
+    {
+      "title_en": "Valuing inventory",
+      "terms": [
+        {
+          "term": "FIFO",
+          "pos": "noun",
+          "translation_fr": "PEPS (premier entré, premier sorti)",
+          "definition_en": "First In, First Out: a method where the oldest stock is used or sold first.",
+          "explanation_fr": "Très courant. Le « FIFO » (PEPS) valorise les sorties au prix des stocks les plus anciens.",
+          "example_en": "We value our stock using FIFO.",
+          "example_fr": "Nous valorisons notre stock selon la méthode PEPS."
+        },
+        {
+          "term": "weighted average cost",
+          "pos": "noun",
+          "translation_fr": "coût moyen pondéré (CMUP)",
+          "definition_en": "A method that values stock at the average cost of all units.",
+          "explanation_fr": "Très courant. Le « weighted average cost » (CMUP) lisse les variations de prix d'achat.",
+          "example_en": "The weighted average cost of a bag of cement is 5,200 francs.",
+          "example_fr": "Le coût moyen pondéré d'un sac de ciment est de 5 200 francs."
+        },
+        {
+          "term": "finished goods",
+          "pos": "noun",
+          "translation_fr": "produits finis",
+          "definition_en": "Products that are completed and ready to sell.",
+          "explanation_fr": "Très courant. Les « finished goods » sont prêts à la vente, à la différence des matières et en-cours.",
+          "example_en": "The warehouse is full of finished goods.",
+          "example_fr": "L'entrepôt est plein de produits finis."
+        },
+        {
+          "term": "work in progress",
+          "pos": "noun",
+          "translation_fr": "en-cours de production",
+          "definition_en": "Products that are partly made.",
+          "explanation_fr": "Très courant. Le « work in progress » (WIP) est valorisé au bilan selon son avancement.",
+          "example_en": "Work in progress is valued at 30 percent of the full cost.",
+          "example_fr": "Les en-cours sont valorisés à 30 pour cent du coût complet."
+        },
+        {
+          "term": "slow-moving stock",
+          "pos": "noun",
+          "translation_fr": "stock à rotation lente",
+          "definition_en": "Goods that sell very slowly.",
+          "explanation_fr": "Plus rare, mais utile. Le « slow-moving stock » immobilise de l'argent et risque de devenir invendable.",
+          "example_en": "Discount the slow-moving stock before it expires.",
+          "example_fr": "Fais une remise sur le stock à rotation lente avant qu'il ne périme."
+        },
+        {
+          "term": "net realisable value",
+          "pos": "noun",
+          "translation_fr": "valeur nette de réalisation",
+          "definition_en": "The expected selling price minus the costs to sell.",
+          "explanation_fr": "Plus rare, mais utile. La « net realisable value » : si elle est inférieure au coût, le stock doit être déprécié.",
+          "example_en": "The stock is valued at the lower of cost and net realisable value.",
+          "example_fr": "Le stock est évalué au plus bas du coût et de la valeur nette de réalisation.",
+          "accept": ["net realizable value"]
+        },
+        {
+          "term": "shrinkage",
+          "pos": "noun",
+          "translation_fr": "démarque inconnue (pertes de stock)",
+          "definition_en": "Loss of stock because of theft, damage or errors.",
+          "explanation_fr": "Plus rare, mais utile. La « shrinkage » est l'écart entre stock théorique et stock réel : vols, casse, erreurs.",
+          "example_en": "Shrinkage reached 3 percent of sales this year.",
+          "example_fr": "La démarque inconnue a atteint 3 pour cent des ventes cette année."
+        },
+        {
+          "term": "cost of goods sold",
+          "pos": "noun",
+          "translation_fr": "coût des marchandises vendues",
+          "definition_en": "The direct cost of the products a company sold in a period.",
+          "explanation_fr": "Très courant. Le « cost of goods sold » (COGS) se soustrait du chiffre d'affaires pour obtenir la marge brute.",
+          "example_en": "Cost of goods sold rose with the price of flour.",
+          "example_fr": "Le coût des marchandises vendues a augmenté avec le prix de la farine."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Sell the oldest stock first",
+          "fr": "Vends d'abord le stock le plus ancien"
+        },
+        {
+          "en": "Count the stock every month",
+          "fr": "Compte le stock chaque mois"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Stock difference",
+          "lines": [
+            {
+              "speaker": "Warehouse manager",
+              "text": "The system says 500 bags of rice, but we only have 470."
+            }
+          ],
+          "options": [
+            "So we have a shrinkage of 30 bags. Let's investigate and adjust the stock records.",
+            "Change the system to 500 and forget it.",
+            "Buy 30 bags quietly."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "« We have a shrinkage of 30 bags » = « Nous avons une démarque de 30 sacs ». On enquête, puis on corrige les comptes."
+        }
+      ]
+    },
+    {
+      "title_en": "Costing methods",
+      "terms": [
+        {
+          "term": "job costing",
+          "pos": "noun",
+          "translation_fr": "coût par commande",
+          "definition_en": "Calculating the cost of each individual order or project.",
+          "explanation_fr": "Très courant. Le « job costing » suit le coût de chaque chantier ou commande sur mesure.",
+          "example_en": "We use job costing for each building project.",
+          "example_fr": "Nous calculons le coût par commande pour chaque chantier."
+        },
+        {
+          "term": "process costing",
+          "pos": "noun",
+          "translation_fr": "coût par processus (par phase)",
+          "definition_en": "Calculating costs for mass production by stages of the process.",
+          "explanation_fr": "Plus rare, mais utile. Le « process costing » convient aux productions continues (ciment, boissons).",
+          "example_en": "The brewery uses process costing.",
+          "example_fr": "La brasserie utilise le calcul des coûts par processus."
+        },
+        {
+          "term": "absorption costing",
+          "pos": "noun",
+          "translation_fr": "méthode des coûts complets",
+          "definition_en": "A method that includes all production costs, fixed and variable, in the product cost.",
+          "explanation_fr": "Très courant. L'« absorption costing » intègre aussi les frais fixes de production dans le coût du produit.",
+          "example_en": "Absorption costing gives the full cost of each chair.",
+          "example_fr": "La méthode des coûts complets donne le coût total de chaque chaise."
+        },
+        {
+          "term": "marginal costing",
+          "pos": "noun",
+          "translation_fr": "méthode des coûts variables (direct costing)",
+          "definition_en": "A method that includes only variable costs in the product cost.",
+          "explanation_fr": "Très courant. Le « marginal costing » ne compte que les coûts variables : idéal pour décider d'une commande ponctuelle.",
+          "example_en": "Marginal costing helps us decide on special orders.",
+          "example_fr": "La méthode des coûts variables nous aide à décider des commandes spéciales."
+        },
+        {
+          "term": "activity-based costing",
+          "pos": "noun",
+          "translation_fr": "méthode ABC (coûts par activité)",
+          "definition_en": "A method that shares overheads based on the activities that cause them.",
+          "explanation_fr": "Plus rare, mais utile. L'« activity-based costing » répartit les frais selon les activités réelles (commandes, livraisons…).",
+          "example_en": "Activity-based costing showed that small orders lose money.",
+          "example_fr": "La méthode ABC a montré que les petites commandes font perdre de l'argent."
+        },
+        {
+          "term": "cost driver",
+          "pos": "noun",
+          "translation_fr": "inducteur de coût",
+          "definition_en": "The factor that causes a cost to change.",
+          "explanation_fr": "Très courant. Le « cost driver » explique la variation d'un coût : nombre de livraisons, heures machine…",
+          "example_en": "The number of deliveries is the main cost driver.",
+          "example_fr": "Le nombre de livraisons est le principal inducteur de coût."
+        },
+        {
+          "term": "overhead rate",
+          "pos": "noun",
+          "translation_fr": "taux d'imputation des frais généraux",
+          "definition_en": "The rate used to add overheads to each product, for example per machine hour.",
+          "explanation_fr": "Très courant. L'« overhead rate » répartit les frais indirects sur les produits.",
+          "example_en": "The overhead rate is 4,000 francs per machine hour.",
+          "example_fr": "Le taux d'imputation est de 4 000 francs par heure machine."
+        },
+        {
+          "term": "machine hours",
+          "pos": "noun",
+          "translation_fr": "heures machine",
+          "definition_en": "The number of hours a machine works, used to share costs.",
+          "explanation_fr": "Plus rare, mais utile. Les « machine hours » servent souvent de base de répartition en industrie.",
+          "example_en": "Overheads are shared by machine hours.",
+          "example_fr": "Les frais généraux sont répartis selon les heures machine."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "What does each product really cost",
+          "fr": "Combien coûte réellement chaque produit"
+        },
+        {
+          "en": "Small orders cost us money",
+          "fr": "Les petites commandes nous coûtent de l'argent"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Pricing decision",
+          "lines": [
+            {
+              "speaker": "Sales manager",
+              "text": "A client offers 900 francs per unit. Our full cost is 1,000. Should we refuse?"
+            }
+          ],
+          "options": [
+            "Not necessarily. With marginal costing, our variable cost is 700, so this order still adds to our profit if we have spare capacity.",
+            "Yes, always refuse below full cost.",
+            "Accept any price."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "La méthode des coûts variables montre qu'une commande ponctuelle au-dessus du coût variable peut être rentable si l'usine a de la capacité libre."
+        }
+      ]
+    },
+    {
+      "title_en": "Production & waste",
+      "terms": [
+        {
+          "term": "bill of materials",
+          "pos": "noun",
+          "translation_fr": "nomenclature (liste des composants)",
+          "definition_en": "The list of all the parts and materials needed to make a product.",
+          "explanation_fr": "Très courant. Le « bill of materials » (BOM) détaille chaque composant et sa quantité.",
+          "example_en": "The bill of materials lists 40 parts for this bicycle.",
+          "example_fr": "La nomenclature liste 40 pièces pour ce vélo."
+        },
+        {
+          "term": "direct labour",
+          "pos": "noun",
+          "translation_fr": "main-d'œuvre directe",
+          "definition_en": "The work of employees who make the product.",
+          "explanation_fr": "Très courant. La « direct labour » se rattache directement au produit (ouvriers de production).",
+          "example_en": "Direct labour is 25 percent of the product cost.",
+          "example_fr": "La main-d'œuvre directe représente 25 pour cent du coût du produit.",
+          "accept": ["direct labor"]
+        },
+        {
+          "term": "production run",
+          "pos": "noun",
+          "translation_fr": "série de production",
+          "definition_en": "One continuous period of making the same product.",
+          "explanation_fr": "Très courant. Une « production run » longue réduit le coût unitaire (moins de réglages).",
+          "example_en": "The next production run starts on Monday.",
+          "example_fr": "La prochaine série de production commence lundi."
+        },
+        {
+          "term": "scrap",
+          "pos": "noun",
+          "translation_fr": "rebut (déchets de production)",
+          "definition_en": "Leftover or rejected material that cannot be used.",
+          "explanation_fr": "Très courant. Le « scrap » est la matière perdue ou rejetée, parfois revendue.",
+          "example_en": "We sell the metal scrap to a recycler.",
+          "example_fr": "Nous vendons les rebuts de métal à un recycleur."
+        },
+        {
+          "term": "wastage",
+          "pos": "noun",
+          "translation_fr": "gaspillage (perte de matière)",
+          "definition_en": "The amount of material lost during production or storage.",
+          "explanation_fr": "Très courant. La « wastage » mesure la matière perdue : à suivre pour réduire les coûts.",
+          "example_en": "Wastage of fabric fell after the training.",
+          "example_fr": "Le gaspillage de tissu a baissé après la formation."
+        },
+        {
+          "term": "idle time",
+          "pos": "noun",
+          "translation_fr": "temps improductif",
+          "definition_en": "Paid time when workers or machines cannot work.",
+          "explanation_fr": "Plus rare, mais utile. L'« idle time » (panne, attente de matière) coûte sans produire.",
+          "example_en": "The power cut caused four hours of idle time.",
+          "example_fr": "La coupure d'électricité a causé quatre heures de temps improductif."
+        },
+        {
+          "term": "batch",
+          "pos": "noun",
+          "translation_fr": "lot",
+          "definition_en": "A group of products made together.",
+          "explanation_fr": "Très courant. Un « batch » est un lot fabriqué ensemble, avec un même numéro de suivi.",
+          "example_en": "This batch of juice must be checked.",
+          "example_fr": "Ce lot de jus doit être contrôlé."
+        },
+        {
+          "term": "spoilage",
+          "pos": "noun",
+          "translation_fr": "produits gâchés (défectueux)",
+          "definition_en": "Products that are damaged or ruined during production.",
+          "explanation_fr": "Plus rare, mais utile. Le « spoilage » désigne des produits abîmés pendant la fabrication. Une partie est jugée « normale ».",
+          "example_en": "Normal spoilage is included in the product cost.",
+          "example_fr": "Les produits gâchés « normaux » sont inclus dans le coût du produit."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "The machine stopped for two hours",
+          "fr": "La machine s'est arrêtée pendant deux heures"
+        },
+        {
+          "en": "Reduce waste to cut costs",
+          "fr": "Réduis le gaspillage pour baisser les coûts"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Cost review",
+          "lines": [
+            {
+              "speaker": "Plant manager",
+              "text": "Our cost per unit increased this month. Why?"
+            }
+          ],
+          "options": [
+            "There were eight hours of idle time because of power cuts, and more wastage on the new line.",
+            "Costs increase by magic.",
+            "The accountant made it up."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "Citer les causes précises (temps improductif, gaspillage) transforme un chiffre en plan d'action."
+        }
+      ]
+    }
+  ]
+}

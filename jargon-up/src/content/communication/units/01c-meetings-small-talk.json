@@ -1,0 +1,323 @@
+{
+  "level": "A2",
+  "title_en": "Meetings & small talk",
+  "title_fr": "Réunions et échanges informels",
+  "lessons": [
+    {
+      "title_en": "Taking part in a meeting",
+      "terms": [
+        {
+          "term": "meeting room",
+          "pos": "noun",
+          "translation_fr": "salle de réunion",
+          "definition_en": "A room used for meetings.",
+          "explanation_fr": "Très courant. La « meeting room » se réserve souvent à l'avance dans l'agenda partagé.",
+          "example_en": "I booked the meeting room for ten o'clock.",
+          "example_fr": "J'ai réservé la salle de réunion pour dix heures."
+        },
+        {
+          "term": "attendee",
+          "pos": "noun",
+          "translation_fr": "participant",
+          "definition_en": "A person who takes part in a meeting or an event.",
+          "explanation_fr": "Très courant. Un « attendee » assiste à la réunion. « Attendees » = les participants.",
+          "example_en": "Each attendee received the slides.",
+          "example_fr": "Chaque participant a reçu la présentation."
+        },
+        {
+          "term": "chairperson",
+          "pos": "noun",
+          "translation_fr": "président de séance (animateur)",
+          "definition_en": "The person who leads a meeting.",
+          "explanation_fr": "Très courant. Le « chairperson » (ou « chair ») mène la réunion et donne la parole.",
+          "example_en": "The chairperson opened the meeting at nine.",
+          "example_fr": "Le président de séance a ouvert la réunion à neuf heures."
+        },
+        {
+          "term": "take notes",
+          "pos": "verb",
+          "translation_fr": "prendre des notes",
+          "definition_en": "To write down the important points of a meeting.",
+          "explanation_fr": "Très courant. « Take notes » = prendre des notes. « Who is taking notes? » = qui prend les notes ?",
+          "example_en": "Can you take notes today?",
+          "example_fr": "Peux-tu prendre les notes aujourd'hui ?"
+        },
+        {
+          "term": "action item",
+          "pos": "noun",
+          "translation_fr": "action à mener",
+          "definition_en": "A task decided in a meeting, with a person responsible.",
+          "explanation_fr": "Très courant. Un « action item » : qui fait quoi, pour quand. Le vrai résultat d'une réunion.",
+          "example_en": "Each action item has an owner and a deadline.",
+          "example_fr": "Chaque action à mener a un responsable et une échéance."
+        },
+        {
+          "term": "on the same page",
+          "pos": "phrase",
+          "translation_fr": "sur la même longueur d'onde",
+          "definition_en": "In agreement and sharing the same understanding.",
+          "explanation_fr": "Plus rare, mais utile. « Let's make sure we are on the same page » = vérifions que nous sommes d'accord.",
+          "example_en": "Before we start, let's make sure we are on the same page.",
+          "example_fr": "Avant de commencer, vérifions que nous sommes d'accord."
+        },
+        {
+          "term": "catch up",
+          "pos": "verb",
+          "translation_fr": "faire le point (rattraper)",
+          "definition_en": "To talk to someone to get the latest news; or to do work you missed.",
+          "explanation_fr": "Très courant. « Let's catch up » = faisons le point. « Catch up on emails » = rattraper ses e-mails.",
+          "example_en": "Let's catch up after lunch.",
+          "example_fr": "Faisons le point après le déjeuner."
+        },
+        {
+          "term": "wrap up",
+          "pos": "verb",
+          "translation_fr": "conclure",
+          "definition_en": "To finish a meeting or a task.",
+          "explanation_fr": "Très courant. « Let's wrap up » = concluons. Utile pour terminer une réunion à l'heure.",
+          "example_en": "Let's wrap up, we have five minutes left.",
+          "example_fr": "Concluons, il nous reste cinq minutes."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Who is taking notes today",
+          "fr": "Qui prend les notes aujourd'hui"
+        },
+        {
+          "en": "Let's start with the first point",
+          "fr": "Commençons par le premier point"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "End of a meeting",
+          "lines": [
+            {
+              "speaker": "Chairperson",
+              "text": "We are almost out of time."
+            }
+          ],
+          "options": [
+            "Let's wrap up. Can we go through the action items and who is responsible for each one?",
+            "Let's start a new topic.",
+            "Let's leave without deciding."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "« Let's go through the action items » = « Passons en revue les actions à mener ». Une réunion utile se termine par des responsabilités claires."
+        }
+      ]
+    },
+    {
+      "title_en": "Small talk",
+      "terms": [
+        {
+          "term": "small talk",
+          "pos": "noun",
+          "translation_fr": "conversation légère (bavardage)",
+          "definition_en": "Light, friendly conversation about simple topics.",
+          "explanation_fr": "Très courant. Le « small talk » (météo, week-end, trajet) crée du lien avant de parler affaires.",
+          "example_en": "A little small talk helps to start a meeting.",
+          "example_fr": "Un peu de conversation légère aide à démarrer une réunion."
+        },
+        {
+          "term": "icebreaker",
+          "pos": "noun",
+          "translation_fr": "brise-glace",
+          "definition_en": "A game or a question that helps people relax and get to know each other.",
+          "explanation_fr": "Très courant. Un « icebreaker » détend l'atmosphère en début de réunion ou d'atelier.",
+          "example_en": "We started the workshop with a fun icebreaker.",
+          "example_fr": "Nous avons commencé l'atelier par un brise-glace amusant."
+        },
+        {
+          "term": "introduce",
+          "pos": "verb",
+          "translation_fr": "présenter",
+          "definition_en": "To tell someone the name of another person, or your own.",
+          "explanation_fr": "Très courant. « Let me introduce myself » = permettez-moi de me présenter.",
+          "example_en": "Let me introduce my colleague Ama.",
+          "example_fr": "Permettez-moi de vous présenter ma collègue Ama."
+        },
+        {
+          "term": "nice to meet you",
+          "pos": "phrase",
+          "translation_fr": "enchanté (ravi de vous rencontrer)",
+          "definition_en": "A polite phrase when you meet someone for the first time.",
+          "explanation_fr": "Très courant. « Nice to meet you » = enchanté. On répond « Nice to meet you too ».",
+          "example_en": "Nice to meet you, I am Kofi from the sales team.",
+          "example_fr": "Enchanté, je suis Kofi de l'équipe commerciale."
+        },
+        {
+          "term": "by the way",
+          "pos": "phrase",
+          "translation_fr": "au fait",
+          "definition_en": "A phrase to add something or change the topic.",
+          "explanation_fr": "Très courant. « By the way » (BTW) introduit une information en passant.",
+          "example_en": "By the way, the meeting is moved to Friday.",
+          "example_fr": "Au fait, la réunion est déplacée à vendredi."
+        },
+        {
+          "term": "chit-chat",
+          "pos": "noun",
+          "translation_fr": "papotage",
+          "definition_en": "Informal talk about unimportant things.",
+          "explanation_fr": "Plus rare, mais utile. Le « chit-chat » est un bavardage sans enjeu, plus familier que « small talk ».",
+          "example_en": "After some chit-chat, we started the presentation.",
+          "example_fr": "Après un peu de papotage, nous avons commencé la présentation."
+        },
+        {
+          "term": "colleague",
+          "pos": "noun",
+          "translation_fr": "collègue",
+          "definition_en": "A person you work with.",
+          "explanation_fr": "Très courant. Le « colleague » est un collègue de travail.",
+          "example_en": "My colleague will send you the document.",
+          "example_fr": "Mon collègue va t'envoyer le document."
+        },
+        {
+          "term": "elevator pitch",
+          "pos": "noun",
+          "translation_fr": "présentation éclair (pitch d'ascenseur)",
+          "definition_en": "A very short presentation of yourself or a project, about 30 seconds.",
+          "explanation_fr": "Plus rare, mais utile. L'« elevator pitch » se dit en 30 secondes, le temps d'un trajet en ascenseur.",
+          "example_en": "Prepare a good elevator pitch for the conference.",
+          "example_fr": "Prépare une bonne présentation éclair pour la conférence."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "How was your weekend",
+          "fr": "Comment s'est passé ton week-end"
+        },
+        {
+          "en": "It is a pleasure to meet you",
+          "fr": "C'est un plaisir de vous rencontrer"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Before the meeting starts",
+          "lines": [
+            {
+              "speaker": "Visitor",
+              "text": "Hello, I'm Sarah from the bank. I'm a bit early."
+            }
+          ],
+          "options": [
+            "Nice to meet you, Sarah. No problem. Did you find the office easily?",
+            "Sit down and wait.",
+            "Why are you early?"
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "Une formule d'accueil et une question simple : le small talk met le visiteur à l'aise."
+        }
+      ]
+    },
+    {
+      "title_en": "Polite requests",
+      "terms": [
+        {
+          "term": "request",
+          "pos": "noun",
+          "translation_fr": "demande",
+          "definition_en": "The act of asking for something politely or formally.",
+          "explanation_fr": "Très courant. Une « request » est une demande. « On request » = sur demande.",
+          "example_en": "I have a small request about the report.",
+          "example_fr": "J'ai une petite demande à propos du rapport."
+        },
+        {
+          "term": "favour",
+          "pos": "noun",
+          "translation_fr": "service (faveur)",
+          "definition_en": "Something kind you do to help someone.",
+          "explanation_fr": "Très courant. « Can I ask you a favour? » = puis-je te demander un service ? (US : favor).",
+          "example_en": "Can I ask you a favour?",
+          "example_fr": "Puis-je te demander un service ?",
+          "accept": ["favor"]
+        },
+        {
+          "term": "would you mind",
+          "pos": "phrase",
+          "translation_fr": "cela vous dérangerait-il de",
+          "definition_en": "A very polite way to ask someone to do something.",
+          "explanation_fr": "Très courant. « Would you mind + verbe en -ing » : très poli. Réponse positive : « Not at all » (pas du tout).",
+          "example_en": "Would you mind sending me the file again?",
+          "example_fr": "Cela vous dérangerait-il de me renvoyer le fichier ?"
+        },
+        {
+          "term": "ASAP",
+          "pos": "adverb",
+          "translation_fr": "dès que possible",
+          "definition_en": "As soon as possible.",
+          "explanation_fr": "Très courant. « ASAP » est pratique mais peut sembler pressant : préfère une date précise quand c'est possible.",
+          "example_en": "Please call the client ASAP.",
+          "example_fr": "Appelle le client dès que possible, s'il te plaît."
+        },
+        {
+          "term": "let me know",
+          "pos": "phrase",
+          "translation_fr": "tiens-moi au courant (dis-moi)",
+          "definition_en": "A phrase asking someone to tell you something.",
+          "explanation_fr": "Très courant. « Let me know » termine beaucoup d'e-mails : « Let me know if you have questions ».",
+          "example_en": "Let me know if you need help.",
+          "example_fr": "Dis-moi si tu as besoin d'aide."
+        },
+        {
+          "term": "kindly",
+          "pos": "adverb",
+          "translation_fr": "veuillez (aimablement)",
+          "definition_en": "A formal word meaning please.",
+          "explanation_fr": "Plus rare, mais utile. « Kindly » est très utilisé en Afrique et en Inde dans les e-mails formels ; ailleurs, il peut sembler sec.",
+          "example_en": "Kindly find the invoice attached.",
+          "example_fr": "Veuillez trouver la facture ci-jointe."
+        },
+        {
+          "term": "appreciate",
+          "pos": "verb",
+          "translation_fr": "apprécier (être reconnaissant de)",
+          "definition_en": "To be grateful for something.",
+          "explanation_fr": "Très courant. « I appreciate your help » = je te suis reconnaissant pour ton aide.",
+          "example_en": "I really appreciate your quick answer.",
+          "example_fr": "J'apprécie vraiment ta réponse rapide."
+        },
+        {
+          "term": "at your earliest convenience",
+          "pos": "phrase",
+          "translation_fr": "dès que vous le pourrez",
+          "definition_en": "As soon as it is possible for you; a formal phrase.",
+          "explanation_fr": "Plus rare, mais utile. « At your earliest convenience » est la version formelle et polie de « ASAP ».",
+          "example_en": "Please reply at your earliest convenience.",
+          "example_fr": "Merci de répondre dès que vous le pourrez."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Thank you for your help",
+          "fr": "Merci pour ton aide"
+        },
+        {
+          "en": "Could you send it by Friday",
+          "fr": "Pourrais-tu l'envoyer d'ici vendredi"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Asking a busy manager",
+          "lines": [
+            {
+              "speaker": "You need a signature from your manager, who is very busy",
+              "text": "You need a signature from your manager, who is very busy."
+            }
+          ],
+          "options": [
+            "Would you mind signing this form when you have a moment? I need it by tomorrow.",
+            "Sign this now.",
+            "You never sign anything on time."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "« Would you mind signing… » = « Cela vous dérangerait-il de signer… ». Poli, précis, avec une échéance."
+        }
+      ]
+    }
+  ]
+}

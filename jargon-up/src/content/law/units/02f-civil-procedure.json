@@ -1,0 +1,324 @@
+{
+  "level": "B1",
+  "title_en": "Courts & civil procedure",
+  "title_fr": "Procédure civile",
+  "lessons": [
+    {
+      "title_en": "Starting a case",
+      "terms": [
+        {
+          "term": "statement of claim",
+          "pos": "noun",
+          "translation_fr": "assignation (acte introductif d'instance)",
+          "definition_en": "The document that starts a civil case and explains the claim.",
+          "explanation_fr": "Plus rare, mais utile. Le « statement of claim » expose les faits et les demandes du demandeur.",
+          "example_en": "The lawyer drafted the statement of claim.",
+          "example_fr": "L'avocat a rédigé l'acte introductif d'instance."
+        },
+        {
+          "term": "writ",
+          "pos": "noun",
+          "translation_fr": "assignation (exploit)",
+          "definition_en": "A formal written court order or summons.",
+          "explanation_fr": "Plus rare, mais utile. Le « writ » est délivré pour ouvrir une procédure ou ordonner un acte.",
+          "example_en": "The bailiff delivered the writ.",
+          "example_fr": "L'huissier a remis l'assignation."
+        },
+        {
+          "term": "filing",
+          "pos": "noun",
+          "translation_fr": "dépôt (au greffe)",
+          "definition_en": "Submitting a document officially to the court.",
+          "explanation_fr": "Très courant. Le « filing » doit respecter les délais, sinon la demande est irrecevable.",
+          "example_en": "The filing deadline is Friday.",
+          "example_fr": "La date limite de dépôt est vendredi."
+        },
+        {
+          "term": "court fees",
+          "pos": "noun",
+          "translation_fr": "frais de justice (droits de greffe)",
+          "definition_en": "Money paid to the court to start or continue a case.",
+          "explanation_fr": "Très courant. Les « court fees » peuvent être pris en charge par l'aide juridictionnelle.",
+          "example_en": "You must pay court fees when filing.",
+          "example_fr": "Il faut payer des frais de justice lors du dépôt."
+        },
+        {
+          "term": "court registrar",
+          "pos": "noun",
+          "translation_fr": "greffier",
+          "definition_en": "The court official who keeps records and manages files.",
+          "explanation_fr": "Plus rare, mais utile. Le « court registrar » enregistre les actes et tient le dossier de l'affaire.",
+          "example_en": "Ask the court registrar for a copy of the decision.",
+          "example_fr": "Demande au greffier une copie de la décision.",
+          "accept": ["court clerk"]
+        },
+        {
+          "term": "case file",
+          "pos": "noun",
+          "translation_fr": "dossier (de l'affaire)",
+          "definition_en": "All the documents about a court case.",
+          "explanation_fr": "Très courant. Le « case file » réunit pièces, conclusions et décisions.",
+          "example_en": "The judge read the case file before the hearing.",
+          "example_fr": "Le juge a lu le dossier avant l'audience."
+        },
+        {
+          "term": "statement of defence",
+          "pos": "noun",
+          "translation_fr": "conclusions en défense",
+          "definition_en": "The defendant's written answer to a claim.",
+          "explanation_fr": "Plus rare, mais utile. Le « statement of defence » répond point par point aux demandes adverses.",
+          "example_en": "The defendant filed a statement of defence.",
+          "example_fr": "Le défendeur a déposé ses conclusions en défense.",
+          "accept": ["statement of defense"]
+        },
+        {
+          "term": "service of process",
+          "pos": "noun",
+          "translation_fr": "signification (notification d'un acte)",
+          "definition_en": "Officially delivering court documents to the other party.",
+          "explanation_fr": "Plus rare, mais utile. La « service of process » garantit que l'adversaire est informé de la procédure.",
+          "example_en": "Service of process was done by a bailiff.",
+          "example_fr": "La signification a été faite par un huissier."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "The case starts with a written claim",
+          "fr": "L'affaire commence par une demande écrite"
+        },
+        {
+          "en": "Check the deadline carefully",
+          "fr": "Vérifie bien le délai"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Late filing",
+          "lines": [
+            {
+              "speaker": "Client",
+              "text": "The deadline is tomorrow, but I'll send the documents next week."
+            }
+          ],
+          "options": [
+            "If we miss the filing deadline, the court may reject the case. Let's file what we have today and add documents later if allowed.",
+            "Deadlines don't matter.",
+            "Bribe the registrar."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "Respecter les délais de procédure est essentiel : un dépôt tardif peut tout faire perdre."
+        }
+      ]
+    },
+    {
+      "title_en": "In court",
+      "terms": [
+        {
+          "term": "counsel",
+          "pos": "noun",
+          "translation_fr": "avocat (conseil)",
+          "definition_en": "A lawyer who represents someone in court.",
+          "explanation_fr": "Très courant. « Counsel » (sans article) désigne l'avocat à l'audience : « counsel for the defence ».",
+          "example_en": "Counsel for the plaintiff spoke first.",
+          "example_fr": "L'avocat du demandeur a pris la parole en premier."
+        },
+        {
+          "term": "motion",
+          "pos": "noun",
+          "translation_fr": "requête",
+          "definition_en": "A formal request asking the judge to make a decision.",
+          "explanation_fr": "Très courant. La « motion » demande au juge une mesure précise (report, rejet…).",
+          "example_en": "The lawyer filed a motion to dismiss.",
+          "example_fr": "L'avocat a déposé une requête en irrecevabilité."
+        },
+        {
+          "term": "objection",
+          "pos": "noun",
+          "translation_fr": "objection",
+          "definition_en": "A formal protest during a hearing.",
+          "explanation_fr": "Très courant. « Objection! » : l'avocat conteste une question ou une preuve.",
+          "example_en": "The judge overruled the objection.",
+          "example_fr": "Le juge a rejeté l'objection."
+        },
+        {
+          "term": "adjournment",
+          "pos": "noun",
+          "translation_fr": "renvoi (ajournement)",
+          "definition_en": "Postponing a hearing to a later date.",
+          "explanation_fr": "Plus rare, mais utile. L'« adjournment » est fréquent quand une partie n'est pas prête.",
+          "example_en": "The lawyer asked for an adjournment.",
+          "example_fr": "L'avocat a demandé un renvoi."
+        },
+        {
+          "term": "injunction",
+          "pos": "noun",
+          "translation_fr": "injonction (ordonnance)",
+          "definition_en": "A court order to do or stop doing something.",
+          "explanation_fr": "Plus rare, mais utile. L'« injunction » peut être obtenue en urgence (référé).",
+          "example_en": "The court issued an injunction to stop the demolition.",
+          "example_fr": "Le tribunal a ordonné l'arrêt de la démolition."
+        },
+        {
+          "term": "default judgment",
+          "pos": "noun",
+          "translation_fr": "jugement par défaut",
+          "definition_en": "A judgment given when one party does not appear or respond.",
+          "explanation_fr": "Plus rare, mais utile. Le « default judgment » : absent, on perd souvent sans avoir été entendu.",
+          "example_en": "He lost by default judgment because he ignored the summons.",
+          "example_fr": "Il a perdu par un jugement par défaut car il a ignoré la convocation."
+        },
+        {
+          "term": "closing argument",
+          "pos": "noun",
+          "translation_fr": "plaidoirie finale",
+          "definition_en": "The final speech of a lawyer before the judgment.",
+          "explanation_fr": "Très courant. Le « closing argument » résume les faits et les arguments.",
+          "example_en": "Her closing argument convinced the court.",
+          "example_fr": "Sa plaidoirie finale a convaincu le tribunal."
+        },
+        {
+          "term": "in camera",
+          "pos": "adverb",
+          "translation_fr": "à huis clos",
+          "definition_en": "In private, without the public.",
+          "explanation_fr": "Plus rare, mais utile. « In camera » : audience sans public, par exemple pour protéger un mineur.",
+          "example_en": "The case involving the child was heard in camera.",
+          "example_fr": "L'affaire concernant l'enfant a été jugée à huis clos."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "The hearing was postponed",
+          "fr": "L'audience a été renvoyée"
+        },
+        {
+          "en": "Never ignore a court summons",
+          "fr": "N'ignore jamais une convocation du tribunal"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Ignoring court",
+          "lines": [
+            {
+              "speaker": "Neighbour",
+              "text": "I got a court paper, but I won't go. They can't do anything."
+            }
+          ],
+          "options": [
+            "If you don't appear, the court can give a default judgment against you. Go, or send a lawyer.",
+            "Tear it up.",
+            "Go and argue with the bailiff."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "Ne pas comparaître expose à une condamnation par défaut."
+        }
+      ]
+    },
+    {
+      "title_en": "After the judgment",
+      "terms": [
+        {
+          "term": "seizure",
+          "pos": "noun",
+          "translation_fr": "saisie",
+          "definition_en": "Taking property by court order to pay a debt.",
+          "explanation_fr": "Très courant. La « seizure » est exécutée par un huissier sur décision de justice.",
+          "example_en": "The bailiff carried out a seizure of the furniture.",
+          "example_fr": "L'huissier a procédé à la saisie des meubles."
+        },
+        {
+          "term": "garnishment",
+          "pos": "noun",
+          "translation_fr": "saisie sur salaire (saisie-attribution)",
+          "definition_en": "Taking money directly from a debtor's salary or bank account.",
+          "explanation_fr": "Plus rare, mais utile. La « garnishment » prélève à la source sur le salaire ou le compte du débiteur.",
+          "example_en": "Garnishment of his salary began in March.",
+          "example_fr": "La saisie sur son salaire a commencé en mars."
+        },
+        {
+          "term": "legal costs",
+          "pos": "noun",
+          "translation_fr": "dépens (frais de procédure)",
+          "definition_en": "The costs of a court case, often paid by the losing side.",
+          "explanation_fr": "Très courant. Les « legal costs » sont souvent mis à la charge de la partie perdante.",
+          "example_en": "The losing party must pay the legal costs.",
+          "example_fr": "La partie perdante doit payer les dépens."
+        },
+        {
+          "term": "writ of execution",
+          "pos": "noun",
+          "translation_fr": "formule exécutoire (titre exécutoire)",
+          "definition_en": "A court document that allows a judgment to be enforced.",
+          "explanation_fr": "Plus rare, mais utile. Le « writ of execution » permet à l'huissier de forcer l'exécution.",
+          "example_en": "With a writ of execution, the bailiff can act.",
+          "example_fr": "Avec un titre exécutoire, l'huissier peut agir."
+        },
+        {
+          "term": "final judgment",
+          "pos": "noun",
+          "translation_fr": "jugement définitif",
+          "definition_en": "A judgment that can no longer be appealed.",
+          "explanation_fr": "Très courant. Le « final judgment » met fin au litige.",
+          "example_en": "The final judgment came after three years.",
+          "example_fr": "Le jugement définitif est intervenu après trois ans."
+        },
+        {
+          "term": "res judicata",
+          "pos": "noun",
+          "translation_fr": "autorité de la chose jugée",
+          "definition_en": "The rule that a case already decided cannot be brought again.",
+          "explanation_fr": "Plus rare, mais utile. « Res judicata » : on ne rejuge pas la même affaire entre les mêmes parties.",
+          "example_en": "The claim was rejected under res judicata.",
+          "example_fr": "La demande a été rejetée en vertu de l'autorité de la chose jugée."
+        },
+        {
+          "term": "stay of execution",
+          "pos": "noun",
+          "translation_fr": "sursis à exécution",
+          "definition_en": "A court order that temporarily stops a judgment from being enforced.",
+          "explanation_fr": "Plus rare, mais utile. Le « stay of execution » suspend l'exécution, par exemple pendant un recours.",
+          "example_en": "The court granted a stay of execution.",
+          "example_fr": "Le tribunal a accordé un sursis à exécution."
+        },
+        {
+          "term": "court of cassation",
+          "pos": "noun",
+          "translation_fr": "Cour de cassation (Cour suprême)",
+          "definition_en": "The highest court that checks whether the law was applied correctly.",
+          "explanation_fr": "Plus rare, mais utile. La « court of cassation » ne rejuge pas les faits : elle contrôle l'application du droit.",
+          "example_en": "The case went to the court of cassation.",
+          "example_fr": "L'affaire est allée devant la Cour de cassation."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Winning is not the same as getting paid",
+          "fr": "Gagner n'est pas la même chose qu'être payé"
+        },
+        {
+          "en": "The bailiff enforces the decision",
+          "fr": "L'huissier exécute la décision"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Unpaid judgment",
+          "lines": [
+            {
+              "speaker": "Client",
+              "text": "I won the case, but my debtor still refuses to pay."
+            }
+          ],
+          "options": [
+            "With the writ of execution, a bailiff can organise a seizure or a garnishment of his salary.",
+            "Go and take his car yourself.",
+            "Forget it, judgments mean nothing."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "Le titre exécutoire permet l'exécution forcée par un huissier, jamais la justice privée."
+        }
+      ]
+    }
+  ]
+}

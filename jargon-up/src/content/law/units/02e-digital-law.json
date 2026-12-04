@@ -1,0 +1,324 @@
+{
+  "level": "B1",
+  "title_en": "Digital law & data",
+  "title_fr": "Droit du numérique et des données",
+  "lessons": [
+    {
+      "title_en": "Personal data",
+      "terms": [
+        {
+          "term": "personal data",
+          "pos": "noun",
+          "translation_fr": "données personnelles",
+          "definition_en": "Any information that identifies a person.",
+          "explanation_fr": "Très courant. Les « personal data » : nom, téléphone, photo, localisation, numéro de compte…",
+          "example_en": "Your phone number is personal data.",
+          "example_fr": "Ton numéro de téléphone est une donnée personnelle."
+        },
+        {
+          "term": "data subject",
+          "pos": "noun",
+          "translation_fr": "personne concernée",
+          "definition_en": "The person whose personal data is collected or used.",
+          "explanation_fr": "Plus rare, mais utile. Le « data subject » a des droits : accès, rectification, opposition, effacement.",
+          "example_en": "The data subject can ask to see their data.",
+          "example_fr": "La personne concernée peut demander à voir ses données."
+        },
+        {
+          "term": "data controller",
+          "pos": "noun",
+          "translation_fr": "responsable du traitement",
+          "definition_en": "The organisation that decides why and how personal data is used.",
+          "explanation_fr": "Plus rare, mais utile. Le « data controller » est responsable du respect de la loi sur les données.",
+          "example_en": "The bank is the data controller for customer files.",
+          "example_fr": "La banque est responsable du traitement des fichiers clients."
+        },
+        {
+          "term": "data processor",
+          "pos": "noun",
+          "translation_fr": "sous-traitant (de données)",
+          "definition_en": "A company that handles data on behalf of the controller.",
+          "explanation_fr": "Plus rare, mais utile. Le « data processor » (ex. hébergeur) agit sur instruction du responsable du traitement.",
+          "example_en": "The cloud provider acts as a data processor.",
+          "example_fr": "Le fournisseur cloud agit comme sous-traitant."
+        },
+        {
+          "term": "data breach",
+          "pos": "noun",
+          "translation_fr": "violation de données (fuite)",
+          "definition_en": "When personal data is lost, stolen or exposed.",
+          "explanation_fr": "Très courant. La « data breach » doit souvent être notifiée à l'autorité et aux personnes concernées.",
+          "example_en": "The company reported a data breach.",
+          "example_fr": "L'entreprise a signalé une fuite de données."
+        },
+        {
+          "term": "privacy policy",
+          "pos": "noun",
+          "translation_fr": "politique de confidentialité",
+          "definition_en": "A document explaining how a website or app uses personal data.",
+          "explanation_fr": "Très courant. La « privacy policy » doit être claire et accessible.",
+          "example_en": "Read the privacy policy before signing up.",
+          "example_fr": "Lis la politique de confidentialité avant de t'inscrire."
+        },
+        {
+          "term": "cookie",
+          "pos": "noun",
+          "translation_fr": "cookie (témoin de connexion)",
+          "definition_en": "A small file a website stores on your device.",
+          "explanation_fr": "Très courant. Le « cookie » non essentiel (publicité) nécessite ton accord.",
+          "example_en": "This website uses a cookie to remember your language.",
+          "example_fr": "Ce site utilise un cookie pour retenir ta langue."
+        },
+        {
+          "term": "right to be forgotten",
+          "pos": "noun",
+          "translation_fr": "droit à l'oubli",
+          "definition_en": "The right to ask for personal data to be deleted.",
+          "explanation_fr": "Plus rare, mais utile. Le « right to be forgotten » permet de faire effacer certaines informations en ligne.",
+          "example_en": "She used her right to be forgotten to remove old articles.",
+          "example_fr": "Elle a exercé son droit à l'oubli pour faire retirer d'anciens articles."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Your data belongs to you",
+          "fr": "Tes données t'appartiennent"
+        },
+        {
+          "en": "We never sell customer data",
+          "fr": "Nous ne vendons jamais les données des clients"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Data request",
+          "lines": [
+            {
+              "speaker": "Customer",
+              "text": "I want to know what data your app has about me."
+            }
+          ],
+          "options": [
+            "Of course. As the data subject, you have a right of access. We'll send you a copy within 30 days.",
+            "That's secret.",
+            "Pay to see it."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "Le droit d'accès est un droit fondamental de la personne concernée."
+        }
+      ]
+    },
+    {
+      "title_en": "Online rules",
+      "terms": [
+        {
+          "term": "terms of service",
+          "pos": "noun",
+          "translation_fr": "conditions d'utilisation",
+          "definition_en": "The rules users must accept to use a website or app.",
+          "explanation_fr": "Très courant. Les « terms of service » forment un contrat entre l'utilisateur et la plateforme.",
+          "example_en": "By signing up, you accept the terms of service.",
+          "example_fr": "En t'inscrivant, tu acceptes les conditions d'utilisation."
+        },
+        {
+          "term": "electronic signature",
+          "pos": "noun",
+          "translation_fr": "signature électronique",
+          "definition_en": "A digital way to sign a document with legal value.",
+          "explanation_fr": "Très courant. L'« electronic signature » a la même valeur qu'une signature manuscrite sous certaines conditions.",
+          "example_en": "The contract was signed with an electronic signature.",
+          "example_fr": "Le contrat a été signé avec une signature électronique.",
+          "accept": ["e-signature"]
+        },
+        {
+          "term": "opt-in",
+          "pos": "noun",
+          "translation_fr": "consentement préalable (opt-in)",
+          "definition_en": "When a person actively agrees to something, such as receiving emails.",
+          "explanation_fr": "Très courant. L'« opt-in » : la case doit être cochée par l'utilisateur, pas pré-cochée.",
+          "example_en": "Marketing emails require an opt-in.",
+          "example_fr": "Les e-mails publicitaires exigent un consentement préalable."
+        },
+        {
+          "term": "opt-out",
+          "pos": "noun",
+          "translation_fr": "désinscription (opt-out)",
+          "definition_en": "When a person chooses to stop receiving something.",
+          "explanation_fr": "Très courant. L'« opt-out » doit être simple : un lien de désinscription dans chaque message.",
+          "example_en": "Every newsletter must include an opt-out link.",
+          "example_fr": "Chaque newsletter doit inclure un lien de désinscription."
+        },
+        {
+          "term": "takedown notice",
+          "pos": "noun",
+          "translation_fr": "demande de retrait (notification)",
+          "definition_en": "A request to remove illegal or infringing content online.",
+          "explanation_fr": "Plus rare, mais utile. La « takedown notice » oblige l'hébergeur à agir rapidement sur un contenu illicite.",
+          "example_en": "The musician sent a takedown notice to the platform.",
+          "example_fr": "Le musicien a envoyé une demande de retrait à la plateforme."
+        },
+        {
+          "term": "fair use",
+          "pos": "noun",
+          "translation_fr": "usage loyal (exception au droit d'auteur)",
+          "definition_en": "Limited use of protected work without permission, for example for criticism or teaching.",
+          "explanation_fr": "Plus rare, mais utile. Le « fair use » (US) ou les exceptions (citation, enseignement) autorisent un usage limité.",
+          "example_en": "Quoting two lines for a review is fair use.",
+          "example_fr": "Citer deux lignes pour une critique relève de l'usage loyal."
+        },
+        {
+          "term": "open licence",
+          "pos": "noun",
+          "translation_fr": "licence libre",
+          "definition_en": "A licence that lets others use, share and modify a work.",
+          "explanation_fr": "Plus rare, mais utile. L'« open licence » (Creative Commons, logiciel libre) autorise la réutilisation sous conditions.",
+          "example_en": "The photos are under an open licence.",
+          "example_fr": "Les photos sont sous licence libre.",
+          "accept": ["open license"]
+        },
+        {
+          "term": "domain name",
+          "pos": "noun",
+          "translation_fr": "nom de domaine",
+          "definition_en": "The address of a website, such as hopi.tg.",
+          "explanation_fr": "Très courant. Le « domain name » peut être protégé contre le « cybersquattage ».",
+          "example_en": "We registered our domain name.",
+          "example_fr": "Nous avons enregistré notre nom de domaine."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Read before you click accept",
+          "fr": "Lis avant de cliquer sur accepter"
+        },
+        {
+          "en": "You can unsubscribe at any time",
+          "fr": "Tu peux te désinscrire à tout moment"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Pre-ticked box",
+          "lines": [
+            {
+              "speaker": "Developer",
+              "text": "Let's pre-tick the box for marketing emails. More users will receive them."
+            }
+          ],
+          "options": [
+            "Data law usually requires a real opt-in. A pre-ticked box is not valid consent. Let users choose.",
+            "Hide the box completely.",
+            "Send emails to everyone anyway."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "Le consentement doit être un acte positif : pas de case pré-cochée."
+        }
+      ]
+    },
+    {
+      "title_en": "Cybercrime",
+      "terms": [
+        {
+          "term": "cybercrime",
+          "pos": "noun",
+          "translation_fr": "cybercriminalité",
+          "definition_en": "Crime committed using computers or the internet.",
+          "explanation_fr": "Très courant. La « cybercrime » regroupe piratage, escroqueries en ligne, usurpation d'identité…",
+          "example_en": "Cybercrime is growing in West Africa.",
+          "example_fr": "La cybercriminalité progresse en Afrique de l'Ouest."
+        },
+        {
+          "term": "hacking",
+          "pos": "noun",
+          "translation_fr": "piratage informatique",
+          "definition_en": "Getting into a computer system without permission.",
+          "explanation_fr": "Très courant. Le « hacking » non autorisé est un délit, même « pour tester ».",
+          "example_en": "Hacking into a bank system is a serious crime.",
+          "example_fr": "Pirater le système d'une banque est un délit grave."
+        },
+        {
+          "term": "identity theft",
+          "pos": "noun",
+          "translation_fr": "usurpation d'identité",
+          "definition_en": "Using someone else's personal information to commit fraud.",
+          "explanation_fr": "Très courant. L'« identity theft » : ouvrir un compte ou emprunter au nom d'une autre personne.",
+          "example_en": "Identity theft can ruin your credit history.",
+          "example_fr": "L'usurpation d'identité peut ruiner ton historique de crédit."
+        },
+        {
+          "term": "phishing",
+          "pos": "noun",
+          "translation_fr": "hameçonnage",
+          "definition_en": "Tricking people into giving passwords or codes with fake messages.",
+          "explanation_fr": "Très courant. Le « phishing » imite une banque ou un opérateur pour voler tes codes.",
+          "example_en": "Never give your PIN after a phishing message.",
+          "example_fr": "Ne donne jamais ton code PIN après un message d'hameçonnage."
+        },
+        {
+          "term": "online scam",
+          "pos": "noun",
+          "translation_fr": "arnaque en ligne",
+          "definition_en": "A dishonest trick on the internet to steal money.",
+          "explanation_fr": "Très courant. L'« online scam » : faux gains, fausses annonces, faux amoureux…",
+          "example_en": "Report any online scam to the police.",
+          "example_fr": "Signale toute arnaque en ligne à la police."
+        },
+        {
+          "term": "digital evidence",
+          "pos": "noun",
+          "translation_fr": "preuve numérique",
+          "definition_en": "Information from computers or phones used in court.",
+          "explanation_fr": "Plus rare, mais utile. La « digital evidence » (captures, journaux, messages) doit être conservée intacte.",
+          "example_en": "Screenshots can be digital evidence.",
+          "example_fr": "Les captures d'écran peuvent constituer une preuve numérique."
+        },
+        {
+          "term": "cyberbullying",
+          "pos": "noun",
+          "translation_fr": "cyberharcèlement",
+          "definition_en": "Harassing someone online.",
+          "explanation_fr": "Très courant. Le « cyberbullying » est puni par la loi dans de nombreux pays.",
+          "example_en": "The school has a policy against cyberbullying.",
+          "example_fr": "L'école a une politique contre le cyberharcèlement."
+        },
+        {
+          "term": "computer fraud",
+          "pos": "noun",
+          "translation_fr": "fraude informatique",
+          "definition_en": "Using a computer to deceive and gain money illegally.",
+          "explanation_fr": "Plus rare, mais utile. La « computer fraud » inclut la manipulation de systèmes pour détourner de l'argent.",
+          "example_en": "The cashier was charged with computer fraud.",
+          "example_fr": "Le caissier a été inculpé de fraude informatique."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Never share your code",
+          "fr": "Ne partage jamais ton code"
+        },
+        {
+          "en": "Keep the messages as evidence",
+          "fr": "Garde les messages comme preuve"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Suspicious SMS",
+          "lines": [
+            {
+              "speaker": "Aunt",
+              "text": "I got a message from \"my operator\" asking for my mobile money PIN to unlock a prize."
+            }
+          ],
+          "options": [
+            "That's phishing. Your operator never asks for your PIN. Don't answer, keep the message, and report it.",
+            "Send the PIN quickly.",
+            "Call back and give half the code."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "Ne jamais communiquer son code ; conserver la preuve et signaler l'arnaque."
+        }
+      ]
+    }
+  ]
+}

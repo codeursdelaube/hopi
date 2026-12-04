@@ -1,0 +1,322 @@
+{
+  "level": "B1",
+  "title_en": "Company law basics",
+  "title_fr": "Droit des sociétés : les bases",
+  "lessons": [
+    {
+      "title_en": "Business structures",
+      "terms": [
+        {
+          "term": "sole proprietorship",
+          "pos": "noun",
+          "translation_fr": "entreprise individuelle",
+          "definition_en": "A business owned and run by one person, with no legal separation from the owner.",
+          "explanation_fr": "Très courant. La « sole proprietorship » : simple à créer, mais le patrimoine personnel répond des dettes.",
+          "example_en": "Most small shops are a sole proprietorship.",
+          "example_fr": "La plupart des petites boutiques sont des entreprises individuelles."
+        },
+        {
+          "term": "limited liability company",
+          "pos": "noun",
+          "translation_fr": "société à responsabilité limitée (SARL)",
+          "definition_en": "A company whose owners risk only the money they invested.",
+          "explanation_fr": "Très courant. La « limited liability company » (LLC, SARL) protège le patrimoine personnel des associés.",
+          "example_en": "We set up a limited liability company.",
+          "example_fr": "Nous avons créé une SARL."
+        },
+        {
+          "term": "partnership",
+          "pos": "noun",
+          "translation_fr": "société de personnes (partenariat)",
+          "definition_en": "A business owned by two or more people who share profits and risks.",
+          "explanation_fr": "Très courant. La « partnership » repose sur la confiance entre associés, souvent responsables des dettes.",
+          "example_en": "The two lawyers formed a partnership.",
+          "example_fr": "Les deux avocats ont formé une société d'associés."
+        },
+        {
+          "term": "public limited company",
+          "pos": "noun",
+          "translation_fr": "société anonyme (SA)",
+          "definition_en": "A company whose shares can be offered to the public.",
+          "explanation_fr": "Plus rare, mais utile. La « public limited company » (plc, SA) peut être cotée en Bourse.",
+          "example_en": "The bank is a public limited company.",
+          "example_fr": "La banque est une société anonyme."
+        },
+        {
+          "term": "registered office",
+          "pos": "noun",
+          "translation_fr": "siège social",
+          "definition_en": "The official address of a company.",
+          "explanation_fr": "Très courant. Le « registered office » détermine notamment le tribunal compétent.",
+          "example_en": "The registered office is in Lomé.",
+          "example_fr": "Le siège social est à Lomé."
+        },
+        {
+          "term": "trade register",
+          "pos": "noun",
+          "translation_fr": "registre du commerce (RCCM)",
+          "definition_en": "The official list of businesses in a country.",
+          "explanation_fr": "Très courant. Le « trade register » (RCCM dans l'espace OHADA) rend l'existence d'une société publique.",
+          "example_en": "The company is listed in the trade register.",
+          "example_fr": "La société est inscrite au registre du commerce."
+        },
+        {
+          "term": "share capital",
+          "pos": "noun",
+          "translation_fr": "capital social",
+          "definition_en": "The money put into a company by its shareholders.",
+          "explanation_fr": "Très courant. Le « share capital » est l'apport des associés ; un minimum est parfois imposé.",
+          "example_en": "The share capital is one million francs.",
+          "example_fr": "Le capital social est d'un million de francs."
+        },
+        {
+          "term": "incorporation",
+          "pos": "noun",
+          "translation_fr": "constitution (immatriculation) d'une société",
+          "definition_en": "The legal process of creating a company.",
+          "explanation_fr": "Plus rare, mais utile. L'« incorporation » donne à la société sa personnalité juridique.",
+          "example_en": "Incorporation took only 48 hours at the one-stop office.",
+          "example_fr": "La constitution de la société n'a pris que 48 heures au guichet unique."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "A company is a separate legal person",
+          "fr": "Une société est une personne juridique distincte"
+        },
+        {
+          "en": "We chose a simple legal form",
+          "fr": "Nous avons choisi une forme juridique simple"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Choosing a structure",
+          "lines": [
+            {
+              "speaker": "Entrepreneur",
+              "text": "I'm starting a bakery with my cousin. Which legal form should we choose?"
+            }
+          ],
+          "options": [
+            "A limited liability company protects your personal assets, and the articles can set each partner's role. Ask a notary or a business adviser.",
+            "No form, just start.",
+            "Sole proprietorship for two people."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "La SARL limite le risque et clarifie les rôles entre associés."
+        }
+      ]
+    },
+    {
+      "title_en": "Running a company",
+      "terms": [
+        {
+          "term": "managing director",
+          "pos": "noun",
+          "translation_fr": "gérant (directeur général)",
+          "definition_en": "The person who runs a company day to day.",
+          "explanation_fr": "Très courant. Le « managing director » représente la société et la gère au quotidien.",
+          "example_en": "The managing director signed the contract.",
+          "example_fr": "Le gérant a signé le contrat."
+        },
+        {
+          "term": "general meeting",
+          "pos": "noun",
+          "translation_fr": "assemblée générale",
+          "definition_en": "A meeting of shareholders to make major decisions.",
+          "explanation_fr": "Très courant. La « general meeting » approuve les comptes et vote les grandes décisions.",
+          "example_en": "The general meeting approved the accounts.",
+          "example_fr": "L'assemblée générale a approuvé les comptes."
+        },
+        {
+          "term": "minutes",
+          "pos": "noun",
+          "translation_fr": "procès-verbal",
+          "definition_en": "The written record of what was decided at a meeting.",
+          "explanation_fr": "Très courant. Les « minutes » (toujours au pluriel en anglais) prouvent les décisions prises.",
+          "example_en": "The secretary wrote the minutes of the meeting.",
+          "example_fr": "Le secrétaire a rédigé le procès-verbal de la réunion."
+        },
+        {
+          "term": "quorum",
+          "pos": "noun",
+          "translation_fr": "quorum",
+          "definition_en": "The minimum number of members needed to make a valid decision.",
+          "explanation_fr": "Plus rare, mais utile. Sans « quorum », la décision de l'assemblée peut être annulée.",
+          "example_en": "The meeting was postponed because there was no quorum.",
+          "example_fr": "La réunion a été reportée faute de quorum."
+        },
+        {
+          "term": "resolution",
+          "pos": "noun",
+          "translation_fr": "résolution",
+          "definition_en": "A formal decision voted at a meeting.",
+          "explanation_fr": "Très courant. La « resolution » est adoptée à la majorité prévue par les statuts.",
+          "example_en": "The board passed a resolution to open a new branch.",
+          "example_fr": "Le conseil a adopté une résolution pour ouvrir une nouvelle agence."
+        },
+        {
+          "term": "statutory auditor",
+          "pos": "noun",
+          "translation_fr": "commissaire aux comptes",
+          "definition_en": "An independent auditor required by law to check a company's accounts.",
+          "explanation_fr": "Plus rare, mais utile. Le « statutory auditor » certifie que les comptes sont réguliers et sincères.",
+          "example_en": "The statutory auditor certified the accounts.",
+          "example_fr": "Le commissaire aux comptes a certifié les comptes."
+        },
+        {
+          "term": "fiduciary duty",
+          "pos": "noun",
+          "translation_fr": "devoir de loyauté (obligation fiduciaire)",
+          "definition_en": "The duty of a director to act in the company's best interest.",
+          "explanation_fr": "Plus rare, mais utile. La « fiduciary duty » interdit aux dirigeants de favoriser leurs intérêts personnels.",
+          "example_en": "Directors have a fiduciary duty to shareholders.",
+          "example_fr": "Les dirigeants ont un devoir de loyauté envers les actionnaires."
+        },
+        {
+          "term": "conflict of interest",
+          "pos": "noun",
+          "translation_fr": "conflit d'intérêts",
+          "definition_en": "A situation where personal interest could affect professional decisions.",
+          "explanation_fr": "Très courant. Le « conflict of interest » doit être déclaré ; le concerné ne vote pas.",
+          "example_en": "She declared a conflict of interest and left the room.",
+          "example_fr": "Elle a déclaré un conflit d'intérêts et a quitté la salle."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "The decision was recorded in the minutes",
+          "fr": "La décision a été consignée au procès-verbal"
+        },
+        {
+          "en": "Shareholders vote once a year",
+          "fr": "Les actionnaires votent une fois par an"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Board vote",
+          "lines": [
+            {
+              "speaker": "Director",
+              "text": "The company wants to rent my building. I'll vote for it."
+            }
+          ],
+          "options": [
+            "You have a conflict of interest. You should declare it and not take part in the vote.",
+            "Vote twice.",
+            "Keep it secret."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "Déclarer un conflit d'intérêts et s'abstenir protège la société et le dirigeant."
+        }
+      ]
+    },
+    {
+      "title_en": "When a company ends",
+      "terms": [
+        {
+          "term": "dissolution",
+          "pos": "noun",
+          "translation_fr": "dissolution",
+          "definition_en": "The legal decision to end a company.",
+          "explanation_fr": "Très courant. La « dissolution » précède la liquidation : la société cesse son activité.",
+          "example_en": "The partners voted for dissolution.",
+          "example_fr": "Les associés ont voté la dissolution."
+        },
+        {
+          "term": "liquidation",
+          "pos": "noun",
+          "translation_fr": "liquidation",
+          "definition_en": "Selling a company's assets to pay its debts before closing it.",
+          "explanation_fr": "Très courant. La « liquidation » : on vend les actifs, on paie les créanciers, on clôt la société.",
+          "example_en": "The company went into liquidation.",
+          "example_fr": "La société a été mise en liquidation."
+        },
+        {
+          "term": "liquidator",
+          "pos": "noun",
+          "translation_fr": "liquidateur",
+          "definition_en": "The person appointed to manage a liquidation.",
+          "explanation_fr": "Plus rare, mais utile. Le « liquidator » vend les biens et répartit le produit entre les créanciers.",
+          "example_en": "The court appointed a liquidator.",
+          "example_fr": "Le tribunal a nommé un liquidateur."
+        },
+        {
+          "term": "bankruptcy",
+          "pos": "noun",
+          "translation_fr": "faillite",
+          "definition_en": "The legal state of being unable to pay debts.",
+          "explanation_fr": "Très courant. La « bankruptcy » est prononcée par le tribunal de commerce.",
+          "example_en": "The airline filed for bankruptcy.",
+          "example_fr": "La compagnie aérienne s'est déclarée en faillite."
+        },
+        {
+          "term": "insolvency",
+          "pos": "noun",
+          "translation_fr": "insolvabilité (cessation des paiements)",
+          "definition_en": "Being unable to pay debts when they are due.",
+          "explanation_fr": "Plus rare, mais utile. L'« insolvency » oblige le dirigeant à saisir rapidement le tribunal.",
+          "example_en": "The company declared insolvency.",
+          "example_fr": "La société s'est déclarée en cessation des paiements."
+        },
+        {
+          "term": "creditor",
+          "pos": "noun",
+          "translation_fr": "créancier",
+          "definition_en": "A person or company that is owed money.",
+          "explanation_fr": "Très courant. Le « creditor » a le droit d'être remboursé ; certains sont prioritaires.",
+          "example_en": "The bank is the main creditor.",
+          "example_fr": "La banque est le principal créancier."
+        },
+        {
+          "term": "debtor",
+          "pos": "noun",
+          "translation_fr": "débiteur",
+          "definition_en": "A person or company that owes money.",
+          "explanation_fr": "Très courant. Le « debtor » doit de l'argent au créancier.",
+          "example_en": "The debtor asked for more time to pay.",
+          "example_fr": "Le débiteur a demandé un délai pour payer."
+        },
+        {
+          "term": "personal guarantee",
+          "pos": "noun",
+          "translation_fr": "caution personnelle",
+          "definition_en": "A promise by a person to pay a company's debt if it cannot.",
+          "explanation_fr": "Plus rare, mais utile. La « personal guarantee » annule la protection de la SARL pour le dirigeant qui l'a signée.",
+          "example_en": "He signed a personal guarantee for the bank loan.",
+          "example_fr": "Il s'est porté caution personnelle pour le prêt bancaire."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "The company can no longer pay its debts",
+          "fr": "La société ne peut plus payer ses dettes"
+        },
+        {
+          "en": "Creditors will be paid in order",
+          "fr": "Les créanciers seront payés par ordre de priorité"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Bank loan",
+          "lines": [
+            {
+              "speaker": "Banker",
+              "text": "We'll lend to your company, but you must sign a personal guarantee."
+            }
+          ],
+          "options": [
+            "I understand. Before signing, I'd like a lawyer to explain how much of my personal property could be at risk.",
+            "Sign anything, it's just paper.",
+            "Refuse to read it."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "Une caution personnelle engage le patrimoine privé : la faire relire avant de signer."
+        }
+      ]
+    }
+  ]
+}

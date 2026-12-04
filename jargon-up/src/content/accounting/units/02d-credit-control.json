@@ -1,0 +1,323 @@
+{
+  "level": "B1",
+  "title_en": "Receivables & credit control",
+  "title_fr": "Créances clients et gestion du crédit",
+  "lessons": [
+    {
+      "title_en": "Credit control",
+      "terms": [
+        {
+          "term": "credit control",
+          "pos": "noun",
+          "translation_fr": "gestion du crédit client (recouvrement)",
+          "definition_en": "Managing how much credit customers get and making sure they pay on time.",
+          "explanation_fr": "Très courant. La « credit control » décide qui peut payer à crédit et relance les retards.",
+          "example_en": "Good credit control protects our cash.",
+          "example_fr": "Une bonne gestion du crédit client protège notre trésorerie."
+        },
+        {
+          "term": "credit check",
+          "pos": "noun",
+          "translation_fr": "vérification de solvabilité",
+          "definition_en": "Checking whether a customer is able to pay before giving credit.",
+          "explanation_fr": "Très courant. Le « credit check » vérifie l'historique de paiement et la santé du client.",
+          "example_en": "Do a credit check before you accept a large order.",
+          "example_fr": "Vérifie la solvabilité avant d'accepter une grosse commande."
+        },
+        {
+          "term": "ageing report",
+          "pos": "noun",
+          "translation_fr": "balance âgée",
+          "definition_en": "A report that sorts unpaid invoices by how late they are.",
+          "explanation_fr": "Très courant. L'« ageing report » classe les créances : 0-30 jours, 31-60, 61-90, plus de 90.",
+          "example_en": "The ageing report shows many invoices over 90 days.",
+          "example_fr": "La balance âgée montre beaucoup de factures à plus de 90 jours.",
+          "accept": ["aging report"]
+        },
+        {
+          "term": "credit period",
+          "pos": "noun",
+          "translation_fr": "délai de paiement accordé",
+          "definition_en": "The number of days a customer has to pay.",
+          "explanation_fr": "Très courant. Le « credit period » : 30 jours fin de mois, 60 jours… selon le contrat.",
+          "example_en": "Our standard credit period is 30 days.",
+          "example_fr": "Notre délai de paiement standard est de 30 jours."
+        },
+        {
+          "term": "days sales outstanding",
+          "pos": "noun",
+          "translation_fr": "délai moyen de recouvrement (DSO)",
+          "definition_en": "The average number of days customers take to pay.",
+          "explanation_fr": "Plus rare, mais utile. Le « days sales outstanding » (DSO) mesure la vitesse d'encaissement : plus il est bas, mieux c'est.",
+          "example_en": "Our days sales outstanding fell from 75 to 50.",
+          "example_fr": "Notre délai moyen de recouvrement est passé de 75 à 50 jours."
+        },
+        {
+          "term": "credit hold",
+          "pos": "noun",
+          "translation_fr": "blocage du compte client",
+          "definition_en": "Stopping new orders from a customer until they pay.",
+          "explanation_fr": "Plus rare, mais utile. Le « credit hold » bloque les livraisons d'un client en retard de paiement.",
+          "example_en": "The customer is on credit hold until he pays.",
+          "example_fr": "Le compte du client est bloqué jusqu'à ce qu'il paie."
+        },
+        {
+          "term": "overdue",
+          "pos": "adjective",
+          "translation_fr": "en retard (échu impayé)",
+          "definition_en": "Not paid by the due date.",
+          "explanation_fr": "Très courant. Une facture « overdue » a dépassé sa date d'échéance.",
+          "example_en": "This invoice is 45 days overdue.",
+          "example_fr": "Cette facture a 45 jours de retard."
+        },
+        {
+          "term": "credit application",
+          "pos": "noun",
+          "translation_fr": "demande d'ouverture de compte (crédit)",
+          "definition_en": "A form a new customer fills in to ask for payment terms.",
+          "explanation_fr": "Plus rare, mais utile. La « credit application » collecte les informations du client avant de lui accorder un délai.",
+          "example_en": "Please complete the credit application.",
+          "example_fr": "Merci de remplir la demande d'ouverture de compte."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Check the customer before giving credit",
+          "fr": "Vérifie le client avant d'accorder un crédit"
+        },
+        {
+          "en": "These invoices are overdue",
+          "fr": "Ces factures sont en retard"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Big new order",
+          "lines": [
+            {
+              "speaker": "Salesperson",
+              "text": "A new client wants goods worth ten million francs, payable in 60 days."
+            }
+          ],
+          "options": [
+            "Great news. Let's do a credit check first and maybe ask for a deposit.",
+            "Ship everything today, no questions.",
+            "Refuse every new client."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "« Let's do a credit check first » = « Vérifions d'abord sa solvabilité ». Vendre sans être payé n'est pas vendre."
+        }
+      ]
+    },
+    {
+      "title_en": "Collecting money",
+      "terms": [
+        {
+          "term": "debt collection",
+          "pos": "noun",
+          "translation_fr": "recouvrement de créances",
+          "definition_en": "The process of getting customers to pay what they owe.",
+          "explanation_fr": "Très courant. La « debt collection » va de la relance aimable jusqu'à l'action en justice.",
+          "example_en": "Debt collection takes too much of our time.",
+          "example_fr": "Le recouvrement de créances nous prend trop de temps."
+        },
+        {
+          "term": "payment plan",
+          "pos": "noun",
+          "translation_fr": "échéancier de paiement",
+          "definition_en": "An agreement to pay a debt in several smaller amounts.",
+          "explanation_fr": "Très courant. Le « payment plan » étale une dette en plusieurs versements datés.",
+          "example_en": "We agreed a payment plan of four months.",
+          "example_fr": "Nous avons convenu d'un échéancier de quatre mois."
+        },
+        {
+          "term": "remittance advice",
+          "pos": "noun",
+          "translation_fr": "avis de paiement (avis de virement)",
+          "definition_en": "A note from a customer saying which invoices a payment covers.",
+          "explanation_fr": "Plus rare, mais utile. La « remittance advice » indique quelles factures le paiement règle : précieuse pour le lettrage.",
+          "example_en": "Please send a remittance advice with your transfer.",
+          "example_fr": "Merci d'envoyer un avis de paiement avec votre virement."
+        },
+        {
+          "term": "early payment discount",
+          "pos": "noun",
+          "translation_fr": "escompte pour paiement anticipé",
+          "definition_en": "A price reduction for paying before the due date.",
+          "explanation_fr": "Très courant. L'« early payment discount » (ex. 2 % si payé sous 10 jours) accélère les encaissements.",
+          "example_en": "We offer a 2 percent early payment discount.",
+          "example_fr": "Nous offrons un escompte de 2 pour cent pour paiement anticipé."
+        },
+        {
+          "term": "collection agency",
+          "pos": "noun",
+          "translation_fr": "agence de recouvrement",
+          "definition_en": "A company that collects unpaid debts for others.",
+          "explanation_fr": "Très courant. La « collection agency » se rémunère souvent avec un pourcentage des sommes récupérées.",
+          "example_en": "We passed the file to a collection agency.",
+          "example_fr": "Nous avons confié le dossier à une agence de recouvrement."
+        },
+        {
+          "term": "dunning letter",
+          "pos": "noun",
+          "translation_fr": "lettre de relance",
+          "definition_en": "A letter reminding a customer that a payment is late.",
+          "explanation_fr": "Plus rare, mais utile. La « dunning letter » relance un client, avec un ton de plus en plus ferme.",
+          "example_en": "Send the second dunning letter today.",
+          "example_fr": "Envoie la deuxième lettre de relance aujourd'hui."
+        },
+        {
+          "term": "final demand",
+          "pos": "noun",
+          "translation_fr": "mise en demeure (dernier rappel)",
+          "definition_en": "The last request for payment before legal action.",
+          "explanation_fr": "Très courant. La « final demand » annonce la suite judiciaire si le paiement n'arrive pas.",
+          "example_en": "This is a final demand before we go to court.",
+          "example_fr": "Ceci est un dernier rappel avant une action en justice."
+        },
+        {
+          "term": "promise to pay",
+          "pos": "noun",
+          "translation_fr": "promesse de paiement",
+          "definition_en": "A customer's commitment to pay on a specific date.",
+          "explanation_fr": "Plus rare, mais utile. La « promise to pay » se note avec date et montant, puis se suit.",
+          "example_en": "The customer gave a promise to pay by Friday.",
+          "example_fr": "Le client a promis de payer d'ici vendredi."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Can you confirm the payment date",
+          "fr": "Pouvez-vous confirmer la date de paiement"
+        },
+        {
+          "en": "We have not received your payment",
+          "fr": "Nous n'avons pas reçu votre paiement"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Collection call",
+          "lines": [
+            {
+              "speaker": "Customer",
+              "text": "I know the invoice is late. Business is slow, I cannot pay everything now."
+            }
+          ],
+          "options": [
+            "I understand. Could we agree a payment plan, with a first payment this Friday?",
+            "Then we will take you to court tomorrow.",
+            "Don't worry, never pay."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "« Could we agree a payment plan? » = « Pouvons-nous convenir d'un échéancier ? ». Ferme sur le fond, souple sur la forme."
+        }
+      ]
+    },
+    {
+      "title_en": "Bad debts & factoring",
+      "terms": [
+        {
+          "term": "bad debt",
+          "pos": "noun",
+          "translation_fr": "créance irrécouvrable",
+          "definition_en": "Money owed that will never be paid.",
+          "explanation_fr": "Très courant. La « bad debt » est définitivement perdue : on la passe en perte.",
+          "example_en": "The bankrupt customer left us with a bad debt.",
+          "example_fr": "Le client en faillite nous a laissé une créance irrécouvrable."
+        },
+        {
+          "term": "doubtful debt",
+          "pos": "noun",
+          "translation_fr": "créance douteuse",
+          "definition_en": "Money owed that may not be paid.",
+          "explanation_fr": "Très courant. La « doubtful debt » risque de ne pas être payée : on constitue une provision.",
+          "example_en": "This customer's balance is now a doubtful debt.",
+          "example_fr": "Le solde de ce client est maintenant une créance douteuse."
+        },
+        {
+          "term": "credit insurance",
+          "pos": "noun",
+          "translation_fr": "assurance-crédit",
+          "definition_en": "Insurance that pays you if a customer cannot pay.",
+          "explanation_fr": "Très courant. La « credit insurance » protège contre l'impayé d'un client, surtout à l'export.",
+          "example_en": "Credit insurance covers 80 percent of our export sales.",
+          "example_fr": "L'assurance-crédit couvre 80 pour cent de nos ventes à l'export."
+        },
+        {
+          "term": "recovery",
+          "pos": "noun",
+          "translation_fr": "recouvrement (récupération)",
+          "definition_en": "Getting back money that was owed or lost.",
+          "explanation_fr": "Très courant. La « recovery » est la récupération d'une somme, parfois partielle.",
+          "example_en": "The lawyer achieved a recovery of half the debt.",
+          "example_fr": "L'avocat a obtenu le recouvrement de la moitié de la dette."
+        },
+        {
+          "term": "irrecoverable",
+          "pos": "adjective",
+          "translation_fr": "irrécouvrable",
+          "definition_en": "Impossible to collect.",
+          "explanation_fr": "Plus rare, mais utile. Une créance « irrecoverable » ne sera jamais encaissée.",
+          "example_en": "After the court case, the debt is irrecoverable.",
+          "example_fr": "Après le procès, la dette est irrécouvrable."
+        },
+        {
+          "term": "allowance for doubtful debts",
+          "pos": "noun",
+          "translation_fr": "provision pour créances douteuses",
+          "definition_en": "An amount set aside in the accounts for debts that may not be paid.",
+          "explanation_fr": "Plus rare, mais utile. L'« allowance for doubtful debts » anticipe les pertes probables sur les clients.",
+          "example_en": "We increased the allowance for doubtful debts.",
+          "example_fr": "Nous avons augmenté la provision pour créances douteuses."
+        },
+        {
+          "term": "factoring",
+          "pos": "noun",
+          "translation_fr": "affacturage",
+          "definition_en": "Selling your unpaid invoices to a company that pays you most of the money now.",
+          "explanation_fr": "Très courant. Le « factoring » transforme les factures en trésorerie immédiate, contre une commission.",
+          "example_en": "Factoring gives us cash in two days.",
+          "example_fr": "L'affacturage nous donne de la trésorerie en deux jours."
+        },
+        {
+          "term": "invoice discounting",
+          "pos": "noun",
+          "translation_fr": "escompte de factures (mobilisation de créances)",
+          "definition_en": "Borrowing money using unpaid invoices as security.",
+          "explanation_fr": "Plus rare, mais utile. L'« invoice discounting » ressemble à l'affacturage, mais l'entreprise garde la relance de ses clients.",
+          "example_en": "Invoice discounting stays confidential for our customers.",
+          "example_fr": "L'escompte de factures reste confidentiel pour nos clients."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "This customer will never pay",
+          "fr": "Ce client ne paiera jamais"
+        },
+        {
+          "en": "We need cash before the customers pay",
+          "fr": "Nous avons besoin de trésorerie avant que les clients paient"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Cash shortage",
+          "lines": [
+            {
+              "speaker": "CEO",
+              "text": "Customers pay in 90 days, but we must pay salaries next week."
+            }
+          ],
+          "options": [
+            "We could use factoring: the factor pays most of the invoices now, for a fee.",
+            "Let's stop paying salaries.",
+            "Let's ask customers to pay twice."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "« We could use factoring » = « Nous pourrions recourir à l'affacturage ». Une solution classique au décalage de trésorerie."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,323 @@
+{
+  "level": "B2",
+  "title_en": "Economic analysis & research",
+  "title_fr": "Analyse et recherche économiques",
+  "lessons": [
+    {
+      "title_en": "Data & evidence",
+      "terms": [
+        {
+          "term": "econometrics",
+          "pos": "noun",
+          "translation_fr": "économétrie",
+          "definition_en": "The use of statistics to test economic theories with data.",
+          "explanation_fr": "Plus rare, mais utile. L'« econometrics » mesure des relations économiques à partir de données réelles.",
+          "example_en": "She used econometrics to measure the effect of the reform.",
+          "example_fr": "Elle a utilisé l'économétrie pour mesurer l'effet de la réforme."
+        },
+        {
+          "term": "regression",
+          "pos": "noun",
+          "translation_fr": "régression",
+          "definition_en": "A statistical method that estimates the link between variables.",
+          "explanation_fr": "Plus rare, mais utile. La « regression » estime, par exemple, l'effet d'une année d'études sur le salaire.",
+          "example_en": "The regression shows that education raises income.",
+          "example_fr": "La régression montre que l'éducation augmente le revenu."
+        },
+        {
+          "term": "correlation",
+          "pos": "noun",
+          "translation_fr": "corrélation",
+          "definition_en": "A statistical link between two things that move together.",
+          "explanation_fr": "Très courant. La « correlation » montre que deux variables évoluent ensemble… sans prouver que l'une cause l'autre.",
+          "example_en": "There is a strong correlation between rainfall and harvests.",
+          "example_fr": "Il existe une forte corrélation entre la pluviométrie et les récoltes."
+        },
+        {
+          "term": "causation",
+          "pos": "noun",
+          "translation_fr": "causalité",
+          "definition_en": "When one thing directly causes another.",
+          "explanation_fr": "Très courant. « Correlation is not causation » : la corrélation n'implique pas la causalité.",
+          "example_en": "Correlation does not prove causation.",
+          "example_fr": "La corrélation ne prouve pas la causalité."
+        },
+        {
+          "term": "sample size",
+          "pos": "noun",
+          "translation_fr": "taille de l'échantillon",
+          "definition_en": "The number of people or items included in a study.",
+          "explanation_fr": "Très courant. La « sample size » trop petite rend les résultats peu fiables.",
+          "example_en": "The sample size was only 50 households.",
+          "example_fr": "La taille de l'échantillon n'était que de 50 ménages."
+        },
+        {
+          "term": "counterfactual",
+          "pos": "noun",
+          "translation_fr": "contrefactuel (scénario sans intervention)",
+          "definition_en": "What would have happened without the policy or event.",
+          "explanation_fr": "Plus rare, mais utile. Le « counterfactual » est au cœur de l'évaluation d'impact : comparer avec ce qui se serait passé sans le programme.",
+          "example_en": "We need a counterfactual to measure the impact.",
+          "example_fr": "Il nous faut un contrefactuel pour mesurer l'impact."
+        },
+        {
+          "term": "indicator",
+          "pos": "noun",
+          "translation_fr": "indicateur",
+          "definition_en": "A measure used to show the state of something.",
+          "explanation_fr": "Très courant. L'« indicator » rend un objectif mesurable (taux de scolarisation, revenu moyen…).",
+          "example_en": "Each project needs a clear indicator of success.",
+          "example_fr": "Chaque projet a besoin d'un indicateur clair de réussite."
+        },
+        {
+          "term": "baseline",
+          "pos": "noun",
+          "translation_fr": "situation de référence (ligne de base)",
+          "definition_en": "The situation measured before a project starts.",
+          "explanation_fr": "Plus rare, mais utile. La « baseline » permet de comparer avant et après.",
+          "example_en": "The baseline survey was done in January.",
+          "example_fr": "L'enquête de référence a été réalisée en janvier."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Correlation is not causation",
+          "fr": "La corrélation n'est pas la causalité"
+        },
+        {
+          "en": "We compared the two groups",
+          "fr": "Nous avons comparé les deux groupes"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Evaluating a project",
+          "lines": [
+            {
+              "speaker": "Manager",
+              "text": "Incomes rose 20 percent in villages with our programme. It works!"
+            }
+          ],
+          "options": [
+            "Maybe, but what is the counterfactual? Incomes may have risen elsewhere too because of good rains. We need a comparison group.",
+            "Yes, publish it now.",
+            "Data never helps."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "Sans contrefactuel, on risque d'attribuer au programme un effet dû à d'autres causes."
+        }
+      ]
+    },
+    {
+      "title_en": "Market failures & public goods",
+      "terms": [
+        {
+          "term": "externality",
+          "pos": "noun",
+          "translation_fr": "externalité",
+          "definition_en": "A cost or benefit that affects people who are not part of a transaction.",
+          "explanation_fr": "Très courant. L'« externality » négative (pollution) ou positive (vaccination) n'est pas prise en compte dans le prix.",
+          "example_en": "Pollution from the factory is a negative externality.",
+          "example_fr": "La pollution de l'usine est une externalité négative."
+        },
+        {
+          "term": "public good",
+          "pos": "noun",
+          "translation_fr": "bien public",
+          "definition_en": "A good that everyone can use and no one can be excluded from, like street lighting.",
+          "explanation_fr": "Très courant. Le « public good » est non rival et non excluable : le marché le produit mal.",
+          "example_en": "Street lighting is a public good.",
+          "example_fr": "L'éclairage public est un bien public."
+        },
+        {
+          "term": "free rider",
+          "pos": "noun",
+          "translation_fr": "passager clandestin",
+          "definition_en": "A person who benefits from something without paying for it.",
+          "explanation_fr": "Plus rare, mais utile. Le « free rider » profite sans contribuer, ce qui menace le financement des biens collectifs.",
+          "example_en": "A neighbour who uses the road but refuses to pay is a free rider.",
+          "example_fr": "Un voisin qui utilise la route sans vouloir payer est un passager clandestin."
+        },
+        {
+          "term": "moral hazard",
+          "pos": "noun",
+          "translation_fr": "aléa moral",
+          "definition_en": "When someone takes more risks because they are protected from the consequences.",
+          "explanation_fr": "Plus rare, mais utile. Le « moral hazard » : une banque sûre d'être sauvée peut prendre trop de risques.",
+          "example_en": "Bailouts can create moral hazard.",
+          "example_fr": "Les plans de sauvetage peuvent créer un aléa moral."
+        },
+        {
+          "term": "adverse selection",
+          "pos": "noun",
+          "translation_fr": "antisélection (sélection adverse)",
+          "definition_en": "When hidden information leads mostly high-risk people to buy a product.",
+          "explanation_fr": "Plus rare, mais utile. L'« adverse selection » : si seuls les malades s'assurent, l'assurance devient trop chère.",
+          "example_en": "Adverse selection makes health insurance expensive.",
+          "example_fr": "L'antisélection rend l'assurance santé coûteuse."
+        },
+        {
+          "term": "information asymmetry",
+          "pos": "noun",
+          "translation_fr": "asymétrie d'information",
+          "definition_en": "When one side of a deal knows more than the other.",
+          "explanation_fr": "Plus rare, mais utile. L'« information asymmetry » : le vendeur d'une voiture d'occasion en sait plus que l'acheteur.",
+          "example_en": "Information asymmetry is common in the used car market.",
+          "example_fr": "L'asymétrie d'information est courante sur le marché des voitures d'occasion."
+        },
+        {
+          "term": "regulation",
+          "pos": "noun",
+          "translation_fr": "réglementation",
+          "definition_en": "Rules made by authorities to control an activity.",
+          "explanation_fr": "Très courant. La « regulation » corrige certaines défaillances du marché (normes, contrôles, licences).",
+          "example_en": "New regulation limits plastic bags.",
+          "example_fr": "Une nouvelle réglementation limite les sacs plastiques."
+        },
+        {
+          "term": "tragedy of the commons",
+          "pos": "noun",
+          "translation_fr": "tragédie des biens communs",
+          "definition_en": "When a shared resource is overused because no one owns it.",
+          "explanation_fr": "Plus rare, mais utile. La « tragedy of the commons » : surpêche, surpâturage, épuisement des nappes.",
+          "example_en": "Overfishing is a tragedy of the commons.",
+          "example_fr": "La surpêche est une tragédie des biens communs."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Pollution has a cost for everyone",
+          "fr": "La pollution a un coût pour tout le monde"
+        },
+        {
+          "en": "Shared resources need shared rules",
+          "fr": "Les ressources partagées ont besoin de règles communes"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Fishing community",
+          "lines": [
+            {
+              "speaker": "Fisher",
+              "text": "Everyone catches as many fish as possible. Soon there will be none left."
+            }
+          ],
+          "options": [
+            "That's the tragedy of the commons. The community could agree on fishing seasons and net sizes, with local monitoring.",
+            "Fish even more before others do.",
+            "Nothing can be done."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "Des règles collectives et un contrôle local peuvent éviter l'épuisement d'une ressource partagée."
+        }
+      ]
+    },
+    {
+      "title_en": "Economic theory",
+      "terms": [
+        {
+          "term": "cost-benefit analysis",
+          "pos": "noun",
+          "translation_fr": "analyse coûts-avantages",
+          "definition_en": "Comparing all the costs and benefits of a decision.",
+          "explanation_fr": "Très courant. La « cost-benefit analysis » met en balance coûts et bénéfices, y compris sociaux et environnementaux.",
+          "example_en": "The cost-benefit analysis supports the new bridge.",
+          "example_fr": "L'analyse coûts-avantages justifie le nouveau pont."
+        },
+        {
+          "term": "rational choice",
+          "pos": "noun",
+          "translation_fr": "choix rationnel",
+          "definition_en": "The idea that people make decisions to maximise their own benefit.",
+          "explanation_fr": "Plus rare, mais utile. La « rational choice » est l'hypothèse de base de l'économie classique.",
+          "example_en": "Rational choice theory assumes people compare costs and benefits.",
+          "example_fr": "La théorie du choix rationnel suppose que les gens comparent coûts et bénéfices."
+        },
+        {
+          "term": "behavioural economics",
+          "pos": "noun",
+          "translation_fr": "économie comportementale",
+          "definition_en": "The study of how psychology affects economic decisions.",
+          "explanation_fr": "Plus rare, mais utile. La « behavioural economics » montre que nous ne sommes pas toujours rationnels (biais, habitudes, émotions).",
+          "example_en": "Behavioural economics explains why people save too little.",
+          "example_fr": "L'économie comportementale explique pourquoi les gens épargnent trop peu.",
+          "accept": ["behavioral economics"]
+        },
+        {
+          "term": "game theory",
+          "pos": "noun",
+          "translation_fr": "théorie des jeux",
+          "definition_en": "The study of strategic decisions when choices depend on others' choices.",
+          "explanation_fr": "Plus rare, mais utile. La « game theory » analyse négociations, guerres des prix, enchères…",
+          "example_en": "Game theory helps explain price wars.",
+          "example_fr": "La théorie des jeux aide à expliquer les guerres des prix."
+        },
+        {
+          "term": "Nash equilibrium",
+          "pos": "noun",
+          "translation_fr": "équilibre de Nash",
+          "definition_en": "A situation where no player can gain by changing strategy alone.",
+          "explanation_fr": "Plus rare, mais utile. Le « Nash equilibrium » : chacun fait de son mieux compte tenu des choix des autres.",
+          "example_en": "In a Nash equilibrium, no one wants to change strategy.",
+          "example_fr": "Dans un équilibre de Nash, personne ne veut changer de stratégie."
+        },
+        {
+          "term": "ceteris paribus",
+          "pos": "adverb",
+          "translation_fr": "toutes choses égales par ailleurs",
+          "definition_en": "Latin for \"all other things being equal\".",
+          "explanation_fr": "Plus rare, mais utile. « Ceteris paribus » : on isole l'effet d'une variable en supposant que le reste ne change pas.",
+          "example_en": "Ceteris paribus, a higher price reduces demand.",
+          "example_fr": "Toutes choses égales par ailleurs, un prix plus élevé réduit la demande."
+        },
+        {
+          "term": "nudge",
+          "pos": "noun",
+          "translation_fr": "coup de pouce (nudge)",
+          "definition_en": "A small change in how choices are presented that guides behaviour without forcing it.",
+          "explanation_fr": "Plus rare, mais utile. Le « nudge » : inscrire automatiquement à l'épargne retraite, avec possibilité de refuser.",
+          "example_en": "A simple SMS reminder is a nudge to pay taxes on time.",
+          "example_fr": "Un simple rappel par SMS est un coup de pouce pour payer ses impôts à temps."
+        },
+        {
+          "term": "invisible hand",
+          "pos": "noun",
+          "translation_fr": "main invisible",
+          "definition_en": "Adam Smith's idea that individual self-interest can benefit society through markets.",
+          "explanation_fr": "Plus rare, mais utile. L'« invisible hand » d'Adam Smith : la poursuite de l'intérêt individuel peut servir l'intérêt général… sous conditions.",
+          "example_en": "The invisible hand does not work when there are externalities.",
+          "example_fr": "La main invisible ne fonctionne pas en présence d'externalités."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "People do not always act rationally",
+          "fr": "Les gens n'agissent pas toujours de façon rationnelle"
+        },
+        {
+          "en": "Small changes can shape big decisions",
+          "fr": "De petits changements peuvent orienter de grandes décisions"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Tax office idea",
+          "lines": [
+            {
+              "speaker": "Tax officer",
+              "text": "Many people pay their taxes late. Should we double the fines?"
+            }
+          ],
+          "options": [
+            "Let's first try a nudge: an SMS reminder saying most neighbours pay on time. Behavioural economics shows it often works at low cost.",
+            "Arrest late payers.",
+            "Cancel all taxes."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "Un petit coup de pouce peu coûteux peut changer les comportements avant de recourir aux sanctions."
+        }
+      ]
+    }
+  ]
+}

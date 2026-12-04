@@ -1,0 +1,323 @@
+{
+  "level": "B2",
+  "title_en": "International finance & trade policy",
+  "title_fr": "Finance internationale et politique commerciale",
+  "lessons": [
+    {
+      "title_en": "Balance of payments",
+      "terms": [
+        {
+          "term": "balance of payments",
+          "pos": "noun",
+          "translation_fr": "balance des paiements",
+          "definition_en": "A record of all money flows between a country and the rest of the world.",
+          "explanation_fr": "Très courant. La « balance of payments » regroupe compte courant, compte de capital et compte financier.",
+          "example_en": "The balance of payments shows money entering and leaving the country.",
+          "example_fr": "La balance des paiements montre l'argent qui entre et sort du pays."
+        },
+        {
+          "term": "current account",
+          "pos": "noun",
+          "translation_fr": "compte courant (des transactions courantes)",
+          "definition_en": "The part of the balance of payments for trade, income and transfers.",
+          "explanation_fr": "Très courant. Le « current account » inclut biens, services, revenus et transferts (dont ceux des migrants).",
+          "example_en": "The current account deficit widened.",
+          "example_fr": "Le déficit du compte courant s'est creusé."
+        },
+        {
+          "term": "trade deficit",
+          "pos": "noun",
+          "translation_fr": "déficit commercial",
+          "definition_en": "When a country imports more than it exports.",
+          "explanation_fr": "Très courant. Le « trade deficit » doit être financé par des emprunts ou des investissements étrangers.",
+          "example_en": "The trade deficit grew because of fuel imports.",
+          "example_fr": "Le déficit commercial s'est creusé à cause des importations de carburant."
+        },
+        {
+          "term": "trade surplus",
+          "pos": "noun",
+          "translation_fr": "excédent commercial",
+          "definition_en": "When a country exports more than it imports.",
+          "explanation_fr": "Très courant. Le « trade surplus » fait entrer des devises.",
+          "example_en": "Côte d'Ivoire has a trade surplus thanks to cocoa.",
+          "example_fr": "La Côte d'Ivoire a un excédent commercial grâce au cacao."
+        },
+        {
+          "term": "external debt",
+          "pos": "noun",
+          "translation_fr": "dette extérieure",
+          "definition_en": "Money a country owes to foreign lenders.",
+          "explanation_fr": "Très courant. L'« external debt » est souvent en devises : une dépréciation la rend plus lourde.",
+          "example_en": "External debt is mostly in dollars.",
+          "example_fr": "La dette extérieure est surtout libellée en dollars."
+        },
+        {
+          "term": "terms of trade",
+          "pos": "noun",
+          "translation_fr": "termes de l'échange",
+          "definition_en": "The ratio of export prices to import prices.",
+          "explanation_fr": "Plus rare, mais utile. Les « terms of trade » se dégradent quand les prix de nos exportations baissent par rapport à nos importations.",
+          "example_en": "Falling cocoa prices worsened the terms of trade.",
+          "example_fr": "La baisse des prix du cacao a dégradé les termes de l'échange."
+        },
+        {
+          "term": "capital flight",
+          "pos": "noun",
+          "translation_fr": "fuite des capitaux",
+          "definition_en": "When money leaves a country quickly, often out of fear.",
+          "explanation_fr": "Plus rare, mais utile. La « capital flight » prive le pays d'épargne et affaiblit la monnaie.",
+          "example_en": "Political instability caused capital flight.",
+          "example_fr": "L'instabilité politique a provoqué une fuite des capitaux."
+        },
+        {
+          "term": "Eurobond",
+          "pos": "noun",
+          "translation_fr": "euro-obligation (Eurobond)",
+          "definition_en": "A bond issued in a foreign currency on international markets.",
+          "explanation_fr": "Plus rare, mais utile. L'« Eurobond » permet à un État africain d'emprunter en dollars ou en euros auprès d'investisseurs internationaux.",
+          "example_en": "The country issued a ten-year Eurobond.",
+          "example_fr": "Le pays a émis un Eurobond à dix ans."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "We import more than we export",
+          "fr": "Nous importons plus que nous n'exportons"
+        },
+        {
+          "en": "Lower export prices hurt the economy",
+          "fr": "La baisse des prix à l'export pénalise l'économie"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Rising deficit",
+          "lines": [
+            {
+              "speaker": "Student",
+              "text": "Why is our trade deficit growing?"
+            }
+          ],
+          "options": [
+            "Fuel and rice imports rose while cocoa prices fell, so our terms of trade worsened.",
+            "Because exports are always bad.",
+            "Deficits don't exist."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "Expliquer un déficit par les volumes et les prix : importations en hausse, termes de l'échange en baisse."
+        }
+      ]
+    },
+    {
+      "title_en": "Trade policy",
+      "terms": [
+        {
+          "term": "WTO",
+          "pos": "noun",
+          "translation_fr": "OMC (Organisation mondiale du commerce)",
+          "definition_en": "World Trade Organization: the body that sets global trade rules.",
+          "explanation_fr": "Très courant. L'« WTO » règle les différends commerciaux entre pays membres.",
+          "example_en": "The WTO settles trade disputes.",
+          "example_fr": "L'OMC règle les différends commerciaux."
+        },
+        {
+          "term": "AfCFTA",
+          "pos": "noun",
+          "translation_fr": "ZLECAf (Zone de libre-échange continentale africaine)",
+          "definition_en": "African Continental Free Trade Area: an agreement to create a single African market.",
+          "explanation_fr": "Très courant. L'« AfCFTA » vise à supprimer la plupart des droits de douane entre pays africains.",
+          "example_en": "The AfCFTA could boost trade between African countries.",
+          "example_fr": "La ZLECAf pourrait stimuler le commerce entre pays africains."
+        },
+        {
+          "term": "import quota",
+          "pos": "noun",
+          "translation_fr": "quota d'importation",
+          "definition_en": "A limit on the quantity of a good that can be imported.",
+          "explanation_fr": "Plus rare, mais utile. L'« import quota » limite les volumes, contrairement au droit de douane qui renchérit le prix.",
+          "example_en": "The government set an import quota on frozen chicken.",
+          "example_fr": "Le gouvernement a fixé un quota d'importation sur le poulet congelé."
+        },
+        {
+          "term": "export subsidy",
+          "pos": "noun",
+          "translation_fr": "subvention à l'exportation",
+          "definition_en": "Government money given to help exporters sell abroad.",
+          "explanation_fr": "Plus rare, mais utile. L'« export subsidy » est très encadrée par l'OMC car elle fausse la concurrence.",
+          "example_en": "An export subsidy on cotton hurts African farmers.",
+          "example_fr": "Une subvention à l'exportation du coton nuit aux agriculteurs africains."
+        },
+        {
+          "term": "non-tariff barrier",
+          "pos": "noun",
+          "translation_fr": "barrière non tarifaire",
+          "definition_en": "A trade obstacle other than customs duty, such as standards or paperwork.",
+          "explanation_fr": "Plus rare, mais utile. La « non-tariff barrier » : normes, licences, contrôles, lenteurs administratives.",
+          "example_en": "Long border controls are a non-tariff barrier.",
+          "example_fr": "Les longs contrôles aux frontières sont une barrière non tarifaire."
+        },
+        {
+          "term": "rules of origin",
+          "pos": "noun",
+          "translation_fr": "règles d'origine",
+          "definition_en": "Rules that decide which country a product comes from.",
+          "explanation_fr": "Plus rare, mais utile. Les « rules of origin » déterminent si un produit bénéficie des tarifs préférentiels d'un accord.",
+          "example_en": "Rules of origin prevent goods from simply passing through.",
+          "example_fr": "Les règles d'origine empêchent les marchandises de simplement transiter."
+        },
+        {
+          "term": "anti-dumping",
+          "pos": "adjective",
+          "translation_fr": "antidumping",
+          "definition_en": "Relating to measures against imports sold below their normal price.",
+          "explanation_fr": "Plus rare, mais utile. Les mesures « anti-dumping » protègent l'industrie locale contre des prix artificiellement bas.",
+          "example_en": "The country imposed anti-dumping duties on steel.",
+          "example_fr": "Le pays a imposé des droits antidumping sur l'acier."
+        },
+        {
+          "term": "trade liberalisation",
+          "pos": "noun",
+          "translation_fr": "libéralisation des échanges",
+          "definition_en": "Reducing barriers to trade between countries.",
+          "explanation_fr": "Plus rare, mais utile. La « trade liberalisation » ouvre les marchés, avec des gagnants et des perdants à accompagner.",
+          "example_en": "Trade liberalisation lowered the price of imported goods.",
+          "example_fr": "La libéralisation des échanges a fait baisser le prix des produits importés.",
+          "accept": ["trade liberalization"]
+        }
+      ],
+      "sentences": [
+        {
+          "en": "African countries should trade more with each other",
+          "fr": "Les pays africains devraient commercer davantage entre eux"
+        },
+        {
+          "en": "Paperwork at the border costs time and money",
+          "fr": "Les formalités à la frontière coûtent du temps et de l'argent"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Trade fair",
+          "lines": [
+            {
+              "speaker": "Exporter",
+              "text": "Can I sell my shea butter to Kenya without customs duty?"
+            }
+          ],
+          "options": [
+            "Under the AfCFTA, yes, if your product meets the rules of origin. Ask customs for a certificate of origin.",
+            "No, Africa has no trade agreements.",
+            "Just hide it in a truck."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "Les avantages de la ZLECAf dépendent du respect des règles d'origine et du certificat d'origine."
+        }
+      ]
+    },
+    {
+      "title_en": "Currencies & capital flows",
+      "terms": [
+        {
+          "term": "reserve currency",
+          "pos": "noun",
+          "translation_fr": "monnaie de réserve",
+          "definition_en": "A currency held by central banks in large amounts, such as the dollar.",
+          "explanation_fr": "Plus rare, mais utile. La « reserve currency » (dollar, euro) sert aux réserves de change et au commerce international.",
+          "example_en": "The dollar remains the main reserve currency.",
+          "example_fr": "Le dollar reste la principale monnaie de réserve."
+        },
+        {
+          "term": "currency crisis",
+          "pos": "noun",
+          "translation_fr": "crise de change",
+          "definition_en": "A sudden, sharp fall in the value of a currency.",
+          "explanation_fr": "Plus rare, mais utile. La « currency crisis » renchérit les importations et la dette en devises.",
+          "example_en": "The currency crisis doubled the price of imports.",
+          "example_fr": "La crise de change a doublé le prix des importations."
+        },
+        {
+          "term": "sovereign rating",
+          "pos": "noun",
+          "translation_fr": "notation souveraine",
+          "definition_en": "A rating agency's assessment of a government's ability to repay debt.",
+          "explanation_fr": "Très courant. La « sovereign rating » (Moody's, S&P, Fitch) influence le taux auquel un État emprunte.",
+          "example_en": "A better sovereign rating lowers borrowing costs.",
+          "example_fr": "Une meilleure notation souveraine réduit le coût de l'emprunt."
+        },
+        {
+          "term": "peg",
+          "pos": "noun",
+          "translation_fr": "ancrage (parité fixe)",
+          "definition_en": "A fixed link between one currency and another.",
+          "explanation_fr": "Plus rare, mais utile. Le « peg » du franc CFA à l'euro garantit la stabilité, au prix d'une politique monétaire moins autonome.",
+          "example_en": "The CFA franc has a peg to the euro.",
+          "example_fr": "Le franc CFA est arrimé à l'euro par une parité fixe."
+        },
+        {
+          "term": "convertibility",
+          "pos": "noun",
+          "translation_fr": "convertibilité",
+          "definition_en": "The ability to exchange a currency freely for another.",
+          "explanation_fr": "Plus rare, mais utile. La « convertibility » du franc CFA était garantie par le Trésor français.",
+          "example_en": "Convertibility makes foreign investors more confident.",
+          "example_fr": "La convertibilité rassure les investisseurs étrangers."
+        },
+        {
+          "term": "capital controls",
+          "pos": "noun",
+          "translation_fr": "contrôle des capitaux",
+          "definition_en": "Rules that limit money moving in or out of a country.",
+          "explanation_fr": "Plus rare, mais utile. Les « capital controls » freinent la fuite des capitaux, mais peuvent décourager l'investissement.",
+          "example_en": "Some countries use capital controls during crises.",
+          "example_fr": "Certains pays recourent au contrôle des capitaux en période de crise."
+        },
+        {
+          "term": "hot money",
+          "pos": "noun",
+          "translation_fr": "capitaux spéculatifs (hot money)",
+          "definition_en": "Short-term money that moves quickly between countries to seek high returns.",
+          "explanation_fr": "Plus rare, mais utile. Le « hot money » entre vite… et repart encore plus vite au premier signe de risque.",
+          "example_en": "Hot money left the market after the rate cut.",
+          "example_fr": "Les capitaux spéculatifs ont quitté le marché après la baisse des taux."
+        },
+        {
+          "term": "Eco",
+          "pos": "noun",
+          "translation_fr": "Eco (monnaie unique de la CEDEAO)",
+          "definition_en": "The planned single currency of the ECOWAS region.",
+          "explanation_fr": "Plus rare, mais utile. L'« Eco » est le projet de monnaie commune ouest-africaine, dont le calendrier a été reporté plusieurs fois.",
+          "example_en": "The launch of the Eco has been delayed several times.",
+          "example_fr": "Le lancement de l'Eco a été reporté plusieurs fois."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "A fixed exchange rate brings stability",
+          "fr": "Un taux de change fixe apporte de la stabilité"
+        },
+        {
+          "en": "Money can leave a country very quickly",
+          "fr": "L'argent peut quitter un pays très vite"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Currency debate",
+          "lines": [
+            {
+              "speaker": "Student",
+              "text": "Should West Africa keep the peg to the euro or move to the Eco?"
+            }
+          ],
+          "options": [
+            "The peg brings low inflation, but less flexibility. The Eco needs convergence in deficits and inflation first. Both options have trade-offs.",
+            "The peg is perfect forever.",
+            "Currencies don't matter."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "Un débat monétaire équilibré présente avantages et coûts de chaque option."
+        }
+      ]
+    }
+  ]
+}

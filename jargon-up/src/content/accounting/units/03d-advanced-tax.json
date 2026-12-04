@@ -1,0 +1,323 @@
+{
+  "level": "B2",
+  "title_en": "Advanced tax",
+  "title_fr": "Fiscalité avancée",
+  "lessons": [
+    {
+      "title_en": "International tax",
+      "terms": [
+        {
+          "term": "transfer pricing",
+          "pos": "noun",
+          "translation_fr": "prix de transfert",
+          "definition_en": "The prices used for transactions between companies of the same group in different countries.",
+          "explanation_fr": "Très courant. Le « transfer pricing » est très surveillé : il peut servir à déplacer des bénéfices vers des pays à faible impôt.",
+          "example_en": "The tax office checked our transfer pricing.",
+          "example_fr": "L'administration fiscale a contrôlé nos prix de transfert."
+        },
+        {
+          "term": "double taxation",
+          "pos": "noun",
+          "translation_fr": "double imposition",
+          "definition_en": "When the same income is taxed in two countries.",
+          "explanation_fr": "Très courant. La « double taxation » est évitée grâce aux conventions fiscales.",
+          "example_en": "The treaty prevents double taxation.",
+          "example_fr": "La convention évite la double imposition."
+        },
+        {
+          "term": "tax treaty",
+          "pos": "noun",
+          "translation_fr": "convention fiscale",
+          "definition_en": "An agreement between two countries about how to tax cross-border income.",
+          "explanation_fr": "Très courant. Le « tax treaty » répartit le droit d'imposer entre deux pays.",
+          "example_en": "There is a tax treaty between Togo and France.",
+          "example_fr": "Il existe une convention fiscale entre le Togo et la France."
+        },
+        {
+          "term": "tax residence",
+          "pos": "noun",
+          "translation_fr": "résidence fiscale",
+          "definition_en": "The country where a person or company is considered to live for tax purposes.",
+          "explanation_fr": "Très courant. La « tax residence » détermine où l'on est imposé sur ses revenus mondiaux.",
+          "example_en": "Her tax residence is in Togo.",
+          "example_fr": "Sa résidence fiscale est au Togo."
+        },
+        {
+          "term": "permanent establishment",
+          "pos": "noun",
+          "translation_fr": "établissement stable",
+          "definition_en": "A fixed place of business that makes a foreign company taxable in a country.",
+          "explanation_fr": "Plus rare, mais utile. Un « permanent establishment » (bureau, chantier de longue durée) rend l'entreprise étrangère imposable localement.",
+          "example_en": "The long construction site created a permanent establishment.",
+          "example_fr": "Le chantier de longue durée a créé un établissement stable."
+        },
+        {
+          "term": "arm's length principle",
+          "pos": "noun",
+          "translation_fr": "principe de pleine concurrence",
+          "definition_en": "The rule that related companies must trade at the same prices as independent companies.",
+          "explanation_fr": "Plus rare, mais utile. L'« arm's length principle » : les prix intragroupe doivent être ceux du marché.",
+          "example_en": "Our royalties respect the arm's length principle.",
+          "example_fr": "Nos redevances respectent le principe de pleine concurrence."
+        },
+        {
+          "term": "tax haven",
+          "pos": "noun",
+          "translation_fr": "paradis fiscal",
+          "definition_en": "A country with very low taxes and strong secrecy.",
+          "explanation_fr": "Très courant. Le « tax haven » attire les capitaux grâce à des impôts faibles et à l'opacité.",
+          "example_en": "The company moved profits to a tax haven.",
+          "example_fr": "La société a transféré des bénéfices vers un paradis fiscal."
+        },
+        {
+          "term": "thin capitalisation",
+          "pos": "noun",
+          "translation_fr": "sous-capitalisation",
+          "definition_en": "Financing a company with too much debt and little equity, often to reduce tax.",
+          "explanation_fr": "Plus rare, mais utile. Les règles de « thin capitalisation » limitent la déduction des intérêts versés au groupe.",
+          "example_en": "Thin capitalisation rules limit our interest deduction.",
+          "example_fr": "Les règles de sous-capitalisation limitent la déduction de nos intérêts.",
+          "accept": ["thin capitalization"]
+        }
+      ],
+      "sentences": [
+        {
+          "en": "The profits are taxed where they are made",
+          "fr": "Les bénéfices sont imposés là où ils sont réalisés"
+        },
+        {
+          "en": "Read the treaty before you invest",
+          "fr": "Lis la convention avant d'investir"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Group pricing",
+          "lines": [
+            {
+              "speaker": "Group CFO",
+              "text": "Let's charge our Lomé subsidiary very high management fees to reduce its tax."
+            }
+          ],
+          "options": [
+            "That would break the arm's length principle. The tax office could reject the fees and add penalties.",
+            "Great idea, nobody checks.",
+            "Let's charge even more."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "Les prix intragroupe doivent correspondre au marché : sinon redressement et pénalités."
+        }
+      ]
+    },
+    {
+      "title_en": "Tax accounting",
+      "terms": [
+        {
+          "term": "current tax",
+          "pos": "noun",
+          "translation_fr": "impôt exigible",
+          "definition_en": "The tax payable on this year's taxable profit.",
+          "explanation_fr": "Très courant. Le « current tax » est l'impôt dû pour l'exercice en cours.",
+          "example_en": "Current tax is 25 percent of taxable profit.",
+          "example_fr": "L'impôt exigible représente 25 pour cent du bénéfice imposable."
+        },
+        {
+          "term": "deferred tax",
+          "pos": "noun",
+          "translation_fr": "impôt différé",
+          "definition_en": "Tax that will be paid or recovered in the future because of timing differences.",
+          "explanation_fr": "Très courant. Le « deferred tax » naît des écarts temporaires entre règles comptables et fiscales.",
+          "example_en": "We recorded a deferred tax liability on the revaluation.",
+          "example_fr": "Nous avons enregistré un impôt différé passif sur la réévaluation."
+        },
+        {
+          "term": "tax provision",
+          "pos": "noun",
+          "translation_fr": "provision pour impôt",
+          "definition_en": "An amount set aside for tax that will probably be paid.",
+          "explanation_fr": "Très courant. La « tax provision » anticipe un impôt probable (litige fiscal, impôt de l'exercice).",
+          "example_en": "The tax provision covers the ongoing dispute.",
+          "example_fr": "La provision pour impôt couvre le litige en cours."
+        },
+        {
+          "term": "effective tax rate",
+          "pos": "noun",
+          "translation_fr": "taux effectif d'imposition",
+          "definition_en": "The tax actually paid as a percentage of profit before tax.",
+          "explanation_fr": "Très courant. L'« effective tax rate » diffère du taux légal à cause des exonérations, crédits et charges non déductibles.",
+          "example_en": "Our effective tax rate fell to 22 percent.",
+          "example_fr": "Notre taux effectif d'imposition est tombé à 22 pour cent."
+        },
+        {
+          "term": "tax loss carryforward",
+          "pos": "noun",
+          "translation_fr": "report déficitaire",
+          "definition_en": "Using past losses to reduce future taxable profit.",
+          "explanation_fr": "Plus rare, mais utile. Le « tax loss carryforward » permet d'imputer les pertes passées sur les bénéfices futurs.",
+          "example_en": "The tax loss carryforward will reduce tax for three years.",
+          "example_fr": "Le report déficitaire réduira l'impôt pendant trois ans."
+        },
+        {
+          "term": "temporary difference",
+          "pos": "noun",
+          "translation_fr": "différence temporaire",
+          "definition_en": "A difference between accounting value and tax value that will reverse later.",
+          "explanation_fr": "Plus rare, mais utile. La « temporary difference » (ex. amortissement fiscal accéléré) crée un impôt différé.",
+          "example_en": "Fast tax depreciation creates a temporary difference.",
+          "example_fr": "L'amortissement fiscal accéléré crée une différence temporaire."
+        },
+        {
+          "term": "tax credit",
+          "pos": "noun",
+          "translation_fr": "crédit d'impôt",
+          "definition_en": "An amount subtracted directly from the tax you owe.",
+          "explanation_fr": "Très courant. Le « tax credit » réduit directement l'impôt (ex. pour la recherche ou l'embauche).",
+          "example_en": "We received a tax credit for training young workers.",
+          "example_fr": "Nous avons reçu un crédit d'impôt pour la formation de jeunes salariés."
+        },
+        {
+          "term": "tax charge",
+          "pos": "noun",
+          "translation_fr": "charge d'impôt",
+          "definition_en": "The total tax expense shown in the income statement.",
+          "explanation_fr": "Très courant. La « tax charge » = impôt exigible + impôt différé, au compte de résultat.",
+          "example_en": "The tax charge for the year is 300 million francs.",
+          "example_fr": "La charge d'impôt de l'exercice est de 300 millions de francs."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Accounting profit and taxable profit differ",
+          "fr": "Bénéfice comptable et bénéfice imposable diffèrent"
+        },
+        {
+          "en": "Past losses reduce future tax",
+          "fr": "Les pertes passées réduisent l'impôt futur"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Explaining the tax rate",
+          "lines": [
+            {
+              "speaker": "Investor",
+              "text": "The legal tax rate is 27 percent. Why is your effective tax rate only 19 percent?"
+            }
+          ],
+          "options": [
+            "We used a tax loss carryforward from previous years and received a tax credit for investment.",
+            "We did not pay all our taxes.",
+            "The rate is a mistake."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "Expliquer l'écart entre taux légal et taux effectif par des causes légales rassure les investisseurs."
+        }
+      ]
+    },
+    {
+      "title_en": "Compliance & disputes",
+      "terms": [
+        {
+          "term": "tax compliance",
+          "pos": "noun",
+          "translation_fr": "conformité fiscale",
+          "definition_en": "Following all tax laws and deadlines.",
+          "explanation_fr": "Très courant. La « tax compliance » : déclarer et payer correctement, dans les délais.",
+          "example_en": "Good tax compliance avoids costly penalties.",
+          "example_fr": "Une bonne conformité fiscale évite des pénalités coûteuses."
+        },
+        {
+          "term": "tax planning",
+          "pos": "noun",
+          "translation_fr": "optimisation fiscale (planification)",
+          "definition_en": "Organising activities legally to reduce tax.",
+          "explanation_fr": "Très courant. La « tax planning » est légale tant qu'elle respecte l'esprit de la loi.",
+          "example_en": "Tax planning is legal, tax evasion is not.",
+          "example_fr": "L'optimisation fiscale est légale, la fraude fiscale ne l'est pas."
+        },
+        {
+          "term": "tax avoidance",
+          "pos": "noun",
+          "translation_fr": "évasion fiscale (contournement légal)",
+          "definition_en": "Using legal loopholes to pay less tax, sometimes against the spirit of the law.",
+          "explanation_fr": "Très courant. La « tax avoidance » est légale mais de plus en plus contestée ; la « tax evasion » est une fraude.",
+          "example_en": "Aggressive tax avoidance damages a company's reputation.",
+          "example_fr": "L'évasion fiscale agressive nuit à la réputation d'une entreprise."
+        },
+        {
+          "term": "tax assessment",
+          "pos": "noun",
+          "translation_fr": "avis d'imposition (redressement)",
+          "definition_en": "An official decision on the amount of tax due.",
+          "explanation_fr": "Très courant. Le « tax assessment » fixe l'impôt dû ; après un contrôle, il peut s'agir d'un redressement.",
+          "example_en": "We received a tax assessment of 80 million francs.",
+          "example_fr": "Nous avons reçu un avis d'imposition de 80 millions de francs."
+        },
+        {
+          "term": "customs duty",
+          "pos": "noun",
+          "translation_fr": "droit de douane",
+          "definition_en": "A tax on goods imported into a country.",
+          "explanation_fr": "Très courant. Le « customs duty » s'applique aux importations, selon la nature et l'origine des biens.",
+          "example_en": "Customs duty on cars is very high.",
+          "example_fr": "Le droit de douane sur les voitures est très élevé."
+        },
+        {
+          "term": "excise duty",
+          "pos": "noun",
+          "translation_fr": "droit d'accise",
+          "definition_en": "A tax on specific goods such as alcohol, tobacco or fuel.",
+          "explanation_fr": "Plus rare, mais utile. L'« excise duty » frappe certains produits (boissons, tabac, carburant).",
+          "example_en": "The government raised the excise duty on cigarettes.",
+          "example_fr": "Le gouvernement a augmenté le droit d'accise sur les cigarettes."
+        },
+        {
+          "term": "tax inspector",
+          "pos": "noun",
+          "translation_fr": "inspecteur des impôts",
+          "definition_en": "A government official who checks tax returns.",
+          "explanation_fr": "Très courant. Le « tax inspector » mène les contrôles et peut proposer des redressements.",
+          "example_en": "The tax inspector asked for our bank statements.",
+          "example_fr": "L'inspecteur des impôts a demandé nos relevés bancaires."
+        },
+        {
+          "term": "tax ruling",
+          "pos": "noun",
+          "translation_fr": "rescrit fiscal",
+          "definition_en": "An official written answer from the tax office on how a rule applies to your case.",
+          "explanation_fr": "Plus rare, mais utile. Le « tax ruling » sécurise une opération : l'administration s'engage à l'avance sur son interprétation.",
+          "example_en": "We asked for a tax ruling before the merger.",
+          "example_fr": "Nous avons demandé un rescrit fiscal avant la fusion."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "We disagree with the assessment",
+          "fr": "Nous contestons l'avis d'imposition"
+        },
+        {
+          "en": "Keep every document for the inspector",
+          "fr": "Garde chaque document pour l'inspecteur"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Tax dispute",
+          "lines": [
+            {
+              "speaker": "Tax inspector",
+              "text": "We consider these expenses non-deductible and will add 50 million to your taxable income."
+            }
+          ],
+          "options": [
+            "We disagree. Here are the contracts and invoices proving these are business expenses. We will contest the assessment formally if needed.",
+            "Fine, we will pay whatever you want.",
+            "Let's discuss a private arrangement."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "On conteste avec des preuves et selon la procédure légale ; jamais d'« arrangement » privé, qui serait de la corruption."
+        }
+      ]
+    }
+  ]
+}

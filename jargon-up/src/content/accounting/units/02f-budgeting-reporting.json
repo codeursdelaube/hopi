@@ -1,0 +1,323 @@
+{
+  "level": "B1",
+  "title_en": "Budgeting & management reporting",
+  "title_fr": "Budgets et reporting de gestion",
+  "lessons": [
+    {
+      "title_en": "Building a budget",
+      "terms": [
+        {
+          "term": "budget cycle",
+          "pos": "noun",
+          "translation_fr": "cycle budgétaire",
+          "definition_en": "The yearly process of preparing, approving and monitoring a budget.",
+          "explanation_fr": "Très courant. Le « budget cycle » : préparation, validation, suivi, révision.",
+          "example_en": "The budget cycle starts in September.",
+          "example_fr": "Le cycle budgétaire commence en septembre."
+        },
+        {
+          "term": "assumption",
+          "pos": "noun",
+          "translation_fr": "hypothèse",
+          "definition_en": "Something you accept as true to build a forecast.",
+          "explanation_fr": "Très courant. Une « assumption » (inflation de 3 %, prix du carburant…) doit être écrite et justifiée.",
+          "example_en": "Our main assumption is 5 percent sales growth.",
+          "example_fr": "Notre hypothèse principale est une croissance des ventes de 5 pour cent."
+        },
+        {
+          "term": "budget holder",
+          "pos": "noun",
+          "translation_fr": "responsable budgétaire",
+          "definition_en": "The manager responsible for a budget and its spending.",
+          "explanation_fr": "Plus rare, mais utile. Le « budget holder » répond des dépenses de son service.",
+          "example_en": "Each budget holder must explain big differences.",
+          "example_fr": "Chaque responsable budgétaire doit expliquer les grands écarts."
+        },
+        {
+          "term": "zero-based budgeting",
+          "pos": "noun",
+          "translation_fr": "budget base zéro",
+          "definition_en": "Building a budget from zero, justifying every expense, instead of copying last year.",
+          "explanation_fr": "Plus rare, mais utile. Le « zero-based budgeting » oblige à justifier chaque dépense, sans reconduction automatique.",
+          "example_en": "Zero-based budgeting cut our travel costs.",
+          "example_fr": "Le budget base zéro a réduit nos frais de déplacement."
+        },
+        {
+          "term": "flexible budget",
+          "pos": "noun",
+          "translation_fr": "budget flexible",
+          "definition_en": "A budget that changes with the actual level of activity.",
+          "explanation_fr": "Plus rare, mais utile. Le « flexible budget » ajuste les coûts variables au volume réellement produit.",
+          "example_en": "The flexible budget shows the real cost of producing more.",
+          "example_fr": "Le budget flexible montre le vrai coût d'une production plus élevée."
+        },
+        {
+          "term": "bottom-up",
+          "pos": "adjective",
+          "translation_fr": "ascendant (du terrain vers la direction)",
+          "definition_en": "Built from the details of each team, then added together.",
+          "explanation_fr": "Très courant. Un budget « bottom-up » part des équipes ; un budget « top-down » part de la direction.",
+          "example_en": "We prepare a bottom-up budget with each department.",
+          "example_fr": "Nous préparons un budget ascendant avec chaque service."
+        },
+        {
+          "term": "headcount",
+          "pos": "noun",
+          "translation_fr": "effectif",
+          "definition_en": "The number of people employed.",
+          "explanation_fr": "Très courant. Le « headcount » est l'effectif : souvent le premier poste de coût.",
+          "example_en": "Our headcount will grow from 20 to 25.",
+          "example_fr": "Notre effectif passera de 20 à 25 personnes."
+        },
+        {
+          "term": "top-down",
+          "pos": "adjective",
+          "translation_fr": "descendant (fixé par la direction)",
+          "definition_en": "Decided by top management and passed down to teams.",
+          "explanation_fr": "Très courant. Un objectif « top-down » est fixé d'en haut, puis réparti entre les services.",
+          "example_en": "The CEO set a top-down target of 10 percent growth.",
+          "example_fr": "Le PDG a fixé un objectif descendant de 10 pour cent de croissance."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Every expense must be justified",
+          "fr": "Chaque dépense doit être justifiée"
+        },
+        {
+          "en": "Write down your assumptions",
+          "fr": "Écris tes hypothèses"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Budget meeting",
+          "lines": [
+            {
+              "speaker": "Finance director",
+              "text": "Why does your department ask for 20 percent more next year?"
+            }
+          ],
+          "options": [
+            "Our headcount goes from 5 to 6, and our main assumption is 8 percent inflation on supplies.",
+            "Because we always ask for more.",
+            "We copied last year and added 20."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "Un budget convaincant s'appuie sur des hypothèses chiffrées et des causes précises."
+        }
+      ]
+    },
+    {
+      "title_en": "Forecasting",
+      "terms": [
+        {
+          "term": "rolling forecast",
+          "pos": "noun",
+          "translation_fr": "prévision glissante",
+          "definition_en": "A forecast updated regularly to always cover the next 12 months.",
+          "explanation_fr": "Très courant. Le « rolling forecast » se met à jour chaque mois ou trimestre : plus réactif qu'un budget figé.",
+          "example_en": "We update the rolling forecast every quarter.",
+          "example_fr": "Nous mettons à jour la prévision glissante chaque trimestre."
+        },
+        {
+          "term": "full-year forecast",
+          "pos": "noun",
+          "translation_fr": "prévision annuelle (atterrissage)",
+          "definition_en": "The expected result for the whole year, based on actual figures so far.",
+          "explanation_fr": "Très courant. Le « full-year forecast » (atterrissage) combine le réel à date et la prévision du reste de l'année.",
+          "example_en": "The full-year forecast shows a small profit.",
+          "example_fr": "La prévision annuelle montre un léger bénéfice."
+        },
+        {
+          "term": "year-to-date",
+          "pos": "adjective",
+          "translation_fr": "cumulé depuis le début de l'année",
+          "definition_en": "From the start of the year until today.",
+          "explanation_fr": "Très courant. « Year-to-date » (YTD) : depuis le 1er janvier jusqu'à aujourd'hui.",
+          "example_en": "Year-to-date sales are above budget.",
+          "example_fr": "Les ventes cumulées depuis le début de l'année dépassent le budget."
+        },
+        {
+          "term": "run rate",
+          "pos": "noun",
+          "translation_fr": "rythme annualisé",
+          "definition_en": "A projection of yearly results based on current performance.",
+          "explanation_fr": "Plus rare, mais utile. Le « run rate » extrapole sur 12 mois les chiffres actuels (ex. ventes de mars × 12).",
+          "example_en": "At the current run rate, we will sell 600 cars this year.",
+          "example_fr": "Au rythme actuel, nous vendrons 600 voitures cette année."
+        },
+        {
+          "term": "best case",
+          "pos": "noun",
+          "translation_fr": "hypothèse haute (meilleur scénario)",
+          "definition_en": "The most positive possible outcome.",
+          "explanation_fr": "Très courant. Le « best case » est le scénario optimiste.",
+          "example_en": "In the best case, profit will double.",
+          "example_fr": "Dans le meilleur des cas, le bénéfice doublera."
+        },
+        {
+          "term": "sensitivity analysis",
+          "pos": "noun",
+          "translation_fr": "analyse de sensibilité",
+          "definition_en": "Testing how results change when one assumption changes.",
+          "explanation_fr": "Plus rare, mais utile. La « sensitivity analysis » répond à : « et si le prix baisse de 10 % ? ».",
+          "example_en": "The sensitivity analysis shows that fuel prices matter most.",
+          "example_fr": "L'analyse de sensibilité montre que le prix du carburant compte le plus."
+        },
+        {
+          "term": "scenario",
+          "pos": "noun",
+          "translation_fr": "scénario",
+          "definition_en": "A possible future situation used for planning.",
+          "explanation_fr": "Très courant. Un « scenario » décrit une situation possible : optimiste, central, pessimiste.",
+          "example_en": "In the central scenario, sales grow by 5 percent.",
+          "example_fr": "Dans le scénario central, les ventes progressent de 5 pour cent."
+        },
+        {
+          "term": "worst case",
+          "pos": "noun",
+          "translation_fr": "hypothèse basse (pire scénario)",
+          "definition_en": "The most negative possible outcome.",
+          "explanation_fr": "Très courant. Le « worst case » prépare l'entreprise au pire : de combien de trésorerie aurait-on besoin ?",
+          "example_en": "In the worst case, we lose our biggest client.",
+          "example_fr": "Dans le pire des cas, nous perdons notre plus gros client."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Plan for the worst case",
+          "fr": "Prépare-toi au pire scénario"
+        },
+        {
+          "en": "Update the forecast every month",
+          "fr": "Mets à jour la prévision chaque mois"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Board question",
+          "lines": [
+            {
+              "speaker": "Board member",
+              "text": "What happens if our biggest customer leaves?"
+            }
+          ],
+          "options": [
+            "In that worst case scenario, sales fall by 30 percent, but our cash covers eight months of costs.",
+            "That will never happen.",
+            "We have no idea."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "« In that worst case scenario » = « Dans ce pire scénario ». Les administrateurs attendent un chiffrage, pas un espoir."
+        }
+      ]
+    },
+    {
+      "title_en": "Management reports",
+      "terms": [
+        {
+          "term": "management accounts",
+          "pos": "noun",
+          "translation_fr": "comptes de gestion (reporting mensuel)",
+          "definition_en": "Internal financial reports prepared for managers, often every month.",
+          "explanation_fr": "Très courant. Les « management accounts » servent à piloter, à la différence des comptes annuels destinés au public.",
+          "example_en": "The management accounts are ready on the fifth day of each month.",
+          "example_fr": "Les comptes de gestion sont prêts le cinquième jour de chaque mois."
+        },
+        {
+          "term": "KPI",
+          "pos": "noun",
+          "translation_fr": "indicateur clé de performance (KPI)",
+          "definition_en": "Key Performance Indicator: a number used to measure success.",
+          "explanation_fr": "Très courant. Un « KPI » suit l'essentiel : marge, délai de paiement, panier moyen…",
+          "example_en": "Gross margin is our most important KPI.",
+          "example_fr": "La marge brute est notre KPI le plus important."
+        },
+        {
+          "term": "monthly report",
+          "pos": "noun",
+          "translation_fr": "rapport mensuel",
+          "definition_en": "A report produced every month about results and activity.",
+          "explanation_fr": "Très courant. Le « monthly report » présente chiffres, écarts et commentaires du mois.",
+          "example_en": "Send the monthly report to the directors.",
+          "example_fr": "Envoie le rapport mensuel aux directeurs."
+        },
+        {
+          "term": "favourable variance",
+          "pos": "noun",
+          "translation_fr": "écart favorable",
+          "definition_en": "A difference from budget that improves profit.",
+          "explanation_fr": "Très courant. Une « favourable variance » : plus de ventes ou moins de coûts que prévu.",
+          "example_en": "Lower fuel prices created a favourable variance.",
+          "example_fr": "La baisse du prix du carburant a créé un écart favorable.",
+          "accept": ["favorable variance"]
+        },
+        {
+          "term": "adverse variance",
+          "pos": "noun",
+          "translation_fr": "écart défavorable",
+          "definition_en": "A difference from budget that reduces profit.",
+          "explanation_fr": "Très courant. Une « adverse variance » : moins de ventes ou plus de coûts que prévu.",
+          "example_en": "Higher rent created an adverse variance.",
+          "example_fr": "La hausse du loyer a créé un écart défavorable."
+        },
+        {
+          "term": "burn rate",
+          "pos": "noun",
+          "translation_fr": "vitesse de consommation de trésorerie",
+          "definition_en": "How fast a company spends its cash each month.",
+          "explanation_fr": "Plus rare, mais utile. Le « burn rate » est crucial pour les startups non rentables.",
+          "example_en": "Our burn rate is 15 million francs a month.",
+          "example_fr": "Notre consommation de trésorerie est de 15 millions de francs par mois."
+        },
+        {
+          "term": "commentary",
+          "pos": "noun",
+          "translation_fr": "commentaire (analyse des écarts)",
+          "definition_en": "Written explanation of the figures in a report.",
+          "explanation_fr": "Plus rare, mais utile. La « commentary » explique les chiffres : sans elle, un tableau ne sert pas à décider.",
+          "example_en": "Add a short commentary under each table.",
+          "example_fr": "Ajoute un court commentaire sous chaque tableau."
+        },
+        {
+          "term": "cash runway",
+          "pos": "noun",
+          "translation_fr": "autonomie de trésorerie",
+          "definition_en": "How many months a company can survive with its current cash.",
+          "explanation_fr": "Plus rare, mais utile. La « cash runway » = trésorerie ÷ consommation mensuelle.",
+          "example_en": "We have a cash runway of ten months.",
+          "example_fr": "Nous avons une autonomie de trésorerie de dix mois."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Explain every big variance",
+          "fr": "Explique chaque écart important"
+        },
+        {
+          "en": "The numbers tell a story",
+          "fr": "Les chiffres racontent une histoire"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Monthly review",
+          "lines": [
+            {
+              "speaker": "CEO",
+              "text": "Costs are 8 million above budget. What happened?"
+            }
+          ],
+          "options": [
+            "It is an adverse variance on transport: fuel prices rose 20 percent. I suggest we renegotiate with the carrier.",
+            "It is the budget's fault.",
+            "I don't know, it's just numbers."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "Une bonne analyse d'écart donne la cause et propose une action."
+        }
+      ]
+    }
+  ]
+}

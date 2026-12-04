@@ -1,0 +1,322 @@
+{
+  "level": "B2",
+  "title_en": "Tech careers & leadership",
+  "title_fr": "Carrière et leadership dans la tech",
+  "lessons": [
+    {
+      "title_en": "Growing as an engineer",
+      "terms": [
+        {
+          "term": "senior engineer",
+          "pos": "noun",
+          "translation_fr": "ingénieur senior",
+          "definition_en": "An experienced developer who solves complex problems and guides others.",
+          "explanation_fr": "Très courant. Un « senior engineer » ne code pas seulement mieux : il aide l'équipe à prendre de bonnes décisions.",
+          "example_en": "A senior engineer reviews the architecture.",
+          "example_fr": "Un ingénieur senior relit l'architecture."
+        },
+        {
+          "term": "tech lead",
+          "pos": "noun",
+          "translation_fr": "responsable technique (tech lead)",
+          "definition_en": "The person who leads the technical choices of a team.",
+          "explanation_fr": "Très courant. Le « tech lead » guide les choix techniques et la qualité du code de l'équipe.",
+          "example_en": "The tech lead chose the database.",
+          "example_fr": "Le responsable technique a choisi la base de données."
+        },
+        {
+          "term": "mentor",
+          "pos": "noun",
+          "translation_fr": "mentor",
+          "definition_en": "An experienced person who advises and supports someone less experienced.",
+          "explanation_fr": "Très courant. Un « mentor » partage son expérience : précieux pour progresser vite.",
+          "example_en": "My mentor helped me prepare for the interview.",
+          "example_fr": "Mon mentor m'a aidé à préparer l'entretien."
+        },
+        {
+          "term": "career ladder",
+          "pos": "noun",
+          "translation_fr": "grille d'évolution",
+          "definition_en": "The levels of a career path and what is expected at each level.",
+          "explanation_fr": "Plus rare, mais utile. La « career ladder » (junior, confirmé, senior, staff…) dit ce qu'il faut démontrer pour monter.",
+          "example_en": "The career ladder explains how to become senior.",
+          "example_fr": "La grille d'évolution explique comment devenir senior."
+        },
+        {
+          "term": "promotion",
+          "pos": "noun",
+          "translation_fr": "promotion",
+          "definition_en": "A move to a higher position or level.",
+          "explanation_fr": "Très courant. La « promotion » récompense un niveau déjà démontré, pas seulement l'ancienneté.",
+          "example_en": "She got a promotion after leading the project.",
+          "example_fr": "Elle a obtenu une promotion après avoir mené le projet."
+        },
+        {
+          "term": "side project",
+          "pos": "noun",
+          "translation_fr": "projet personnel",
+          "definition_en": "A personal project you build outside your main job.",
+          "explanation_fr": "Très courant. Le « side project » permet d'apprendre et de montrer ses compétences.",
+          "example_en": "My side project became a real startup.",
+          "example_fr": "Mon projet personnel est devenu une vraie startup."
+        },
+        {
+          "term": "portfolio",
+          "pos": "noun",
+          "translation_fr": "portfolio",
+          "definition_en": "A collection of your best work, shown to employers or clients.",
+          "explanation_fr": "Très courant. Le « portfolio » (sites, applis, code sur GitHub) prouve ce que tu sais faire.",
+          "example_en": "Put your best apps in your portfolio.",
+          "example_fr": "Mets tes meilleures applis dans ton portfolio."
+        },
+        {
+          "term": "impostor syndrome",
+          "pos": "noun",
+          "translation_fr": "syndrome de l'imposteur",
+          "definition_en": "The feeling that you are not good enough, despite your success.",
+          "explanation_fr": "Plus rare, mais utile. L'« impostor syndrome » touche même les meilleurs : en parler aide beaucoup.",
+          "example_en": "Many developers suffer from impostor syndrome.",
+          "example_fr": "Beaucoup de développeurs souffrent du syndrome de l'imposteur."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Never stop learning",
+          "fr": "N'arrête jamais d'apprendre"
+        },
+        {
+          "en": "Show your work to the world",
+          "fr": "Montre ton travail au monde"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Career advice",
+          "lines": [
+            {
+              "speaker": "Junior developer",
+              "text": "I want to become senior in three years. What should I do?"
+            }
+          ],
+          "options": [
+            "Find a mentor, read the career ladder and take on projects with more responsibility.",
+            "Just wait, it comes with age.",
+            "Change jobs every month."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "« Find a mentor and take on more responsibility » = « Trouve un mentor et prends plus de responsabilités ». La séniorité se démontre."
+        }
+      ]
+    },
+    {
+      "title_en": "Team practices",
+      "terms": [
+        {
+          "term": "pair programming",
+          "pos": "noun",
+          "translation_fr": "programmation en binôme",
+          "definition_en": "Two developers working together on the same code at the same time.",
+          "explanation_fr": "Très courant. Le « pair programming » : un code, l'autre relit et réfléchit. Idéal pour former et éviter les bugs.",
+          "example_en": "We use pair programming to train new developers.",
+          "example_fr": "Nous utilisons la programmation en binôme pour former les nouveaux développeurs."
+        },
+        {
+          "term": "code ownership",
+          "pos": "noun",
+          "translation_fr": "propriété du code",
+          "definition_en": "Responsibility of a person or team for a part of the code.",
+          "explanation_fr": "Plus rare, mais utile. La « code ownership » dit qui répond d'une partie du code (relecture, maintenance).",
+          "example_en": "Clear code ownership speeds up reviews.",
+          "example_fr": "Une propriété du code claire accélère les relectures."
+        },
+        {
+          "term": "knowledge sharing",
+          "pos": "noun",
+          "translation_fr": "partage de connaissances",
+          "definition_en": "Spreading know-how inside a team, through docs, talks or pairing.",
+          "explanation_fr": "Très courant. Le « knowledge sharing » évite qu'une seule personne sache tout.",
+          "example_en": "We have a knowledge sharing session every Friday.",
+          "example_fr": "Nous avons une séance de partage de connaissances chaque vendredi."
+        },
+        {
+          "term": "on-call",
+          "pos": "adjective",
+          "translation_fr": "d'astreinte",
+          "definition_en": "Available outside working hours to fix urgent problems.",
+          "explanation_fr": "Très courant. Être « on-call » = d'astreinte : on répond aux alertes la nuit ou le week-end, à tour de rôle.",
+          "example_en": "I am on-call this weekend.",
+          "example_fr": "Je suis d'astreinte ce week-end."
+        },
+        {
+          "term": "bus factor",
+          "pos": "noun",
+          "translation_fr": "facteur bus",
+          "definition_en": "The number of people who could disappear before a project stops.",
+          "explanation_fr": "Plus rare, mais utile. Le « bus factor » mesure la dépendance aux personnes : 1 = danger.",
+          "example_en": "Our bus factor is one, only Kofi knows the server.",
+          "example_fr": "Notre facteur bus est de un : seul Kofi connaît le serveur."
+        },
+        {
+          "term": "one-on-one",
+          "pos": "noun",
+          "translation_fr": "entretien individuel (one-on-one)",
+          "definition_en": "A regular private meeting between a manager and a team member.",
+          "explanation_fr": "Très courant. Le « one-on-one » hebdomadaire sert à parler progrès, blocages et bien-être.",
+          "example_en": "We discussed my goals in our one-on-one.",
+          "example_fr": "Nous avons parlé de mes objectifs pendant notre entretien individuel."
+        },
+        {
+          "term": "burnout",
+          "pos": "noun",
+          "translation_fr": "épuisement professionnel (burn-out)",
+          "definition_en": "Extreme tiredness caused by too much stress at work for a long time.",
+          "explanation_fr": "Très courant. Le « burnout » guette les équipes en surcharge permanente. La prévention commence par des délais réalistes.",
+          "example_en": "Too many night releases can lead to burnout.",
+          "example_fr": "Trop de mises en production de nuit peuvent mener à l'épuisement."
+        },
+        {
+          "term": "performance review",
+          "pos": "noun",
+          "translation_fr": "entretien d'évaluation",
+          "definition_en": "A formal meeting to assess an employee's work, often once or twice a year.",
+          "explanation_fr": "Très courant. La « performance review » fait le bilan : réussites, axes de progrès, objectifs.",
+          "example_en": "My performance review is next week.",
+          "example_fr": "Mon entretien d'évaluation a lieu la semaine prochaine."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Share what you know",
+          "fr": "Partage ce que tu sais"
+        },
+        {
+          "en": "Take care of your team",
+          "fr": "Prends soin de ton équipe"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Risky dependency",
+          "lines": [
+            {
+              "speaker": "Manager",
+              "text": "Only Kofi knows how the payment server works. He is on holiday next month."
+            }
+          ],
+          "options": [
+            "Our bus factor is too low. Kofi should document the server and pair with someone before he leaves.",
+            "Let's cancel Kofi's holiday.",
+            "Let's hope nothing breaks."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "« Our bus factor is too low » = « Notre facteur bus est trop faible ». La solution : documenter et partager les connaissances."
+        }
+      ]
+    },
+    {
+      "title_en": "Hiring & job offers",
+      "terms": [
+        {
+          "term": "technical interview",
+          "pos": "noun",
+          "translation_fr": "entretien technique",
+          "definition_en": "A job interview that tests your technical skills.",
+          "explanation_fr": "Très courant. Le « technical interview » évalue ta façon de raisonner, pas seulement la bonne réponse.",
+          "example_en": "Explain your thinking during the technical interview.",
+          "example_fr": "Explique ton raisonnement pendant l'entretien technique."
+        },
+        {
+          "term": "coding challenge",
+          "pos": "noun",
+          "translation_fr": "exercice de code",
+          "definition_en": "A programming problem to solve during a hiring process.",
+          "explanation_fr": "Très courant. Le « coding challenge » : résoudre un problème en temps limité, souvent en ligne.",
+          "example_en": "The coding challenge took two hours.",
+          "example_fr": "L'exercice de code a duré deux heures."
+        },
+        {
+          "term": "take-home assignment",
+          "pos": "noun",
+          "translation_fr": "exercice à faire chez soi",
+          "definition_en": "A project you complete at home and send to the company.",
+          "explanation_fr": "Plus rare, mais utile. Le « take-home assignment » est un petit projet à rendre sous quelques jours.",
+          "example_en": "The take-home assignment was a small to-do app.",
+          "example_fr": "L'exercice à faire chez soi était une petite appli de tâches."
+        },
+        {
+          "term": "whiteboard interview",
+          "pos": "noun",
+          "translation_fr": "entretien au tableau",
+          "definition_en": "An interview where you solve problems on a board in front of the interviewers.",
+          "explanation_fr": "Plus rare, mais utile. Le « whiteboard interview » : coder ou dessiner une solution au tableau, à voix haute.",
+          "example_en": "I was nervous during the whiteboard interview.",
+          "example_fr": "J'étais nerveux pendant l'entretien au tableau."
+        },
+        {
+          "term": "referral",
+          "pos": "noun",
+          "translation_fr": "recommandation (cooptation)",
+          "definition_en": "When an employee recommends someone for a job.",
+          "explanation_fr": "Très courant. La « referral » (cooptation) est souvent le chemin le plus rapide vers un poste.",
+          "example_en": "I got the interview through a referral.",
+          "example_fr": "J'ai obtenu l'entretien grâce à une recommandation."
+        },
+        {
+          "term": "stock options",
+          "pos": "noun",
+          "translation_fr": "options sur actions (stock options)",
+          "definition_en": "The right to buy company shares later at a fixed price.",
+          "explanation_fr": "Plus rare, mais utile. Les « stock options » peuvent valoir beaucoup… ou rien : renseigne-toi sur les conditions.",
+          "example_en": "The startup offered stock options instead of a high salary.",
+          "example_fr": "La startup a proposé des stock options au lieu d'un salaire élevé."
+        },
+        {
+          "term": "relocation",
+          "pos": "noun",
+          "translation_fr": "relocalisation (déménagement pour le poste)",
+          "definition_en": "Moving to another city or country for a job.",
+          "explanation_fr": "Très courant. La « relocation » est parfois prise en charge par l'employeur : billets, logement, visa.",
+          "example_en": "The company pays for the relocation to Kigali.",
+          "example_fr": "L'entreprise paie le déménagement à Kigali."
+        },
+        {
+          "term": "signing bonus",
+          "pos": "noun",
+          "translation_fr": "prime de bienvenue",
+          "definition_en": "Money paid when you accept a job offer.",
+          "explanation_fr": "Plus rare, mais utile. Le « signing bonus » est une prime versée à la signature du contrat.",
+          "example_en": "They added a signing bonus to convince me.",
+          "example_fr": "Ils ont ajouté une prime de bienvenue pour me convaincre."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Think aloud during the interview",
+          "fr": "Réfléchis à voix haute pendant l'entretien"
+        },
+        {
+          "en": "I would like to negotiate the offer",
+          "fr": "J'aimerais négocier l'offre"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Job offer",
+          "lines": [
+            {
+              "speaker": "Recruiter",
+              "text": "We are happy to offer you the job. What do you think of the salary?"
+            }
+          ],
+          "options": [
+            "Thank you, I am very interested. Could we discuss the salary based on my experience and the market rate?",
+            "I accept anything.",
+            "I need two years to think."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "« Could we discuss the salary based on the market rate? » = « Pourrions-nous discuter du salaire selon le prix du marché ? ». Une négociation polie et argumentée."
+        }
+      ]
+    }
+  ]
+}

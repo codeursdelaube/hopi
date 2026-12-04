@@ -1,0 +1,322 @@
+{
+  "level": "A2",
+  "title_en": "Your first web page: HTML, CSS & JavaScript",
+  "title_fr": "Ta première page web : HTML, CSS et JavaScript",
+  "lessons": [
+    {
+      "title_en": "HTML basics",
+      "terms": [
+        {
+          "term": "HTML",
+          "pos": "noun",
+          "translation_fr": "HTML",
+          "definition_en": "The language used to build the structure of web pages.",
+          "explanation_fr": "Très courant. L'« HTML » décrit le contenu d'une page : titres, paragraphes, images, liens.",
+          "example_en": "Every web page is written in HTML.",
+          "example_fr": "Chaque page web est écrite en HTML."
+        },
+        {
+          "term": "element",
+          "pos": "noun",
+          "translation_fr": "élément",
+          "definition_en": "One part of a web page, such as a title, a paragraph or an image.",
+          "explanation_fr": "Très courant. Un « element » HTML est une brique de la page : <p>, <img>, <button>…",
+          "example_en": "Each element has an opening and a closing part.",
+          "example_fr": "Chaque élément a une partie ouvrante et une partie fermante."
+        },
+        {
+          "term": "attribute",
+          "pos": "noun",
+          "translation_fr": "attribut",
+          "definition_en": "Extra information inside an HTML tag, such as href or alt.",
+          "explanation_fr": "Très courant. Un « attribute » précise un élément : href pour un lien, alt pour une image.",
+          "example_en": "The alt attribute describes the image.",
+          "example_fr": "L'attribut alt décrit l'image."
+        },
+        {
+          "term": "heading",
+          "pos": "noun",
+          "translation_fr": "titre (de section)",
+          "definition_en": "A title in a page, from h1 (biggest) to h6.",
+          "explanation_fr": "Très courant. Un « heading » est un titre : un seul h1 par page, puis h2, h3…",
+          "example_en": "Use one main heading per page.",
+          "example_fr": "Utilise un seul titre principal par page."
+        },
+        {
+          "term": "hyperlink",
+          "pos": "noun",
+          "translation_fr": "lien hypertexte",
+          "definition_en": "Text or an image you click to go to another page.",
+          "explanation_fr": "Très courant. Un « hyperlink » (ou simplement « link ») mène vers une autre page.",
+          "example_en": "Add a hyperlink to the contact page.",
+          "example_fr": "Ajoute un lien vers la page de contact."
+        },
+        {
+          "term": "closing tag",
+          "pos": "noun",
+          "translation_fr": "balise fermante",
+          "definition_en": "The tag that ends an element, with a slash, such as </p>.",
+          "explanation_fr": "Plus rare, mais utile. La « closing tag » ferme l'élément. L'oublier casse souvent la mise en page.",
+          "example_en": "You forgot the closing tag of the paragraph.",
+          "example_fr": "Tu as oublié la balise fermante du paragraphe."
+        },
+        {
+          "term": "form",
+          "pos": "noun",
+          "translation_fr": "formulaire",
+          "definition_en": "A part of a page where users type and send information.",
+          "explanation_fr": "Très courant. Un « form » collecte des données : contact, inscription, paiement.",
+          "example_en": "The contact form sends an email to the team.",
+          "example_fr": "Le formulaire de contact envoie un e-mail à l'équipe."
+        },
+        {
+          "term": "markup",
+          "pos": "noun",
+          "translation_fr": "balisage",
+          "definition_en": "The tags that describe the structure of a document.",
+          "explanation_fr": "Plus rare, mais utile. Le « markup » désigne le code de balises (HTML est un « markup language »).",
+          "example_en": "Clean markup helps search engines.",
+          "example_fr": "Un balisage propre aide les moteurs de recherche."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Every page needs a title",
+          "fr": "Chaque page a besoin d'un titre"
+        },
+        {
+          "en": "Close each tag you open",
+          "fr": "Ferme chaque balise que tu ouvres"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Code review",
+          "lines": [
+            {
+              "speaker": "Senior developer",
+              "text": "Your image has no alt attribute."
+            }
+          ],
+          "options": [
+            "Thanks, I will add an alt attribute to describe it.",
+            "Images do not need descriptions.",
+            "I will delete the image."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "« I will add an alt attribute » = « Je vais ajouter un attribut alt ». Il décrit l'image pour les personnes aveugles et pour Google."
+        }
+      ]
+    },
+    {
+      "title_en": "Styling with CSS",
+      "terms": [
+        {
+          "term": "CSS",
+          "pos": "noun",
+          "translation_fr": "CSS",
+          "definition_en": "The language used to style web pages: colours, fonts, layout.",
+          "explanation_fr": "Très courant. Le « CSS » gère l'apparence : couleurs, tailles, positions.",
+          "example_en": "Change the button colour in the CSS.",
+          "example_fr": "Change la couleur du bouton dans le CSS."
+        },
+        {
+          "term": "stylesheet",
+          "pos": "noun",
+          "translation_fr": "feuille de style",
+          "definition_en": "A file that contains the CSS rules of a website.",
+          "explanation_fr": "Très courant. Une « stylesheet » (fichier .css) rassemble les règles de style.",
+          "example_en": "Link the stylesheet in the head of the page.",
+          "example_fr": "Relie la feuille de style dans l'en-tête de la page."
+        },
+        {
+          "term": "selector",
+          "pos": "noun",
+          "translation_fr": "sélecteur",
+          "definition_en": "The part of a CSS rule that chooses which elements to style.",
+          "explanation_fr": "Très courant. Le « selector » cible les éléments : p, .menu, #header.",
+          "example_en": "This selector targets all the buttons.",
+          "example_fr": "Ce sélecteur cible tous les boutons."
+        },
+        {
+          "term": "class",
+          "pos": "noun",
+          "translation_fr": "classe",
+          "definition_en": "A name given to elements so you can style them together.",
+          "explanation_fr": "Très courant. Une « class » regroupe des éléments pour leur donner le même style.",
+          "example_en": "Add the class to every card.",
+          "example_fr": "Ajoute la classe à chaque carte."
+        },
+        {
+          "term": "responsive design",
+          "pos": "noun",
+          "translation_fr": "design adaptatif (responsive)",
+          "definition_en": "A design that adapts to every screen size, from phone to computer.",
+          "explanation_fr": "Très courant. Le « responsive design » adapte la page au téléphone, à la tablette et à l'ordinateur.",
+          "example_en": "Responsive design is essential for mobile users.",
+          "example_fr": "Le design adaptatif est indispensable pour les utilisateurs mobiles."
+        },
+        {
+          "term": "media query",
+          "pos": "noun",
+          "translation_fr": "requête média",
+          "definition_en": "A CSS rule that applies only to some screen sizes.",
+          "explanation_fr": "Plus rare, mais utile. Une « media query » change le style selon la largeur d'écran : c'est l'outil du responsive.",
+          "example_en": "Use a media query for screens under 600 pixels.",
+          "example_fr": "Utilise une requête média pour les écrans de moins de 600 pixels."
+        },
+        {
+          "term": "padding",
+          "pos": "noun",
+          "translation_fr": "marge intérieure (padding)",
+          "definition_en": "The space inside an element, between its content and its border.",
+          "explanation_fr": "Très courant. Le « padding » est l'espace intérieur ; la « margin » est l'espace extérieur.",
+          "example_en": "Add more padding inside the button.",
+          "example_fr": "Ajoute plus de marge intérieure dans le bouton."
+        },
+        {
+          "term": "flexbox",
+          "pos": "noun",
+          "translation_fr": "flexbox",
+          "definition_en": "A CSS system to place elements in rows or columns easily.",
+          "explanation_fr": "Plus rare, mais utile. « Flexbox » aligne et répartit des éléments en ligne ou en colonne.",
+          "example_en": "Use flexbox to center the logo.",
+          "example_fr": "Utilise flexbox pour centrer le logo."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "The page looks bad on my phone",
+          "fr": "La page s'affiche mal sur mon téléphone"
+        },
+        {
+          "en": "Change the colour of the title",
+          "fr": "Change la couleur du titre"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Client feedback",
+          "lines": [
+            {
+              "speaker": "Client",
+              "text": "The website is beautiful on my computer, but terrible on my phone."
+            }
+          ],
+          "options": [
+            "I will fix the responsive design with media queries for small screens.",
+            "Tell your customers to use a computer.",
+            "Phones are not important."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "« I will fix the responsive design » = « Je vais corriger l'affichage adaptatif ». La majorité des visiteurs viennent du téléphone."
+        }
+      ]
+    },
+    {
+      "title_en": "JavaScript basics",
+      "terms": [
+        {
+          "term": "JavaScript",
+          "pos": "noun",
+          "translation_fr": "JavaScript",
+          "definition_en": "The programming language that makes web pages interactive.",
+          "explanation_fr": "Très courant. Le « JavaScript » (JS) rend la page vivante : menus, formulaires, animations.",
+          "example_en": "JavaScript checks the form before sending it.",
+          "example_fr": "JavaScript vérifie le formulaire avant de l'envoyer."
+        },
+        {
+          "term": "script",
+          "pos": "noun",
+          "translation_fr": "script",
+          "definition_en": "A small program that runs in a page or on a computer.",
+          "explanation_fr": "Très courant. Un « script » est un petit programme qui automatise une action.",
+          "example_en": "The script loads at the end of the page.",
+          "example_fr": "Le script se charge à la fin de la page."
+        },
+        {
+          "term": "event",
+          "pos": "noun",
+          "translation_fr": "événement",
+          "definition_en": "An action that happens in the page, such as a click or a key press.",
+          "explanation_fr": "Très courant. Un « event » est une action de l'utilisateur (clic, saisie) à laquelle le code réagit.",
+          "example_en": "A click is the most common event.",
+          "example_fr": "Un clic est l'événement le plus courant."
+        },
+        {
+          "term": "DOM",
+          "pos": "noun",
+          "translation_fr": "DOM",
+          "definition_en": "Document Object Model: the structure of the page that JavaScript can change.",
+          "explanation_fr": "Plus rare, mais utile. Le « DOM » est l'arbre des éléments de la page, que JavaScript modifie.",
+          "example_en": "JavaScript adds the new message to the DOM.",
+          "example_fr": "JavaScript ajoute le nouveau message au DOM."
+        },
+        {
+          "term": "framework",
+          "pos": "noun",
+          "translation_fr": "framework (cadre de développement)",
+          "definition_en": "A ready-made set of tools and rules to build applications faster.",
+          "explanation_fr": "Très courant. Un « framework » (React, Angular, Laravel) fournit une structure pour coder plus vite.",
+          "example_en": "Which framework do you use for the frontend?",
+          "example_fr": "Quel framework utilises-tu pour le frontend ?"
+        },
+        {
+          "term": "callback",
+          "pos": "noun",
+          "translation_fr": "fonction de rappel (callback)",
+          "definition_en": "A function given to another function, to run later.",
+          "explanation_fr": "Plus rare, mais utile. Un « callback » est une fonction exécutée plus tard, par exemple après un clic.",
+          "example_en": "The callback runs when the data arrives.",
+          "example_fr": "La fonction de rappel s'exécute quand les données arrivent."
+        },
+        {
+          "term": "console",
+          "pos": "noun",
+          "translation_fr": "console",
+          "definition_en": "A tool in the browser that shows messages and errors from the code.",
+          "explanation_fr": "Très courant. La « console » (F12) affiche les erreurs JavaScript : le premier réflexe pour déboguer.",
+          "example_en": "Open the console to see the error.",
+          "example_fr": "Ouvre la console pour voir l'erreur."
+        },
+        {
+          "term": "async",
+          "pos": "adjective",
+          "translation_fr": "asynchrone",
+          "definition_en": "Describes code that waits for a result without blocking the page.",
+          "explanation_fr": "Plus rare, mais utile. « Async » = asynchrone : le code attend une réponse (réseau) sans figer la page.",
+          "example_en": "Use an async function to load the data.",
+          "example_fr": "Utilise une fonction asynchrone pour charger les données."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "The button does nothing when I click",
+          "fr": "Le bouton ne fait rien quand je clique"
+        },
+        {
+          "en": "Open the console to find the error",
+          "fr": "Ouvre la console pour trouver l'erreur"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Debugging together",
+          "lines": [
+            {
+              "speaker": "Junior developer",
+              "text": "My button does not work and I don't know why."
+            }
+          ],
+          "options": [
+            "Let's open the console and look for a JavaScript error.",
+            "Delete the button.",
+            "Buy a new computer."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "« Let's open the console » = « Ouvrons la console ». Les erreurs JavaScript y apparaissent en rouge."
+        }
+      ]
+    }
+  ]
+}

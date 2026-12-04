@@ -1,0 +1,322 @@
+{
+  "level": "A2",
+  "title_en": "Taxes for beginners",
+  "title_fr": "Premiers pas en fiscalité",
+  "lessons": [
+    {
+      "title_en": "The tax system",
+      "terms": [
+        {
+          "term": "tax office",
+          "pos": "noun",
+          "translation_fr": "centre des impôts",
+          "definition_en": "The government office that collects taxes.",
+          "explanation_fr": "Très courant. Le « tax office » (centre des impôts) reçoit déclarations et paiements.",
+          "example_en": "I went to the tax office to register my business.",
+          "example_fr": "Je suis allé au centre des impôts pour enregistrer mon entreprise."
+        },
+        {
+          "term": "tax ID number",
+          "pos": "noun",
+          "translation_fr": "numéro d'identification fiscale (NIF)",
+          "definition_en": "The number that identifies a person or a company for taxes.",
+          "explanation_fr": "Très courant. Le « tax ID number » (NIF) figure sur les factures et les déclarations.",
+          "example_en": "Write your tax ID number on every invoice.",
+          "example_fr": "Indique ton numéro d'identification fiscale sur chaque facture."
+        },
+        {
+          "term": "tax year",
+          "pos": "noun",
+          "translation_fr": "exercice fiscal (année fiscale)",
+          "definition_en": "The twelve-month period used for calculating taxes.",
+          "explanation_fr": "Très courant. Le « tax year » correspond souvent à l'année civile, mais pas toujours.",
+          "example_en": "The tax year ends on 31 December.",
+          "example_fr": "L'année fiscale se termine le 31 décembre."
+        },
+        {
+          "term": "tax rate",
+          "pos": "noun",
+          "translation_fr": "taux d'imposition",
+          "definition_en": "The percentage of income or value that is paid as tax.",
+          "explanation_fr": "Très courant. Le « tax rate » : par exemple une TVA à 18 %.",
+          "example_en": "The VAT tax rate is 18 percent.",
+          "example_fr": "Le taux de TVA est de 18 pour cent."
+        },
+        {
+          "term": "tax bracket",
+          "pos": "noun",
+          "translation_fr": "tranche d'imposition",
+          "definition_en": "A range of income taxed at a certain rate.",
+          "explanation_fr": "Plus rare, mais utile. Les « tax brackets » font monter le taux avec le revenu (impôt progressif).",
+          "example_en": "A pay rise moved her into a higher tax bracket.",
+          "example_fr": "Une augmentation l'a fait passer dans une tranche d'imposition supérieure."
+        },
+        {
+          "term": "withholding tax",
+          "pos": "noun",
+          "translation_fr": "retenue à la source",
+          "definition_en": "Tax taken directly from a payment before it is paid.",
+          "explanation_fr": "Plus rare, mais utile. La « withholding tax » est prélevée par celui qui paie (employeur, client) et reversée à l'État.",
+          "example_en": "The client deducted a withholding tax of 5 percent.",
+          "example_fr": "Le client a appliqué une retenue à la source de 5 pour cent."
+        },
+        {
+          "term": "taxpayer",
+          "pos": "noun",
+          "translation_fr": "contribuable",
+          "definition_en": "A person or company that pays tax.",
+          "explanation_fr": "Très courant. Le « taxpayer » est le contribuable, particulier ou entreprise.",
+          "example_en": "Every taxpayer must file a return.",
+          "example_fr": "Chaque contribuable doit faire une déclaration."
+        },
+        {
+          "term": "tax exemption",
+          "pos": "noun",
+          "translation_fr": "exonération fiscale",
+          "definition_en": "Permission not to pay a tax.",
+          "explanation_fr": "Très courant. La « tax exemption » dispense d'un impôt, souvent pour encourager une activité.",
+          "example_en": "Small farms enjoy a tax exemption.",
+          "example_fr": "Les petites exploitations bénéficient d'une exonération fiscale."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Every business must pay taxes",
+          "fr": "Chaque entreprise doit payer des impôts"
+        },
+        {
+          "en": "Keep your tax receipts for ten years",
+          "fr": "Garde tes reçus d'impôts pendant dix ans"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "New business",
+          "lines": [
+            {
+              "speaker": "Friend",
+              "text": "I just opened my shop. Do I need to do anything about taxes?"
+            }
+          ],
+          "options": [
+            "Yes, register at the tax office to get your tax ID number and ask which taxes apply to you.",
+            "No, small shops never pay taxes.",
+            "Wait until they find you."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "« Register at the tax office » = « Inscris-toi au centre des impôts ». S'enregistrer dès le début évite pénalités et redressements."
+        }
+      ]
+    },
+    {
+      "title_en": "VAT in practice",
+      "terms": [
+        {
+          "term": "input VAT",
+          "pos": "noun",
+          "translation_fr": "TVA déductible (sur achats)",
+          "definition_en": "The VAT a business pays on its purchases.",
+          "explanation_fr": "Très courant. L'« input VAT » payée sur les achats se déduit de la TVA collectée.",
+          "example_en": "We can recover the input VAT on our purchases.",
+          "example_fr": "Nous pouvons récupérer la TVA déductible sur nos achats."
+        },
+        {
+          "term": "output VAT",
+          "pos": "noun",
+          "translation_fr": "TVA collectée (sur ventes)",
+          "definition_en": "The VAT a business charges on its sales.",
+          "explanation_fr": "Très courant. L'« output VAT » est facturée aux clients et reversée à l'État.",
+          "example_en": "Output VAT minus input VAT is what we pay.",
+          "example_fr": "TVA collectée moins TVA déductible : voilà ce que nous payons."
+        },
+        {
+          "term": "VAT return",
+          "pos": "noun",
+          "translation_fr": "déclaration de TVA",
+          "definition_en": "The form a business sends to declare the VAT it charged and paid.",
+          "explanation_fr": "Très courant. La « VAT return » se dépose chaque mois ou trimestre selon le régime.",
+          "example_en": "The VAT return is due on the 15th of each month.",
+          "example_fr": "La déclaration de TVA est due le 15 de chaque mois."
+        },
+        {
+          "term": "VAT invoice",
+          "pos": "noun",
+          "translation_fr": "facture avec TVA",
+          "definition_en": "An invoice that shows the VAT amount and the tax numbers.",
+          "explanation_fr": "Très courant. La « VAT invoice » doit mentionner le taux, le montant de TVA et les numéros fiscaux.",
+          "example_en": "Ask the supplier for a proper VAT invoice.",
+          "example_fr": "Demande au fournisseur une vraie facture avec TVA."
+        },
+        {
+          "term": "gross amount",
+          "pos": "noun",
+          "translation_fr": "montant TTC (brut)",
+          "definition_en": "The amount including taxes.",
+          "explanation_fr": "Très courant. Le « gross amount » inclut la TVA (TTC).",
+          "example_en": "The gross amount is 118,000 francs.",
+          "example_fr": "Le montant TTC est de 118 000 francs."
+        },
+        {
+          "term": "zero-rated",
+          "pos": "adjective",
+          "translation_fr": "soumis au taux zéro",
+          "definition_en": "Taxed at a VAT rate of 0 percent.",
+          "explanation_fr": "Plus rare, mais utile. « Zero-rated » : TVA à 0 % (souvent les exportations), mais la TVA sur achats reste déductible.",
+          "example_en": "Exports are zero-rated.",
+          "example_fr": "Les exportations sont soumises au taux zéro."
+        },
+        {
+          "term": "net amount",
+          "pos": "noun",
+          "translation_fr": "montant HT (net)",
+          "definition_en": "The amount before taxes are added.",
+          "explanation_fr": "Très courant. Le « net amount » est le montant hors taxes (HT).",
+          "example_en": "The net amount is 100,000 francs before VAT.",
+          "example_fr": "Le montant HT est de 100 000 francs avant TVA."
+        },
+        {
+          "term": "VAT-registered",
+          "pos": "adjective",
+          "translation_fr": "assujetti à la TVA",
+          "definition_en": "Officially registered to charge and recover VAT.",
+          "explanation_fr": "Plus rare, mais utile. Une entreprise « VAT-registered » facture la TVA et peut la récupérer sur ses achats.",
+          "example_en": "Is your company VAT-registered?",
+          "example_fr": "Ton entreprise est-elle assujettie à la TVA ?"
+        }
+      ],
+      "sentences": [
+        {
+          "en": "The price includes VAT",
+          "fr": "Le prix inclut la TVA"
+        },
+        {
+          "en": "Send the VAT return before the deadline",
+          "fr": "Envoie la déclaration de TVA avant la date limite"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Price question",
+          "lines": [
+            {
+              "speaker": "Client",
+              "text": "Is your price of 100,000 francs with or without VAT?"
+            }
+          ],
+          "options": [
+            "That is the net amount. With 18 percent VAT, the gross amount is 118,000 francs.",
+            "VAT is not my problem.",
+            "It depends on the day."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "« That is the net amount » = « C'est le montant HT ». Toujours préciser HT ou TTC dans un devis."
+        }
+      ]
+    },
+    {
+      "title_en": "Deadlines & penalties",
+      "terms": [
+        {
+          "term": "filing deadline",
+          "pos": "noun",
+          "translation_fr": "date limite de déclaration",
+          "definition_en": "The last day to send a tax return.",
+          "explanation_fr": "Très courant. La « filing deadline » : après cette date, des pénalités s'appliquent.",
+          "example_en": "The filing deadline is 30 April.",
+          "example_fr": "La date limite de déclaration est le 30 avril."
+        },
+        {
+          "term": "late filing penalty",
+          "pos": "noun",
+          "translation_fr": "pénalité de retard (de déclaration)",
+          "definition_en": "A fine for sending a tax return after the deadline.",
+          "explanation_fr": "Très courant. La « late filing penalty » s'ajoute même si l'impôt finalement dû est faible.",
+          "example_en": "We paid a late filing penalty of 50,000 francs.",
+          "example_fr": "Nous avons payé une pénalité de retard de 50 000 francs."
+        },
+        {
+          "term": "tax receipt",
+          "pos": "noun",
+          "translation_fr": "quittance (reçu fiscal)",
+          "definition_en": "A document proving that a tax was paid.",
+          "explanation_fr": "Très courant. Le « tax receipt » prouve le paiement : à conserver précieusement.",
+          "example_en": "Keep the tax receipt in the company file.",
+          "example_fr": "Garde la quittance dans le dossier de l'entreprise."
+        },
+        {
+          "term": "taxable income",
+          "pos": "noun",
+          "translation_fr": "revenu imposable",
+          "definition_en": "The part of income on which tax is calculated.",
+          "explanation_fr": "Très courant. Le « taxable income » = revenus moins déductions autorisées.",
+          "example_en": "Our taxable income fell this year.",
+          "example_fr": "Notre revenu imposable a baissé cette année."
+        },
+        {
+          "term": "tax adviser",
+          "pos": "noun",
+          "translation_fr": "conseiller fiscal",
+          "definition_en": "An expert who helps people and companies with taxes.",
+          "explanation_fr": "Très courant. Le « tax adviser » aide à respecter la loi et à payer le juste impôt.",
+          "example_en": "Ask a tax adviser before you sign.",
+          "example_fr": "Demande l'avis d'un conseiller fiscal avant de signer."
+        },
+        {
+          "term": "tax relief",
+          "pos": "noun",
+          "translation_fr": "allégement fiscal",
+          "definition_en": "A reduction in the tax you must pay.",
+          "explanation_fr": "Plus rare, mais utile. La « tax relief » réduit l'impôt, par exemple pour un investissement ou une embauche.",
+          "example_en": "The new law gives tax relief to young companies.",
+          "example_fr": "La nouvelle loi accorde un allégement fiscal aux jeunes entreprises."
+        },
+        {
+          "term": "deductible",
+          "pos": "adjective",
+          "translation_fr": "déductible",
+          "definition_en": "Allowed to be subtracted from income before calculating tax.",
+          "explanation_fr": "Très courant. Une dépense « deductible » réduit le revenu imposable (fournitures, loyer professionnel…).",
+          "example_en": "Office rent is deductible.",
+          "example_fr": "Le loyer du bureau est déductible."
+        },
+        {
+          "term": "tax audit",
+          "pos": "noun",
+          "translation_fr": "contrôle fiscal",
+          "definition_en": "An official check of a company's tax returns and records.",
+          "explanation_fr": "Plus rare, mais utile. Le « tax audit » vérifie déclarations et justificatifs : d'où l'importance de tout garder.",
+          "example_en": "We had a tax audit last year.",
+          "example_fr": "Nous avons eu un contrôle fiscal l'an dernier."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "The deadline is next Friday",
+          "fr": "La date limite est vendredi prochain"
+        },
+        {
+          "en": "Keep all your receipts",
+          "fr": "Garde tous tes reçus"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Last-minute panic",
+          "lines": [
+            {
+              "speaker": "Colleague",
+              "text": "The tax return is due tomorrow and some receipts are missing."
+            }
+          ],
+          "options": [
+            "Let's file on time with what we have and correct it later. A late filing penalty would cost more.",
+            "Let's not file at all.",
+            "Let's invent the missing receipts."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "« Let's file on time » = « Déclarons dans les temps ». Une déclaration rectificative coûte moins cher qu'une pénalité de retard."
+        }
+      ]
+    }
+  ]
+}

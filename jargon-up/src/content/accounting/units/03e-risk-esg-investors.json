@@ -1,0 +1,322 @@
+{
+  "level": "B2",
+  "title_en": "Risk, ESG & investor reporting",
+  "title_fr": "Risques, ESG et communication financière",
+  "lessons": [
+    {
+      "title_en": "Financial risk",
+      "terms": [
+        {
+          "term": "currency risk",
+          "pos": "noun",
+          "translation_fr": "risque de change",
+          "definition_en": "The risk of losing money because exchange rates change.",
+          "explanation_fr": "Très courant. Le « currency risk » touche importateurs et exportateurs payés en devises.",
+          "example_en": "Importing in dollars creates currency risk.",
+          "example_fr": "Importer en dollars crée un risque de change."
+        },
+        {
+          "term": "interest rate risk",
+          "pos": "noun",
+          "translation_fr": "risque de taux",
+          "definition_en": "The risk that changes in interest rates increase costs or reduce value.",
+          "explanation_fr": "Très courant. L'« interest rate risk » frappe les emprunts à taux variable quand les taux montent.",
+          "example_en": "Our variable-rate loan creates interest rate risk.",
+          "example_fr": "Notre prêt à taux variable crée un risque de taux."
+        },
+        {
+          "term": "credit risk",
+          "pos": "noun",
+          "translation_fr": "risque de crédit (de contrepartie)",
+          "definition_en": "The risk that a borrower or customer does not pay.",
+          "explanation_fr": "Très courant. Le « credit risk » : le client ou l'emprunteur ne paie pas.",
+          "example_en": "Selling to one big customer concentrates our credit risk.",
+          "example_fr": "Vendre à un seul gros client concentre notre risque de crédit."
+        },
+        {
+          "term": "exposure",
+          "pos": "noun",
+          "translation_fr": "exposition (au risque)",
+          "definition_en": "The amount of money at risk.",
+          "explanation_fr": "Très courant. L'« exposure » mesure combien on peut perdre sur un risque donné.",
+          "example_en": "Our exposure to the dollar is 2 million.",
+          "example_fr": "Notre exposition au dollar est de 2 millions."
+        },
+        {
+          "term": "derivative",
+          "pos": "noun",
+          "translation_fr": "produit dérivé",
+          "definition_en": "A financial contract whose value depends on another asset, rate or price.",
+          "explanation_fr": "Très courant. Un « derivative » (contrat à terme, option, swap) sert surtout à se couvrir contre un risque.",
+          "example_en": "We use a derivative to fix the price of fuel.",
+          "example_fr": "Nous utilisons un produit dérivé pour fixer le prix du carburant."
+        },
+        {
+          "term": "forward contract",
+          "pos": "noun",
+          "translation_fr": "contrat à terme (change à terme)",
+          "definition_en": "An agreement to buy or sell currency at a fixed rate on a future date.",
+          "explanation_fr": "Très courant. Le « forward contract » fige aujourd'hui le taux d'un paiement futur en devises.",
+          "example_en": "A forward contract fixes the dollar rate for March.",
+          "example_fr": "Un contrat à terme fixe le taux du dollar pour mars."
+        },
+        {
+          "term": "hedging",
+          "pos": "noun",
+          "translation_fr": "couverture (des risques)",
+          "definition_en": "Reducing a financial risk by taking an opposite position.",
+          "explanation_fr": "Très courant. Le « hedging » protège contre une évolution défavorable (taux, devises, matières premières).",
+          "example_en": "Hedging protects our margin against the dollar.",
+          "example_fr": "La couverture protège notre marge contre le dollar."
+        },
+        {
+          "term": "counterparty",
+          "pos": "noun",
+          "translation_fr": "contrepartie",
+          "definition_en": "The other party in a financial contract.",
+          "explanation_fr": "Plus rare, mais utile. La « counterparty » est l'autre partie au contrat ; si elle fait défaut, la couverture disparaît.",
+          "example_en": "Choose a strong bank as counterparty.",
+          "example_fr": "Choisis une banque solide comme contrepartie."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "The dollar rose by ten percent",
+          "fr": "Le dollar a augmenté de dix pour cent"
+        },
+        {
+          "en": "Protect the margin against currency changes",
+          "fr": "Protège la marge contre les variations de change"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Import contract",
+          "lines": [
+            {
+              "speaker": "Purchasing manager",
+              "text": "We will pay 1 million dollars to our supplier in six months."
+            }
+          ],
+          "options": [
+            "Let's hedge with a forward contract, so a stronger dollar does not destroy our margin.",
+            "Let's hope the dollar falls.",
+            "Let's pay in cash today without the goods."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "« Let's hedge with a forward contract » = « Couvrons-nous avec un contrat à terme ». On fige le coût, on protège la marge."
+        }
+      ]
+    },
+    {
+      "title_en": "ESG & sustainability reporting",
+      "terms": [
+        {
+          "term": "ESG",
+          "pos": "noun",
+          "translation_fr": "ESG (environnement, social, gouvernance)",
+          "definition_en": "Environmental, Social and Governance criteria used to judge a company's responsibility.",
+          "explanation_fr": "Très courant. L'« ESG » évalue l'impact environnemental, social et la qualité de gouvernance d'une entreprise.",
+          "example_en": "Investors now ask for ESG data.",
+          "example_fr": "Les investisseurs demandent désormais des données ESG."
+        },
+        {
+          "term": "sustainability report",
+          "pos": "noun",
+          "translation_fr": "rapport de durabilité (RSE)",
+          "definition_en": "A report on a company's environmental and social impact.",
+          "explanation_fr": "Très courant. Le « sustainability report » publie émissions, conditions de travail, gouvernance…",
+          "example_en": "Our first sustainability report comes out in June.",
+          "example_fr": "Notre premier rapport de durabilité sort en juin."
+        },
+        {
+          "term": "carbon footprint",
+          "pos": "noun",
+          "translation_fr": "empreinte carbone",
+          "definition_en": "The total greenhouse gases caused by an activity or a company.",
+          "explanation_fr": "Très courant. La « carbon footprint » mesure les émissions de gaz à effet de serre.",
+          "example_en": "Solar panels reduced our carbon footprint.",
+          "example_fr": "Les panneaux solaires ont réduit notre empreinte carbone."
+        },
+        {
+          "term": "social impact",
+          "pos": "noun",
+          "translation_fr": "impact social",
+          "definition_en": "The effect of a company on people and communities.",
+          "explanation_fr": "Très courant. Le « social impact » : emplois créés, formation, santé, communautés locales.",
+          "example_en": "The project has a strong social impact in rural areas.",
+          "example_fr": "Le projet a un fort impact social en zone rurale."
+        },
+        {
+          "term": "integrated reporting",
+          "pos": "noun",
+          "translation_fr": "rapport intégré",
+          "definition_en": "A single report combining financial and sustainability information.",
+          "explanation_fr": "Plus rare, mais utile. L'« integrated reporting » relie performance financière et impact extra-financier.",
+          "example_en": "Integrated reporting shows how ESG affects profit.",
+          "example_fr": "Le rapport intégré montre comment l'ESG influe sur le bénéfice."
+        },
+        {
+          "term": "double materiality",
+          "pos": "noun",
+          "translation_fr": "double matérialité",
+          "definition_en": "Looking at both how ESG issues affect the company and how the company affects the world.",
+          "explanation_fr": "Plus rare, mais utile. La « double materiality » (exigée en Europe) croise impact financier et impact sur la société.",
+          "example_en": "Double materiality is required by the new European rules.",
+          "example_fr": "La double matérialité est exigée par les nouvelles règles européennes."
+        },
+        {
+          "term": "greenwashing",
+          "pos": "noun",
+          "translation_fr": "écoblanchiment (greenwashing)",
+          "definition_en": "Making false or exaggerated claims about being environmentally friendly.",
+          "explanation_fr": "Très courant. Le « greenwashing » est de plus en plus sanctionné : les affirmations doivent être prouvées.",
+          "example_en": "The regulator fined the bank for greenwashing.",
+          "example_fr": "Le régulateur a sanctionné la banque pour écoblanchiment."
+        },
+        {
+          "term": "scope 3 emissions",
+          "pos": "noun",
+          "translation_fr": "émissions du scope 3",
+          "definition_en": "Indirect emissions from a company's supply chain and customers.",
+          "explanation_fr": "Plus rare, mais utile. Les « scope 3 emissions » (fournisseurs, transport, usage des produits) sont souvent les plus importantes.",
+          "example_en": "Scope 3 emissions are the hardest to measure.",
+          "example_fr": "Les émissions du scope 3 sont les plus difficiles à mesurer."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Investors want proof not promises",
+          "fr": "Les investisseurs veulent des preuves, pas des promesses"
+        },
+        {
+          "en": "We measure our emissions every year",
+          "fr": "Nous mesurons nos émissions chaque année"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Marketing claim",
+          "lines": [
+            {
+              "speaker": "Marketing director",
+              "text": "Let's say our products are \"100 percent green\"."
+            }
+          ],
+          "options": [
+            "We cannot prove that. It would be greenwashing. Let's publish our real carbon footprint and our reduction plan.",
+            "Great, nobody will check.",
+            "Let's say 200 percent."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "Une affirmation environnementale doit être prouvée : sinon risque de sanction et de scandale."
+        }
+      ]
+    },
+    {
+      "title_en": "Investor relations",
+      "terms": [
+        {
+          "term": "investor relations",
+          "pos": "noun",
+          "translation_fr": "relations investisseurs",
+          "definition_en": "The department that communicates with shareholders and financial analysts.",
+          "explanation_fr": "Très courant. Les « investor relations » informent actionnaires et analystes, de façon égale et transparente.",
+          "example_en": "Investor relations organised the shareholders' meeting.",
+          "example_fr": "Les relations investisseurs ont organisé l'assemblée des actionnaires."
+        },
+        {
+          "term": "quarterly results",
+          "pos": "noun",
+          "translation_fr": "résultats trimestriels",
+          "definition_en": "Financial results published every three months.",
+          "explanation_fr": "Très courant. Les « quarterly results » sont attendus et commentés par les marchés.",
+          "example_en": "We publish our quarterly results next Tuesday.",
+          "example_fr": "Nous publions nos résultats trimestriels mardi prochain."
+        },
+        {
+          "term": "earnings call",
+          "pos": "noun",
+          "translation_fr": "conférence téléphonique sur les résultats",
+          "definition_en": "A call where managers present results and answer analysts' questions.",
+          "explanation_fr": "Très courant. L'« earnings call » suit la publication des résultats : présentation puis questions des analystes.",
+          "example_en": "The CFO answered tough questions on the earnings call.",
+          "example_fr": "Le directeur financier a répondu à des questions difficiles lors de la conférence sur les résultats."
+        },
+        {
+          "term": "guidance",
+          "pos": "noun",
+          "translation_fr": "prévisions (objectifs annoncés)",
+          "definition_en": "The results a company expects and announces for the future.",
+          "explanation_fr": "Très courant. La « guidance » annonce aux marchés les objectifs de l'année ; la revoir à la baisse fait chuter le cours.",
+          "example_en": "The company raised its guidance for the year.",
+          "example_fr": "L'entreprise a relevé ses prévisions pour l'année."
+        },
+        {
+          "term": "profit warning",
+          "pos": "noun",
+          "translation_fr": "avertissement sur résultats",
+          "definition_en": "An announcement that profits will be lower than expected.",
+          "explanation_fr": "Très courant. Le « profit warning » prévient le marché d'une mauvaise nouvelle avant les résultats.",
+          "example_en": "The share price fell after the profit warning.",
+          "example_fr": "Le cours de l'action a chuté après l'avertissement sur résultats."
+        },
+        {
+          "term": "consensus estimate",
+          "pos": "noun",
+          "translation_fr": "consensus des analystes",
+          "definition_en": "The average forecast of financial analysts.",
+          "explanation_fr": "Plus rare, mais utile. Le « consensus estimate » sert de référence : battre ou rater le consensus fait bouger le cours.",
+          "example_en": "Our profit beat the consensus estimate.",
+          "example_fr": "Notre bénéfice a dépassé le consensus des analystes."
+        },
+        {
+          "term": "audit committee",
+          "pos": "noun",
+          "translation_fr": "comité d'audit",
+          "definition_en": "A board committee that oversees financial reporting and auditors.",
+          "explanation_fr": "Très courant. L'« audit committee » contrôle la fiabilité des comptes et le travail des auditeurs.",
+          "example_en": "The audit committee approved the annual accounts.",
+          "example_fr": "Le comité d'audit a approuvé les comptes annuels."
+        },
+        {
+          "term": "roadshow",
+          "pos": "noun",
+          "translation_fr": "roadshow (tournée de présentation aux investisseurs)",
+          "definition_en": "A series of meetings with investors to present a company, often before raising money.",
+          "explanation_fr": "Plus rare, mais utile. Le « roadshow » : rencontres investisseurs à travers plusieurs villes avant une levée de fonds ou une introduction en Bourse.",
+          "example_en": "The roadshow visited Lagos, London and Paris.",
+          "example_fr": "La tournée de présentation est passée par Lagos, Londres et Paris."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Tell all investors at the same time",
+          "fr": "Informe tous les investisseurs en même temps"
+        },
+        {
+          "en": "The share price fell after the news",
+          "fr": "Le cours de l'action a baissé après la nouvelle"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Earnings call",
+          "lines": [
+            {
+              "speaker": "Analyst",
+              "text": "Your profit is 10 percent below guidance. What happened?"
+            }
+          ],
+          "options": [
+            "Two factors: fuel costs rose 25 percent and a large contract was delayed to next quarter. We confirm our full-year guidance.",
+            "We prefer not to talk about it.",
+            "Analysts never understand."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "Face aux analystes : des causes précises et une position claire sur les prévisions. Le silence inquiète davantage."
+        }
+      ]
+    }
+  ]
+}

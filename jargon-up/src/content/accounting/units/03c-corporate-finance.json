@@ -1,0 +1,323 @@
+{
+  "level": "B2",
+  "title_en": "Corporate finance & valuation",
+  "title_fr": "Finance d'entreprise et valorisation",
+  "lessons": [
+    {
+      "title_en": "Capital & financing",
+      "terms": [
+        {
+          "term": "share capital",
+          "pos": "noun",
+          "translation_fr": "capital social",
+          "definition_en": "The money shareholders put into a company in exchange for shares.",
+          "explanation_fr": "Très courant. Le « share capital » est l'apport des actionnaires, inscrit au bilan.",
+          "example_en": "The company increased its share capital to 100 million francs.",
+          "example_fr": "La société a porté son capital social à 100 millions de francs."
+        },
+        {
+          "term": "retained earnings",
+          "pos": "noun",
+          "translation_fr": "bénéfices non distribués (réserves)",
+          "definition_en": "Profits kept in the company instead of being paid as dividends.",
+          "explanation_fr": "Très courant. Les « retained earnings » financent la croissance sans emprunter.",
+          "example_en": "We financed the new factory with retained earnings.",
+          "example_fr": "Nous avons financé la nouvelle usine avec nos bénéfices non distribués."
+        },
+        {
+          "term": "capital structure",
+          "pos": "noun",
+          "translation_fr": "structure du capital",
+          "definition_en": "The mix of debt and equity used to finance a company.",
+          "explanation_fr": "Très courant. La « capital structure » équilibre dettes et capitaux propres.",
+          "example_en": "A healthy capital structure reduces risk.",
+          "example_fr": "Une structure du capital saine réduit le risque."
+        },
+        {
+          "term": "debt-to-equity ratio",
+          "pos": "noun",
+          "translation_fr": "ratio d'endettement",
+          "definition_en": "Total debt divided by shareholders' equity.",
+          "explanation_fr": "Très courant. Le « debt-to-equity ratio » mesure le poids de la dette par rapport aux fonds propres.",
+          "example_en": "Our debt-to-equity ratio is 0.8.",
+          "example_fr": "Notre ratio d'endettement est de 0,8."
+        },
+        {
+          "term": "rights issue",
+          "pos": "noun",
+          "translation_fr": "augmentation de capital (avec droits préférentiels)",
+          "definition_en": "Offering new shares to existing shareholders, usually at a discount.",
+          "explanation_fr": "Plus rare, mais utile. La « rights issue » permet aux actionnaires actuels d'acheter en priorité les nouvelles actions.",
+          "example_en": "The rights issue raised 5 billion francs.",
+          "example_fr": "L'augmentation de capital a permis de lever 5 milliards de francs."
+        },
+        {
+          "term": "covenant",
+          "pos": "noun",
+          "translation_fr": "clause restrictive (covenant bancaire)",
+          "definition_en": "A condition in a loan contract that the borrower must respect.",
+          "explanation_fr": "Plus rare, mais utile. Un « covenant » (ex. endettement inférieur à 3 fois l'EBITDA) : s'il est violé, la banque peut exiger le remboursement.",
+          "example_en": "We must respect the covenant on our debt level.",
+          "example_fr": "Nous devons respecter la clause sur notre niveau d'endettement."
+        },
+        {
+          "term": "dividend",
+          "pos": "noun",
+          "translation_fr": "dividende",
+          "definition_en": "Part of the profit paid to shareholders.",
+          "explanation_fr": "Très courant. Le « dividend » rémunère les actionnaires ; il est voté en assemblée générale.",
+          "example_en": "The board proposed a dividend of 500 francs per share.",
+          "example_fr": "Le conseil a proposé un dividende de 500 francs par action."
+        },
+        {
+          "term": "leverage",
+          "pos": "noun",
+          "translation_fr": "effet de levier (endettement)",
+          "definition_en": "Using borrowed money to increase potential returns.",
+          "explanation_fr": "Très courant. Le « leverage » amplifie les gains… et les pertes.",
+          "example_en": "High leverage is dangerous when interest rates rise.",
+          "example_fr": "Un fort effet de levier est dangereux quand les taux montent."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "The bank checks our debt every quarter",
+          "fr": "La banque vérifie notre dette chaque trimestre"
+        },
+        {
+          "en": "Shareholders want a dividend this year",
+          "fr": "Les actionnaires veulent un dividende cette année"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Financing choice",
+          "lines": [
+            {
+              "speaker": "CEO",
+              "text": "Should we borrow or ask shareholders for money to build the new plant?"
+            }
+          ],
+          "options": [
+            "Our leverage is already high and the covenant limits new debt, so a rights issue looks safer.",
+            "Let's borrow as much as possible.",
+            "Let's use the suppliers' money."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "Expliquer le choix (levier, covenant) avant la recommandation : c'est ce qu'attend un dirigeant."
+        }
+      ]
+    },
+    {
+      "title_en": "Investment appraisal",
+      "terms": [
+        {
+          "term": "net present value",
+          "pos": "noun",
+          "translation_fr": "valeur actuelle nette (VAN)",
+          "definition_en": "The value today of future cash flows minus the initial investment.",
+          "explanation_fr": "Très courant. La « net present value » (NPV) positive signifie que le projet crée de la valeur.",
+          "example_en": "The project has a positive net present value.",
+          "example_fr": "Le projet a une valeur actuelle nette positive."
+        },
+        {
+          "term": "discount rate",
+          "pos": "noun",
+          "translation_fr": "taux d'actualisation",
+          "definition_en": "The rate used to convert future cash into today's value.",
+          "explanation_fr": "Très courant. Le « discount rate » reflète le coût de l'argent et le risque du projet.",
+          "example_en": "We use a discount rate of 12 percent.",
+          "example_fr": "Nous utilisons un taux d'actualisation de 12 pour cent."
+        },
+        {
+          "term": "internal rate of return",
+          "pos": "noun",
+          "translation_fr": "taux de rendement interne (TRI)",
+          "definition_en": "The rate at which a project's net present value equals zero.",
+          "explanation_fr": "Très courant. L'« internal rate of return » (IRR) se compare au coût du capital : s'il est supérieur, le projet est intéressant.",
+          "example_en": "The internal rate of return is 18 percent.",
+          "example_fr": "Le taux de rendement interne est de 18 pour cent."
+        },
+        {
+          "term": "cost of capital",
+          "pos": "noun",
+          "translation_fr": "coût du capital",
+          "definition_en": "The return investors and lenders expect from a company.",
+          "explanation_fr": "Très courant. Le « cost of capital » est le rendement minimum qu'un projet doit dépasser.",
+          "example_en": "The project earns more than our cost of capital.",
+          "example_fr": "Le projet rapporte plus que notre coût du capital."
+        },
+        {
+          "term": "WACC",
+          "pos": "noun",
+          "translation_fr": "CMPC (coût moyen pondéré du capital)",
+          "definition_en": "Weighted Average Cost of Capital: the average cost of debt and equity.",
+          "explanation_fr": "Plus rare, mais utile. Le « WACC » pondère le coût de la dette et celui des fonds propres.",
+          "example_en": "Our WACC is around 11 percent.",
+          "example_fr": "Notre CMPC est d'environ 11 pour cent."
+        },
+        {
+          "term": "hurdle rate",
+          "pos": "noun",
+          "translation_fr": "taux de rentabilité minimum exigé",
+          "definition_en": "The minimum return a project must reach to be accepted.",
+          "explanation_fr": "Plus rare, mais utile. Le « hurdle rate » est la barre à franchir, souvent le WACC plus une prime de risque.",
+          "example_en": "The hurdle rate for new countries is 20 percent.",
+          "example_fr": "Le taux minimum exigé pour les nouveaux pays est de 20 pour cent."
+        },
+        {
+          "term": "payback period",
+          "pos": "noun",
+          "translation_fr": "délai de récupération",
+          "definition_en": "The time needed to recover the money invested.",
+          "explanation_fr": "Très courant. Le « payback period » est simple à comprendre, mais ignore ce qui se passe après.",
+          "example_en": "The payback period of the solar panels is four years.",
+          "example_fr": "Le délai de récupération des panneaux solaires est de quatre ans."
+        },
+        {
+          "term": "discounted cash flow",
+          "pos": "noun",
+          "translation_fr": "flux de trésorerie actualisés (DCF)",
+          "definition_en": "A method that values future cash flows in today's money.",
+          "explanation_fr": "Très courant. Le « discounted cash flow » (DCF) est la méthode de référence pour valoriser un projet ou une entreprise.",
+          "example_en": "We valued the company with a discounted cash flow model.",
+          "example_fr": "Nous avons valorisé l'entreprise avec un modèle de flux de trésorerie actualisés."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Money today is worth more than money tomorrow",
+          "fr": "L'argent aujourd'hui vaut plus que l'argent demain"
+        },
+        {
+          "en": "The project pays back in four years",
+          "fr": "Le projet se rembourse en quatre ans"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Investment committee",
+          "lines": [
+            {
+              "speaker": "Director",
+              "text": "Project A pays back in two years, project B in five. A is better, right?"
+            }
+          ],
+          "options": [
+            "Not necessarily. Project B has a higher net present value, because its cash flows continue for twenty years.",
+            "Yes, always choose the fastest payback.",
+            "We should choose randomly."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "Le délai de récupération ignore les flux lointains ; la VAN mesure la valeur totale créée."
+        }
+      ]
+    },
+    {
+      "title_en": "Valuation & performance",
+      "terms": [
+        {
+          "term": "EBITDA",
+          "pos": "noun",
+          "translation_fr": "EBITDA (excédent brut d'exploitation)",
+          "definition_en": "Earnings before interest, taxes, depreciation and amortisation.",
+          "explanation_fr": "Très courant. L'« EBITDA » mesure la performance opérationnelle avant financement, impôts et amortissements.",
+          "example_en": "EBITDA grew by 15 percent this year.",
+          "example_fr": "L'EBITDA a progressé de 15 pour cent cette année."
+        },
+        {
+          "term": "earnings per share",
+          "pos": "noun",
+          "translation_fr": "bénéfice par action (BPA)",
+          "definition_en": "Net profit divided by the number of shares.",
+          "explanation_fr": "Très courant. L'« earnings per share » (EPS) est suivi de près par les investisseurs en Bourse.",
+          "example_en": "Earnings per share rose to 1,200 francs.",
+          "example_fr": "Le bénéfice par action est monté à 1 200 francs."
+        },
+        {
+          "term": "working capital",
+          "pos": "noun",
+          "translation_fr": "besoin en fonds de roulement (fonds de roulement)",
+          "definition_en": "Current assets minus current liabilities: the money needed for daily operations.",
+          "explanation_fr": "Très courant. Le « working capital » finance stocks et créances clients. Trop élevé, il absorbe la trésorerie.",
+          "example_en": "Fast growth increased our working capital needs.",
+          "example_fr": "La croissance rapide a augmenté notre besoin en fonds de roulement."
+        },
+        {
+          "term": "free cash flow",
+          "pos": "noun",
+          "translation_fr": "flux de trésorerie disponible",
+          "definition_en": "Cash left after operating costs and investments.",
+          "explanation_fr": "Très courant. Le « free cash flow » est l'argent réellement disponible pour rembourser, distribuer ou investir.",
+          "example_en": "Free cash flow pays for the dividend.",
+          "example_fr": "Le flux de trésorerie disponible finance le dividende."
+        },
+        {
+          "term": "enterprise value",
+          "pos": "noun",
+          "translation_fr": "valeur d'entreprise",
+          "definition_en": "The total value of a company: equity value plus net debt.",
+          "explanation_fr": "Plus rare, mais utile. L'« enterprise value » est le prix pour racheter toute l'entreprise, dette comprise.",
+          "example_en": "The enterprise value is ten times EBITDA.",
+          "example_fr": "La valeur d'entreprise représente dix fois l'EBITDA."
+        },
+        {
+          "term": "market capitalisation",
+          "pos": "noun",
+          "translation_fr": "capitalisation boursière",
+          "definition_en": "The total value of a listed company's shares.",
+          "explanation_fr": "Plus rare, mais utile. La « market capitalisation » = cours de l'action × nombre d'actions.",
+          "example_en": "Its market capitalisation reached 500 billion francs.",
+          "example_fr": "Sa capitalisation boursière a atteint 500 milliards de francs.",
+          "accept": ["market capitalization"]
+        },
+        {
+          "term": "valuation",
+          "pos": "noun",
+          "translation_fr": "valorisation (évaluation)",
+          "definition_en": "An estimate of what a company or an asset is worth.",
+          "explanation_fr": "Très courant. La « valuation » combine plusieurs méthodes : DCF, multiples, actif net…",
+          "example_en": "The startup's valuation doubled in one year.",
+          "example_fr": "La valorisation de la startup a doublé en un an."
+        },
+        {
+          "term": "multiple",
+          "pos": "noun",
+          "translation_fr": "multiple (de valorisation)",
+          "definition_en": "A ratio used to value a company by comparing it with similar ones.",
+          "explanation_fr": "Plus rare, mais utile. Un « multiple » (ex. 8 fois l'EBITDA) compare la valeur à un indicateur, sur la base d'entreprises comparables.",
+          "example_en": "Similar companies sell at a multiple of eight times EBITDA.",
+          "example_fr": "Les entreprises comparables se vendent à un multiple de huit fois l'EBITDA."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "How much is the company worth",
+          "fr": "Combien vaut l'entreprise"
+        },
+        {
+          "en": "Cash is more important than profit",
+          "fr": "La trésorerie compte plus que le bénéfice"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Selling the business",
+          "lines": [
+            {
+              "speaker": "Founder",
+              "text": "A buyer offers 4 billion francs for my company. Is it a fair price?"
+            }
+          ],
+          "options": [
+            "Let's compare it with a discounted cash flow valuation and the multiples of similar companies.",
+            "Accept immediately.",
+            "Ask for ten times more without checking."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "Croiser deux méthodes (DCF et multiples) donne une fourchette défendable dans la négociation."
+        }
+      ]
+    }
+  ]
+}

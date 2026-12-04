@@ -1,0 +1,323 @@
+{
+  "level": "B1",
+  "title_en": "Firms & competition",
+  "title_fr": "Entreprises et concurrence",
+  "lessons": [
+    {
+      "title_en": "Market structures",
+      "terms": [
+        {
+          "term": "perfect competition",
+          "pos": "noun",
+          "translation_fr": "concurrence parfaite",
+          "definition_en": "A market with many sellers of identical products, where no one controls the price.",
+          "explanation_fr": "Plus rare, mais utile. La « perfect competition » est un modèle théorique ; un marché de tomates en est assez proche.",
+          "example_en": "Perfect competition is rare in real life.",
+          "example_fr": "La concurrence parfaite est rare dans la vie réelle."
+        },
+        {
+          "term": "oligopoly",
+          "pos": "noun",
+          "translation_fr": "oligopole",
+          "definition_en": "A market controlled by a few large companies.",
+          "explanation_fr": "Très courant. L'« oligopoly » : quelques entreprises dominent (télécoms, ciment, banques…).",
+          "example_en": "The mobile phone market is an oligopoly.",
+          "example_fr": "Le marché de la téléphonie mobile est un oligopole."
+        },
+        {
+          "term": "duopoly",
+          "pos": "noun",
+          "translation_fr": "duopole",
+          "definition_en": "A market controlled by only two companies.",
+          "explanation_fr": "Plus rare, mais utile. Le « duopoly » : deux acteurs se partagent le marché.",
+          "example_en": "Two operators form a duopoly in the country.",
+          "example_fr": "Deux opérateurs forment un duopole dans le pays."
+        },
+        {
+          "term": "barrier to entry",
+          "pos": "noun",
+          "translation_fr": "barrière à l'entrée",
+          "definition_en": "Something that makes it hard for new companies to enter a market.",
+          "explanation_fr": "Très courant. La « barrier to entry » (coûts, licences, réseau) protège les entreprises en place.",
+          "example_en": "High costs are a barrier to entry in telecoms.",
+          "example_fr": "Les coûts élevés sont une barrière à l'entrée dans les télécoms."
+        },
+        {
+          "term": "market power",
+          "pos": "noun",
+          "translation_fr": "pouvoir de marché",
+          "definition_en": "The ability of a company to influence prices.",
+          "explanation_fr": "Très courant. Le « market power » permet de fixer des prix plus élevés sans perdre de clients.",
+          "example_en": "The company used its market power to raise prices.",
+          "example_fr": "L'entreprise a utilisé son pouvoir de marché pour augmenter les prix."
+        },
+        {
+          "term": "price fixing",
+          "pos": "noun",
+          "translation_fr": "entente sur les prix",
+          "definition_en": "When competitors secretly agree on prices.",
+          "explanation_fr": "Très courant. Le « price fixing » est illégal : il prive les consommateurs de la concurrence.",
+          "example_en": "The cement companies were fined for price fixing.",
+          "example_fr": "Les cimentiers ont été sanctionnés pour entente sur les prix."
+        },
+        {
+          "term": "cartel",
+          "pos": "noun",
+          "translation_fr": "cartel",
+          "definition_en": "A group of companies or countries that work together to control prices or supply.",
+          "explanation_fr": "Très courant. Le « cartel » limite la production pour faire monter les prix (ex. l'OPEP pour le pétrole).",
+          "example_en": "OPEC is often described as a cartel.",
+          "example_fr": "L'OPEP est souvent décrite comme un cartel."
+        },
+        {
+          "term": "price war",
+          "pos": "noun",
+          "translation_fr": "guerre des prix",
+          "definition_en": "When competitors keep cutting prices to win customers.",
+          "explanation_fr": "Très courant. La « price war » profite aux clients à court terme, mais peut ruiner les entreprises.",
+          "example_en": "The price war between operators made data cheaper.",
+          "example_fr": "La guerre des prix entre opérateurs a fait baisser le prix des données."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Competition lowers prices",
+          "fr": "La concurrence fait baisser les prix"
+        },
+        {
+          "en": "Few companies control this market",
+          "fr": "Peu d'entreprises contrôlent ce marché"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Suspicious prices",
+          "lines": [
+            {
+              "speaker": "Journalist",
+              "text": "All three cement companies raised prices by exactly 10 percent on the same day."
+            }
+          ],
+          "options": [
+            "That could be a sign of price fixing. The competition authority should investigate.",
+            "That is normal competition.",
+            "Cement is always expensive."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "Des hausses identiques et simultanées peuvent révéler une entente illégale entre concurrents."
+        }
+      ]
+    },
+    {
+      "title_en": "Costs & scale",
+      "terms": [
+        {
+          "term": "economies of scale",
+          "pos": "noun",
+          "translation_fr": "économies d'échelle",
+          "definition_en": "Lower cost per unit when production increases.",
+          "explanation_fr": "Très courant. Les « economies of scale » : produire plus réduit le coût unitaire (achats en gros, machines mieux utilisées).",
+          "example_en": "Big factories benefit from economies of scale.",
+          "example_fr": "Les grandes usines profitent d'économies d'échelle."
+        },
+        {
+          "term": "marginal cost",
+          "pos": "noun",
+          "translation_fr": "coût marginal",
+          "definition_en": "The cost of producing one more unit.",
+          "explanation_fr": "Très courant. Le « marginal cost » est le coût de la dernière unité produite.",
+          "example_en": "The marginal cost of one more download is almost zero.",
+          "example_fr": "Le coût marginal d'un téléchargement supplémentaire est presque nul."
+        },
+        {
+          "term": "average cost",
+          "pos": "noun",
+          "translation_fr": "coût moyen",
+          "definition_en": "Total cost divided by the number of units produced.",
+          "explanation_fr": "Très courant. L'« average cost » = coût total ÷ quantité produite.",
+          "example_en": "The average cost falls as production rises.",
+          "example_fr": "Le coût moyen baisse quand la production augmente."
+        },
+        {
+          "term": "output",
+          "pos": "noun",
+          "translation_fr": "production (volume produit)",
+          "definition_en": "The amount of goods or services produced.",
+          "explanation_fr": "Très courant. L'« output » est la quantité produite par une entreprise ou une économie.",
+          "example_en": "The factory doubled its output.",
+          "example_fr": "L'usine a doublé sa production."
+        },
+        {
+          "term": "mass production",
+          "pos": "noun",
+          "translation_fr": "production de masse",
+          "definition_en": "Making large quantities of standard products.",
+          "explanation_fr": "Très courant. La « mass production » réduit les coûts grâce à la standardisation.",
+          "example_en": "Mass production made bicycles cheaper.",
+          "example_fr": "La production de masse a rendu les vélos moins chers."
+        },
+        {
+          "term": "diminishing returns",
+          "pos": "noun",
+          "translation_fr": "rendements décroissants",
+          "definition_en": "When adding more of one input brings smaller and smaller extra output.",
+          "explanation_fr": "Plus rare, mais utile. Les « diminishing returns » : le dixième ouvrier sur un même champ produit moins que le premier.",
+          "example_en": "Adding more workers to one machine leads to diminishing returns.",
+          "example_fr": "Ajouter des ouvriers sur une seule machine mène à des rendements décroissants."
+        },
+        {
+          "term": "efficiency",
+          "pos": "noun",
+          "translation_fr": "efficacité (efficience)",
+          "definition_en": "Producing more with the same resources, or the same with fewer.",
+          "explanation_fr": "Très courant. L'« efficiency » est au cœur de la compétitivité.",
+          "example_en": "New machines improved efficiency.",
+          "example_fr": "Les nouvelles machines ont amélioré l'efficacité."
+        },
+        {
+          "term": "capacity utilisation",
+          "pos": "noun",
+          "translation_fr": "taux d'utilisation des capacités",
+          "definition_en": "The share of possible production that is actually used.",
+          "explanation_fr": "Plus rare, mais utile. La « capacity utilisation » faible signifie des machines inutilisées, donc des coûts mal amortis.",
+          "example_en": "Capacity utilisation is only 60 percent.",
+          "example_fr": "Le taux d'utilisation des capacités n'est que de 60 pour cent.",
+          "accept": ["capacity utilization"]
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Producing more lowers the cost per unit",
+          "fr": "Produire plus baisse le coût unitaire"
+        },
+        {
+          "en": "The factory works below capacity",
+          "fr": "L'usine travaille en dessous de ses capacités"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Expansion",
+          "lines": [
+            {
+              "speaker": "Owner",
+              "text": "Should we build a second factory?"
+            }
+          ],
+          "options": [
+            "Our capacity utilisation is only 60 percent. Let's first sell more from the current factory to benefit from economies of scale.",
+            "Yes, build three factories.",
+            "Close the factory."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "Utiliser pleinement les capacités existantes avant d'investir : une décision guidée par les coûts."
+        }
+      ]
+    },
+    {
+      "title_en": "Demand & regulation",
+      "terms": [
+        {
+          "term": "elasticity",
+          "pos": "noun",
+          "translation_fr": "élasticité",
+          "definition_en": "How much demand changes when the price changes.",
+          "explanation_fr": "Plus rare, mais utile. L'« elasticity » : si le prix monte de 10 % et la demande baisse de 20 %, la demande est élastique.",
+          "example_en": "Demand for bread has low elasticity.",
+          "example_fr": "La demande de pain a une faible élasticité."
+        },
+        {
+          "term": "consumer surplus",
+          "pos": "noun",
+          "translation_fr": "surplus du consommateur",
+          "definition_en": "The difference between what consumers are ready to pay and what they actually pay.",
+          "explanation_fr": "Plus rare, mais utile. Le « consumer surplus » mesure le gain des consommateurs sur un marché.",
+          "example_en": "Lower prices increase consumer surplus.",
+          "example_fr": "Des prix plus bas augmentent le surplus du consommateur."
+        },
+        {
+          "term": "antitrust",
+          "pos": "adjective",
+          "translation_fr": "antitrust (de la concurrence)",
+          "definition_en": "Relating to laws that stop companies from limiting competition.",
+          "explanation_fr": "Très courant. Les lois « antitrust » interdisent cartels et abus de position dominante.",
+          "example_en": "Antitrust law forbids price fixing.",
+          "example_fr": "Le droit antitrust interdit les ententes sur les prix."
+        },
+        {
+          "term": "regulator",
+          "pos": "noun",
+          "translation_fr": "régulateur (autorité de régulation)",
+          "definition_en": "An official body that controls a sector.",
+          "explanation_fr": "Très courant. Le « regulator » (télécoms, énergie, banques) fixe et fait respecter les règles du secteur.",
+          "example_en": "The telecom regulator fined the operator.",
+          "example_fr": "Le régulateur des télécoms a sanctionné l'opérateur."
+        },
+        {
+          "term": "market failure",
+          "pos": "noun",
+          "translation_fr": "défaillance du marché",
+          "definition_en": "When a free market does not produce a good result for society.",
+          "explanation_fr": "Très courant. La « market failure » (pollution, monopole, information cachée) justifie l'intervention publique.",
+          "example_en": "Pollution is a classic market failure.",
+          "example_fr": "La pollution est un exemple classique de défaillance du marché."
+        },
+        {
+          "term": "price ceiling",
+          "pos": "noun",
+          "translation_fr": "prix plafond",
+          "definition_en": "A maximum legal price set by the government.",
+          "explanation_fr": "Plus rare, mais utile. Le « price ceiling » protège les consommateurs, mais peut créer des pénuries s'il est trop bas.",
+          "example_en": "A price ceiling on rice created shortages.",
+          "example_fr": "Un prix plafond sur le riz a créé des pénuries."
+        },
+        {
+          "term": "merger",
+          "pos": "noun",
+          "translation_fr": "fusion",
+          "definition_en": "When two companies join to form one.",
+          "explanation_fr": "Très courant. La « merger » doit parfois être approuvée par l'autorité de la concurrence.",
+          "example_en": "The merger of the two banks created a giant.",
+          "example_fr": "La fusion des deux banques a créé un géant."
+        },
+        {
+          "term": "deregulation",
+          "pos": "noun",
+          "translation_fr": "déréglementation (libéralisation)",
+          "definition_en": "Removing government rules from a sector.",
+          "explanation_fr": "Très courant. La « deregulation » ouvre un secteur à la concurrence (ex. téléphonie mobile).",
+          "example_en": "Deregulation of telecoms brought more competition.",
+          "example_fr": "La déréglementation des télécoms a apporté plus de concurrence."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "The government sets the rules",
+          "fr": "L'État fixe les règles"
+        },
+        {
+          "en": "Lower prices can cause shortages",
+          "fr": "Des prix trop bas peuvent provoquer des pénuries"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Policy debate",
+          "lines": [
+            {
+              "speaker": "Politician",
+              "text": "Let's set a very low maximum price for bread so everyone can eat."
+            }
+          ],
+          "options": [
+            "A price ceiling below cost may cause shortages, because bakers would stop producing. Targeted support for poor families may work better.",
+            "Great idea, make it free.",
+            "Let bakers charge anything."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "Un prix plafond trop bas réduit l'offre : l'économie aide à prévoir les effets pervers des bonnes intentions."
+        }
+      ]
+    }
+  ]
+}

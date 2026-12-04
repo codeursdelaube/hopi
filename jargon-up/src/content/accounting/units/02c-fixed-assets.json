@@ -1,0 +1,323 @@
+{
+  "level": "B1",
+  "title_en": "Fixed assets & depreciation",
+  "title_fr": "Immobilisations et amortissements",
+  "lessons": [
+    {
+      "title_en": "Fixed assets",
+      "terms": [
+        {
+          "term": "fixed asset",
+          "pos": "noun",
+          "translation_fr": "immobilisation",
+          "definition_en": "A long-term asset a company uses for more than one year, such as a building or a vehicle.",
+          "explanation_fr": "Très courant. Une « fixed asset » sert durablement à l'activité : bâtiment, machine, véhicule, ordinateur.",
+          "example_en": "The new truck is a fixed asset.",
+          "example_fr": "Le nouveau camion est une immobilisation."
+        },
+        {
+          "term": "asset register",
+          "pos": "noun",
+          "translation_fr": "registre des immobilisations",
+          "definition_en": "A list of all the fixed assets of a company with their details.",
+          "explanation_fr": "Très courant. L'« asset register » recense chaque immobilisation : date d'achat, coût, lieu, amortissement.",
+          "example_en": "Add the new laptop to the asset register.",
+          "example_fr": "Ajoute le nouvel ordinateur portable au registre des immobilisations."
+        },
+        {
+          "term": "acquisition cost",
+          "pos": "noun",
+          "translation_fr": "coût d'acquisition",
+          "definition_en": "The full price paid to buy an asset, including transport and installation.",
+          "explanation_fr": "Très courant. L'« acquisition cost » inclut prix, transport, installation et droits de douane.",
+          "example_en": "The acquisition cost includes delivery and installation.",
+          "example_fr": "Le coût d'acquisition inclut la livraison et l'installation."
+        },
+        {
+          "term": "useful life",
+          "pos": "noun",
+          "translation_fr": "durée d'utilisation (durée de vie utile)",
+          "definition_en": "The number of years an asset is expected to be used.",
+          "explanation_fr": "Très courant. La « useful life » sert de base au calcul de l'amortissement (ex. 5 ans pour un véhicule).",
+          "example_en": "The useful life of a computer is three years.",
+          "example_fr": "La durée d'utilisation d'un ordinateur est de trois ans."
+        },
+        {
+          "term": "capital expenditure",
+          "pos": "noun",
+          "translation_fr": "dépense d'investissement (CAPEX)",
+          "definition_en": "Money spent on buying or improving long-term assets.",
+          "explanation_fr": "Très courant. La « capital expenditure » (CAPEX) est immobilisée au bilan, pas passée en charge.",
+          "example_en": "The new factory is a major capital expenditure.",
+          "example_fr": "La nouvelle usine est une dépense d'investissement majeure."
+        },
+        {
+          "term": "revenue expenditure",
+          "pos": "noun",
+          "translation_fr": "dépense d'exploitation (charge)",
+          "definition_en": "Money spent on day-to-day running costs, recorded as an expense.",
+          "explanation_fr": "Plus rare, mais utile. La « revenue expenditure » (entretien, réparations courantes) passe directement en charge.",
+          "example_en": "Repairing a tyre is revenue expenditure.",
+          "example_fr": "Réparer un pneu est une dépense d'exploitation."
+        },
+        {
+          "term": "tangible asset",
+          "pos": "noun",
+          "translation_fr": "immobilisation corporelle",
+          "definition_en": "An asset you can physically touch, such as machines or land.",
+          "explanation_fr": "Plus rare, mais utile. Un « tangible asset » est physique ; un « intangible asset » (brevet, logiciel) ne l'est pas.",
+          "example_en": "Land is a tangible asset that is not depreciated.",
+          "example_fr": "Le terrain est une immobilisation corporelle qui ne s'amortit pas."
+        },
+        {
+          "term": "residual value",
+          "pos": "noun",
+          "translation_fr": "valeur résiduelle",
+          "definition_en": "The expected value of an asset at the end of its useful life.",
+          "explanation_fr": "Très courant. La « residual value » est ce que l'actif vaudra à la fin, à déduire avant d'amortir.",
+          "example_en": "We expect a residual value of one million francs for the truck.",
+          "example_fr": "Nous prévoyons une valeur résiduelle d'un million de francs pour le camion."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "The building is recorded at cost",
+          "fr": "Le bâtiment est enregistré à son coût"
+        },
+        {
+          "en": "Check the asset register every year",
+          "fr": "Vérifie le registre des immobilisations chaque année"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Expense or asset",
+          "lines": [
+            {
+              "speaker": "Manager",
+              "text": "We spent five million on new computers. Is that an expense this month?"
+            }
+          ],
+          "options": [
+            "No, it is capital expenditure. We record them as fixed assets and depreciate them over three years.",
+            "Yes, the whole amount is this month's expense.",
+            "We don't record computers."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "« It is capital expenditure » = « C'est une dépense d'investissement ». Le coût est étalé sur la durée d'utilisation."
+        }
+      ]
+    },
+    {
+      "title_en": "Depreciation methods",
+      "terms": [
+        {
+          "term": "straight-line method",
+          "pos": "noun",
+          "translation_fr": "amortissement linéaire",
+          "definition_en": "Depreciating an asset by the same amount every year.",
+          "explanation_fr": "Très courant. Le « straight-line method » : (coût – valeur résiduelle) ÷ durée d'utilisation, chaque année pareil.",
+          "example_en": "With the straight-line method, the charge is the same each year.",
+          "example_fr": "Avec l'amortissement linéaire, la dotation est la même chaque année."
+        },
+        {
+          "term": "declining balance method",
+          "pos": "noun",
+          "translation_fr": "amortissement dégressif",
+          "definition_en": "Depreciating more in the first years and less later.",
+          "explanation_fr": "Plus rare, mais utile. Le « declining balance method » applique un taux fixe sur la valeur restante : plus fort au début.",
+          "example_en": "Vehicles often use the declining balance method.",
+          "example_fr": "Les véhicules utilisent souvent l'amortissement dégressif."
+        },
+        {
+          "term": "net book value",
+          "pos": "noun",
+          "translation_fr": "valeur nette comptable",
+          "definition_en": "The cost of an asset minus its accumulated depreciation.",
+          "explanation_fr": "Très courant. La « net book value » (VNC) = coût – amortissements cumulés.",
+          "example_en": "The net book value of the machine is now zero.",
+          "example_fr": "La valeur nette comptable de la machine est maintenant nulle."
+        },
+        {
+          "term": "accumulated depreciation",
+          "pos": "noun",
+          "translation_fr": "amortissements cumulés",
+          "definition_en": "The total depreciation recorded on an asset since it was bought.",
+          "explanation_fr": "Très courant. L'« accumulated depreciation » s'additionne année après année et réduit la valeur de l'actif.",
+          "example_en": "Accumulated depreciation reached 60 percent of the cost.",
+          "example_fr": "Les amortissements cumulés ont atteint 60 pour cent du coût."
+        },
+        {
+          "term": "depreciation rate",
+          "pos": "noun",
+          "translation_fr": "taux d'amortissement",
+          "definition_en": "The percentage of an asset's value depreciated each year.",
+          "explanation_fr": "Très courant. Le « depreciation rate » : 20 % par an pour un actif amorti sur 5 ans en linéaire.",
+          "example_en": "The depreciation rate for furniture is 10 percent.",
+          "example_fr": "Le taux d'amortissement du mobilier est de 10 pour cent."
+        },
+        {
+          "term": "intangible asset",
+          "pos": "noun",
+          "translation_fr": "immobilisation incorporelle",
+          "definition_en": "A long-term asset with no physical form, such as software, a patent or a brand.",
+          "explanation_fr": "Très courant. Un « intangible asset » : logiciel, brevet, marque, licence.",
+          "example_en": "The accounting software is an intangible asset.",
+          "example_fr": "Le logiciel de comptabilité est une immobilisation incorporelle."
+        },
+        {
+          "term": "amortisation",
+          "pos": "noun",
+          "translation_fr": "amortissement (des incorporels)",
+          "definition_en": "Spreading the cost of an intangible asset over its useful life.",
+          "explanation_fr": "Très courant. « Amortisation » s'emploie pour les incorporels, « depreciation » pour les corporels. Le français dit « amortissement » pour les deux.",
+          "example_en": "Amortisation of the software is spread over five years.",
+          "example_fr": "L'amortissement du logiciel est étalé sur cinq ans.",
+          "accept": ["amortization"]
+        },
+        {
+          "term": "units of production method",
+          "pos": "noun",
+          "translation_fr": "amortissement selon les unités d'œuvre",
+          "definition_en": "Depreciating an asset according to how much it is used.",
+          "explanation_fr": "Plus rare, mais utile. Le « units of production method » amortit selon l'usage réel (kilomètres, heures machine).",
+          "example_en": "The units of production method suits our delivery trucks.",
+          "example_fr": "L'amortissement selon les unités d'œuvre convient à nos camions de livraison."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "The machine loses value every year",
+          "fr": "La machine perd de la valeur chaque année"
+        },
+        {
+          "en": "Depreciation is not a cash payment",
+          "fr": "L'amortissement n'est pas un décaissement"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Audit question",
+          "lines": [
+            {
+              "speaker": "Auditor",
+              "text": "Why is the depreciation charge so high this year?"
+            }
+          ],
+          "options": [
+            "We bought three trucks in January and use the declining balance method, so the charge is highest in the first year.",
+            "Depreciation is random.",
+            "We wanted a smaller profit."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "Expliquer la méthode et l'événement (nouvel achat) justifie le chiffre : l'auditeur veut une cause précise."
+        }
+      ]
+    },
+    {
+      "title_en": "Disposal & impairment",
+      "terms": [
+        {
+          "term": "disposal",
+          "pos": "noun",
+          "translation_fr": "cession (sortie d'actif)",
+          "definition_en": "Selling, scrapping or giving away an asset.",
+          "explanation_fr": "Très courant. La « disposal » sort l'actif du bilan : vente, mise au rebut, don.",
+          "example_en": "Record the disposal of the old printer.",
+          "example_fr": "Enregistre la sortie de l'ancienne imprimante."
+        },
+        {
+          "term": "gain on disposal",
+          "pos": "noun",
+          "translation_fr": "plus-value de cession",
+          "definition_en": "The profit when an asset is sold for more than its net book value.",
+          "explanation_fr": "Très courant. Le « gain on disposal » = prix de vente – valeur nette comptable, s'il est positif.",
+          "example_en": "We made a gain on disposal when we sold the car.",
+          "example_fr": "Nous avons réalisé une plus-value de cession en vendant la voiture."
+        },
+        {
+          "term": "loss on disposal",
+          "pos": "noun",
+          "translation_fr": "moins-value de cession",
+          "definition_en": "The loss when an asset is sold for less than its net book value.",
+          "explanation_fr": "Très courant. Le « loss on disposal » apparaît quand le prix de vente est inférieur à la VNC.",
+          "example_en": "Selling the machine cheaply created a loss on disposal.",
+          "example_fr": "Vendre la machine à bas prix a créé une moins-value de cession."
+        },
+        {
+          "term": "revaluation",
+          "pos": "noun",
+          "translation_fr": "réévaluation",
+          "definition_en": "Changing the recorded value of an asset to its current market value.",
+          "explanation_fr": "Plus rare, mais utile. La « revaluation » met à jour la valeur d'un actif (souvent un terrain ou un immeuble).",
+          "example_en": "The revaluation of the land increased our equity.",
+          "example_fr": "La réévaluation du terrain a augmenté nos capitaux propres."
+        },
+        {
+          "term": "obsolete",
+          "pos": "adjective",
+          "translation_fr": "obsolète (dépassé)",
+          "definition_en": "No longer useful because something better exists.",
+          "explanation_fr": "Très courant. Un actif « obsolete » ne sert plus, même s'il fonctionne : il faut souvent le déprécier.",
+          "example_en": "These old servers are obsolete.",
+          "example_fr": "Ces vieux serveurs sont obsolètes."
+        },
+        {
+          "term": "recoverable amount",
+          "pos": "noun",
+          "translation_fr": "valeur recouvrable",
+          "definition_en": "The higher of an asset's selling price and its value in use.",
+          "explanation_fr": "Plus rare, mais utile. La « recoverable amount » se compare à la VNC : si elle est plus basse, on constate une dépréciation.",
+          "example_en": "The recoverable amount is lower than the book value.",
+          "example_fr": "La valeur recouvrable est inférieure à la valeur comptable."
+        },
+        {
+          "term": "impairment",
+          "pos": "noun",
+          "translation_fr": "dépréciation (perte de valeur)",
+          "definition_en": "A sudden drop in the value of an asset, recorded as a loss.",
+          "explanation_fr": "Très courant. L'« impairment » constate une perte de valeur exceptionnelle (dommage, obsolescence, crise).",
+          "example_en": "The flood caused an impairment of the warehouse.",
+          "example_fr": "L'inondation a entraîné une dépréciation de l'entrepôt."
+        },
+        {
+          "term": "trade-in",
+          "pos": "noun",
+          "translation_fr": "reprise (de l'ancien matériel)",
+          "definition_en": "Giving an old asset as part of the payment for a new one.",
+          "explanation_fr": "Plus rare, mais utile. Le « trade-in » : le vendeur reprend l'ancien véhicule et le déduit du prix du neuf.",
+          "example_en": "The trade-in value of our old van was 2 million francs.",
+          "example_fr": "La valeur de reprise de notre ancienne camionnette était de 2 millions de francs."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "We sold the old car last month",
+          "fr": "Nous avons vendu l'ancienne voiture le mois dernier"
+        },
+        {
+          "en": "The flood damaged the warehouse",
+          "fr": "L'inondation a endommagé l'entrepôt"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Year-end review",
+          "lines": [
+            {
+              "speaker": "Finance director",
+              "text": "The fire destroyed half the warehouse. What happens in the accounts?"
+            }
+          ],
+          "options": [
+            "We must record an impairment, and claim the loss from the insurance company.",
+            "Nothing, the asset register stays the same.",
+            "We add the fire to the assets."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "« We must record an impairment » = « Nous devons constater une dépréciation ». Les comptes doivent refléter la perte de valeur réelle."
+        }
+      ]
+    }
+  ]
+}

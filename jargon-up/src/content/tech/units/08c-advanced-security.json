@@ -1,0 +1,322 @@
+{
+  "level": "B2",
+  "title_en": "Advanced security & compliance",
+  "title_fr": "Sécurité avancée et conformité",
+  "lessons": [
+    {
+      "title_en": "Common attacks",
+      "terms": [
+        {
+          "term": "SQL injection",
+          "pos": "noun",
+          "translation_fr": "injection SQL",
+          "definition_en": "An attack that inserts malicious database commands through a form or a URL.",
+          "explanation_fr": "Très courant. L'« SQL injection » exploite les champs mal protégés. Parade : requêtes paramétrées.",
+          "example_en": "Prepared statements protect against SQL injection.",
+          "example_fr": "Les requêtes préparées protègent contre l'injection SQL."
+        },
+        {
+          "term": "cross-site scripting",
+          "pos": "noun",
+          "translation_fr": "script intersite (XSS)",
+          "definition_en": "An attack that injects malicious JavaScript into a web page seen by other users.",
+          "explanation_fr": "Très courant. Le « cross-site scripting » (XSS) vole sessions et données. Parade : échapper tout contenu affiché.",
+          "example_en": "Escaping user input prevents cross-site scripting.",
+          "example_fr": "Échapper les saisies des utilisateurs empêche le script intersite."
+        },
+        {
+          "term": "social engineering",
+          "pos": "noun",
+          "translation_fr": "ingénierie sociale",
+          "definition_en": "Manipulating people to make them reveal secrets or give access.",
+          "explanation_fr": "Très courant. La « social engineering » attaque l'humain plutôt que la machine : faux technicien, faux patron…",
+          "example_en": "A fake call from \"IT support\" is social engineering.",
+          "example_fr": "Un faux appel du « support informatique » relève de l'ingénierie sociale."
+        },
+        {
+          "term": "brute-force attack",
+          "pos": "noun",
+          "translation_fr": "attaque par force brute",
+          "definition_en": "Trying thousands of passwords until one works.",
+          "explanation_fr": "Très courant. La « brute-force attack » essaie toutes les combinaisons. Parade : limiter les tentatives.",
+          "example_en": "A rate limit stops a brute-force attack.",
+          "example_fr": "Une limite de tentatives arrête une attaque par force brute."
+        },
+        {
+          "term": "denial of service",
+          "pos": "noun",
+          "translation_fr": "déni de service",
+          "definition_en": "An attack that floods a service with traffic so real users cannot use it.",
+          "explanation_fr": "Très courant. Le « denial of service » (DoS, ou DDoS s'il vient de milliers de machines) rend le site inaccessible.",
+          "example_en": "The site was down because of a denial of service attack.",
+          "example_fr": "Le site était inaccessible à cause d'une attaque par déni de service."
+        },
+        {
+          "term": "zero-day",
+          "pos": "noun",
+          "translation_fr": "faille zero-day",
+          "definition_en": "A security flaw unknown to the vendor, so no fix exists yet.",
+          "explanation_fr": "Plus rare, mais utile. Une « zero-day » est exploitée avant que l'éditeur ne la connaisse : aucun correctif n'existe.",
+          "example_en": "Attackers used a zero-day in the browser.",
+          "example_fr": "Les attaquants ont utilisé une faille zero-day du navigateur."
+        },
+        {
+          "term": "botnet",
+          "pos": "noun",
+          "translation_fr": "réseau de machines zombies (botnet)",
+          "definition_en": "A network of infected computers controlled by an attacker.",
+          "explanation_fr": "Très courant. Un « botnet » rassemble des milliers d'appareils piratés, souvent pour des attaques DDoS.",
+          "example_en": "A botnet of cameras attacked the server.",
+          "example_fr": "Un réseau de caméras piratées a attaqué le serveur."
+        },
+        {
+          "term": "credential stuffing",
+          "pos": "noun",
+          "translation_fr": "bourrage d'identifiants",
+          "definition_en": "Using stolen username and password pairs from one site to log in to others.",
+          "explanation_fr": "Plus rare, mais utile. Le « credential stuffing » profite des mots de passe réutilisés. Parade : double authentification.",
+          "example_en": "Credential stuffing works because people reuse passwords.",
+          "example_fr": "Le bourrage d'identifiants marche car les gens réutilisent leurs mots de passe."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Never trust user input",
+          "fr": "Ne fais jamais confiance aux saisies des utilisateurs"
+        },
+        {
+          "en": "Hackers often target people first",
+          "fr": "Les pirates visent souvent d'abord les personnes"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Security review",
+          "lines": [
+            {
+              "speaker": "Auditor",
+              "text": "Your search form builds the SQL query by joining text."
+            }
+          ],
+          "options": [
+            "Thank you. We will use parameterised queries to prevent SQL injection.",
+            "Only experts can hack forms.",
+            "We will hide the form."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "« Parameterised queries to prevent SQL injection » = « Des requêtes paramétrées pour empêcher l'injection SQL ». La parade standard."
+        }
+      ]
+    },
+    {
+      "title_en": "Defence in depth",
+      "terms": [
+        {
+          "term": "least privilege",
+          "pos": "noun",
+          "translation_fr": "moindre privilège",
+          "definition_en": "Giving each user or system only the access it really needs.",
+          "explanation_fr": "Très courant. Le principe du « least privilege » limite les dégâts en cas de compte piraté.",
+          "example_en": "The principle of least privilege limits the damage.",
+          "example_fr": "Le principe du moindre privilège limite les dégâts."
+        },
+        {
+          "term": "zero trust",
+          "pos": "noun",
+          "translation_fr": "confiance zéro (zero trust)",
+          "definition_en": "A security model where no user or device is trusted by default, even inside the network.",
+          "explanation_fr": "Très courant. Le « zero trust » vérifie chaque accès, même depuis le bureau : « ne jamais faire confiance, toujours vérifier ».",
+          "example_en": "With zero trust, every request is checked.",
+          "example_fr": "Avec le zero trust, chaque requête est vérifiée."
+        },
+        {
+          "term": "penetration test",
+          "pos": "noun",
+          "translation_fr": "test d'intrusion",
+          "definition_en": "An authorised attack to find weaknesses before real attackers do.",
+          "explanation_fr": "Très courant. Le « penetration test » (pentest) est mené par des experts autorisés, avec un rapport à la clé.",
+          "example_en": "The penetration test found three serious problems.",
+          "example_fr": "Le test d'intrusion a trouvé trois problèmes graves."
+        },
+        {
+          "term": "threat model",
+          "pos": "noun",
+          "translation_fr": "modèle de menaces",
+          "definition_en": "An analysis of who could attack a system, how, and what to protect.",
+          "explanation_fr": "Plus rare, mais utile. Le « threat model » répond à : qui peut nous attaquer, comment, et qu'avons-nous à perdre ?",
+          "example_en": "We updated the threat model for the new app.",
+          "example_fr": "Nous avons mis à jour le modèle de menaces pour la nouvelle appli."
+        },
+        {
+          "term": "attack surface",
+          "pos": "noun",
+          "translation_fr": "surface d'attaque",
+          "definition_en": "All the points where an attacker could try to enter a system.",
+          "explanation_fr": "Plus rare, mais utile. Réduire l'« attack surface » : fermer les ports inutiles, supprimer les vieux comptes…",
+          "example_en": "Each new feature increases the attack surface.",
+          "example_fr": "Chaque nouvelle fonctionnalité augmente la surface d'attaque."
+        },
+        {
+          "term": "bug bounty",
+          "pos": "noun",
+          "translation_fr": "programme de prime aux bugs",
+          "definition_en": "A programme that pays people who report security flaws.",
+          "explanation_fr": "Plus rare, mais utile. Le « bug bounty » récompense les chercheurs qui signalent des failles de façon responsable.",
+          "example_en": "A student earned 2,000 dollars from our bug bounty.",
+          "example_fr": "Une étudiante a gagné 2 000 dollars grâce à notre programme de prime aux bugs."
+        },
+        {
+          "term": "hashing",
+          "pos": "noun",
+          "translation_fr": "hachage",
+          "definition_en": "Turning data into a fixed code that cannot be reversed.",
+          "explanation_fr": "Très courant. Le « hashing » (bcrypt, Argon2) protège les mots de passe : on ne les stocke jamais en clair.",
+          "example_en": "Hashing protects passwords if the database is stolen.",
+          "example_fr": "Le hachage protège les mots de passe si la base est volée."
+        },
+        {
+          "term": "salt",
+          "pos": "noun",
+          "translation_fr": "sel (cryptographique)",
+          "definition_en": "Random data added to a password before hashing it.",
+          "explanation_fr": "Plus rare, mais utile. Le « salt » rend chaque empreinte unique, même pour deux mots de passe identiques.",
+          "example_en": "Each password gets its own salt.",
+          "example_fr": "Chaque mot de passe reçoit son propre sel."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Store passwords only as hashes",
+          "fr": "Ne stocke les mots de passe que sous forme d'empreintes"
+        },
+        {
+          "en": "Give people only the access they need",
+          "fr": "Ne donne aux gens que l'accès dont ils ont besoin"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "New intern",
+          "lines": [
+            {
+              "speaker": "Team lead",
+              "text": "The intern needs to read the sales reports. Should we give him admin access?"
+            }
+          ],
+          "options": [
+            "No, let's follow least privilege and give read access to the reports only.",
+            "Yes, admin access is easier for everyone.",
+            "Let's share your password with him."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "« Follow least privilege » = « Appliquer le moindre privilège ». Chacun n'a que les accès dont il a besoin."
+        }
+      ]
+    },
+    {
+      "title_en": "Identity & compliance",
+      "terms": [
+        {
+          "term": "single sign-on",
+          "pos": "noun",
+          "translation_fr": "authentification unique (SSO)",
+          "definition_en": "Logging in once to access several applications.",
+          "explanation_fr": "Très courant. Le « single sign-on » (SSO) : un seul identifiant pour tous les outils de l'entreprise.",
+          "example_en": "With single sign-on, employees use one password for all tools.",
+          "example_fr": "Avec l'authentification unique, les employés ont un seul mot de passe pour tous les outils."
+        },
+        {
+          "term": "OAuth",
+          "pos": "noun",
+          "translation_fr": "OAuth",
+          "definition_en": "A standard that lets an app access your data on another service without your password.",
+          "explanation_fr": "Très courant. « OAuth » est derrière « Se connecter avec Google » : l'appli reçoit un jeton, pas ton mot de passe.",
+          "example_en": "The app uses OAuth to connect with Google.",
+          "example_fr": "L'appli utilise OAuth pour se connecter avec Google."
+        },
+        {
+          "term": "audit log",
+          "pos": "noun",
+          "translation_fr": "journal d'audit",
+          "definition_en": "A record of who did what and when in a system.",
+          "explanation_fr": "Très courant. L'« audit log » garde la trace des actions sensibles : connexions, suppressions, paiements.",
+          "example_en": "The audit log shows who deleted the file.",
+          "example_fr": "Le journal d'audit montre qui a supprimé le fichier."
+        },
+        {
+          "term": "GDPR",
+          "pos": "noun",
+          "translation_fr": "RGPD",
+          "definition_en": "The European law that protects personal data.",
+          "explanation_fr": "Très courant. Le « GDPR » (RGPD) s'applique dès qu'on traite les données de personnes en Europe.",
+          "example_en": "GDPR applies to our European customers.",
+          "example_fr": "Le RGPD s'applique à nos clients européens."
+        },
+        {
+          "term": "incident response",
+          "pos": "noun",
+          "translation_fr": "réponse aux incidents",
+          "definition_en": "The plan and actions taken after a security attack.",
+          "explanation_fr": "Très courant. L'« incident response » : détecter, contenir, corriger, communiquer, tirer les leçons.",
+          "example_en": "Our incident response plan starts with isolating the server.",
+          "example_fr": "Notre plan de réponse aux incidents commence par isoler le serveur."
+        },
+        {
+          "term": "CVE",
+          "pos": "noun",
+          "translation_fr": "CVE (identifiant de faille publique)",
+          "definition_en": "Common Vulnerabilities and Exposures: a public ID for a known security flaw.",
+          "explanation_fr": "Plus rare, mais utile. Un « CVE » (ex. CVE-2024-1234) identifie une faille connue et permet de suivre son correctif.",
+          "example_en": "This library is affected by a critical CVE.",
+          "example_fr": "Cette bibliothèque est touchée par une CVE critique."
+        },
+        {
+          "term": "compliance",
+          "pos": "noun",
+          "translation_fr": "conformité",
+          "definition_en": "Following the laws, standards and rules that apply to a business.",
+          "explanation_fr": "Très courant. La « compliance » (RGPD, normes bancaires, ISO 27001) est exigée par les clients et les régulateurs.",
+          "example_en": "The bank asked for proof of compliance.",
+          "example_fr": "La banque a demandé une preuve de conformité."
+        },
+        {
+          "term": "security awareness",
+          "pos": "noun",
+          "translation_fr": "sensibilisation à la sécurité",
+          "definition_en": "Training that teaches employees to recognise threats.",
+          "explanation_fr": "Très courant. La « security awareness » forme les équipes : la plupart des attaques commencent par un humain trompé.",
+          "example_en": "Security awareness training reduced phishing clicks.",
+          "example_fr": "La formation de sensibilisation à la sécurité a réduit les clics sur l'hameçonnage."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Report any incident within one hour",
+          "fr": "Signale tout incident dans l'heure"
+        },
+        {
+          "en": "Log every sensitive action",
+          "fr": "Enregistre chaque action sensible"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Data breach",
+          "lines": [
+            {
+              "speaker": "CEO",
+              "text": "Customer data may have leaked. What do we do first?"
+            }
+          ],
+          "options": [
+            "We follow the incident response plan: isolate the system, assess the damage, then inform the customers and the authorities.",
+            "We say nothing and hope nobody notices.",
+            "We delete all the logs."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "« We follow the incident response plan » = « Nous suivons le plan de réponse aux incidents ». Cacher une fuite aggrave les conséquences légales."
+        }
+      ]
+    }
+  ]
+}

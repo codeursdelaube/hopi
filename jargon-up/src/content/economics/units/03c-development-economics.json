@@ -1,0 +1,323 @@
+{
+  "level": "B2",
+  "title_en": "Development economics",
+  "title_fr": "Économie du développement",
+  "lessons": [
+    {
+      "title_en": "Poverty & inequality",
+      "terms": [
+        {
+          "term": "poverty line",
+          "pos": "noun",
+          "translation_fr": "seuil de pauvreté",
+          "definition_en": "The income level below which a person is considered poor.",
+          "explanation_fr": "Très courant. La « poverty line » internationale est d'environ 2,15 dollars par jour (Banque mondiale).",
+          "example_en": "A third of the population lives below the poverty line.",
+          "example_fr": "Un tiers de la population vit sous le seuil de pauvreté."
+        },
+        {
+          "term": "extreme poverty",
+          "pos": "noun",
+          "translation_fr": "extrême pauvreté",
+          "definition_en": "Living on less than the international minimum needed for basic survival.",
+          "explanation_fr": "Très courant. L'« extreme poverty » se concentre de plus en plus en Afrique subsaharienne.",
+          "example_en": "Extreme poverty fell in Asia over 30 years.",
+          "example_fr": "L'extrême pauvreté a reculé en Asie en 30 ans."
+        },
+        {
+          "term": "Gini coefficient",
+          "pos": "noun",
+          "translation_fr": "coefficient de Gini",
+          "definition_en": "A number from 0 to 1 that measures income inequality.",
+          "explanation_fr": "Plus rare, mais utile. Le « Gini coefficient » : 0 = égalité parfaite, 1 = une personne a tout.",
+          "example_en": "South Africa has one of the highest Gini coefficient values.",
+          "example_fr": "L'Afrique du Sud a l'un des coefficients de Gini les plus élevés."
+        },
+        {
+          "term": "SDGs",
+          "pos": "noun",
+          "translation_fr": "ODD (objectifs de développement durable)",
+          "definition_en": "The 17 Sustainable Development Goals adopted by the UN for 2030.",
+          "explanation_fr": "Très courant. Les « SDGs » fixent 17 objectifs mondiaux : pauvreté, faim, santé, éducation, climat…",
+          "example_en": "The project contributes to three SDGs.",
+          "example_fr": "Le projet contribue à trois ODD."
+        },
+        {
+          "term": "multidimensional poverty",
+          "pos": "noun",
+          "translation_fr": "pauvreté multidimensionnelle",
+          "definition_en": "Poverty measured by health, education and living standards, not only income.",
+          "explanation_fr": "Plus rare, mais utile. La « multidimensional poverty » compte aussi l'accès à l'eau, l'électricité, l'école…",
+          "example_en": "Multidimensional poverty is higher in rural areas.",
+          "example_fr": "La pauvreté multidimensionnelle est plus élevée en zone rurale."
+        },
+        {
+          "term": "social safety net",
+          "pos": "noun",
+          "translation_fr": "filet de sécurité sociale",
+          "definition_en": "Public programmes that protect the poorest from falling into deeper poverty.",
+          "explanation_fr": "Très courant. Le « social safety net » regroupe transferts, cantines scolaires, aides alimentaires…",
+          "example_en": "The social safety net protected families during the drought.",
+          "example_fr": "Le filet de sécurité sociale a protégé les familles pendant la sécheresse."
+        },
+        {
+          "term": "cash transfer",
+          "pos": "noun",
+          "translation_fr": "transfert monétaire",
+          "definition_en": "Money given directly to poor households.",
+          "explanation_fr": "Très courant. Le « cash transfer », souvent par mobile money, laisse les familles choisir leurs priorités.",
+          "example_en": "The cash transfer is paid by mobile money.",
+          "example_fr": "Le transfert monétaire est versé par mobile money."
+        },
+        {
+          "term": "vulnerability",
+          "pos": "noun",
+          "translation_fr": "vulnérabilité",
+          "definition_en": "The risk of falling into poverty after a shock.",
+          "explanation_fr": "Très courant. La « vulnerability » concerne ceux qui ne sont pas pauvres… mais pourraient le devenir après une sécheresse ou une maladie.",
+          "example_en": "Climate change increases the vulnerability of farmers.",
+          "example_fr": "Le changement climatique accroît la vulnérabilité des agriculteurs."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Income is not the only measure of poverty",
+          "fr": "Le revenu n'est pas la seule mesure de la pauvreté"
+        },
+        {
+          "en": "Direct payments reach families quickly",
+          "fr": "Les paiements directs atteignent vite les familles"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Programme design",
+          "lines": [
+            {
+              "speaker": "Donor",
+              "text": "Should we give food or cash to poor families?"
+            }
+          ],
+          "options": [
+            "Where markets work, a cash transfer by mobile money is faster and lets families choose. Where food is scarce, food aid is better.",
+            "Always food, people waste cash.",
+            "Give nothing."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "Le choix entre aide en nature et transfert monétaire dépend du fonctionnement des marchés locaux."
+        }
+      ]
+    },
+    {
+      "title_en": "Structural transformation",
+      "terms": [
+        {
+          "term": "industrialisation",
+          "pos": "noun",
+          "translation_fr": "industrialisation",
+          "definition_en": "The development of industries in a country.",
+          "explanation_fr": "Très courant. L'« industrialisation » transforme une économie agricole en économie manufacturière.",
+          "example_en": "Industrialisation created millions of jobs in Asia.",
+          "example_fr": "L'industrialisation a créé des millions d'emplois en Asie.",
+          "accept": ["industrialization"]
+        },
+        {
+          "term": "manufacturing",
+          "pos": "noun",
+          "translation_fr": "industrie manufacturière",
+          "definition_en": "Making goods in factories.",
+          "explanation_fr": "Très courant. Le « manufacturing » crée des emplois stables et des gains de productivité.",
+          "example_en": "Manufacturing is only 10 percent of GDP.",
+          "example_fr": "L'industrie manufacturière ne représente que 10 pour cent du PIB."
+        },
+        {
+          "term": "economic diversification",
+          "pos": "noun",
+          "translation_fr": "diversification économique",
+          "definition_en": "Developing new sectors to depend less on one product.",
+          "explanation_fr": "Très courant. L'« economic diversification » réduit la dépendance au pétrole, au cacao, aux minerais…",
+          "example_en": "Economic diversification protects against price shocks.",
+          "example_fr": "La diversification économique protège contre les chocs de prix."
+        },
+        {
+          "term": "structural transformation",
+          "pos": "noun",
+          "translation_fr": "transformation structurelle",
+          "definition_en": "The shift of workers from low-productivity to high-productivity sectors.",
+          "explanation_fr": "Plus rare, mais utile. La « structural transformation » : passer de l'agriculture de subsistance à l'industrie et aux services modernes.",
+          "example_en": "Structural transformation is slow in many African countries.",
+          "example_fr": "La transformation structurelle est lente dans beaucoup de pays africains."
+        },
+        {
+          "term": "resource curse",
+          "pos": "noun",
+          "translation_fr": "malédiction des ressources",
+          "definition_en": "When countries rich in natural resources grow slowly or suffer from conflict.",
+          "explanation_fr": "Plus rare, mais utile. La « resource curse » : le pétrole ou les mines peuvent nourrir corruption et dépendance.",
+          "example_en": "Good governance can avoid the resource curse.",
+          "example_fr": "Une bonne gouvernance peut éviter la malédiction des ressources."
+        },
+        {
+          "term": "Dutch disease",
+          "pos": "noun",
+          "translation_fr": "syndrome hollandais",
+          "definition_en": "When a resource boom raises the currency and hurts other exports.",
+          "explanation_fr": "Plus rare, mais utile. La « Dutch disease » : le boom gazier des Pays-Bas a nui à leur industrie dans les années 1960.",
+          "example_en": "Oil exports caused Dutch disease in the economy.",
+          "example_fr": "Les exportations de pétrole ont provoqué un syndrome hollandais dans l'économie."
+        },
+        {
+          "term": "leapfrogging",
+          "pos": "noun",
+          "translation_fr": "saut technologique (leapfrogging)",
+          "definition_en": "Skipping an older technology to adopt the newest directly.",
+          "explanation_fr": "Plus rare, mais utile. Le « leapfrogging » : l'Afrique est passée directement au mobile sans réseau fixe généralisé.",
+          "example_en": "Mobile money is a classic example of leapfrogging.",
+          "example_fr": "Le mobile money est un exemple classique de saut technologique."
+        },
+        {
+          "term": "local content",
+          "pos": "noun",
+          "translation_fr": "contenu local",
+          "definition_en": "Rules that require foreign companies to use local workers, suppliers or goods.",
+          "explanation_fr": "Plus rare, mais utile. Le « local content » oblige les compagnies minières ou pétrolières à acheter et embaucher localement.",
+          "example_en": "The mining code includes local content rules.",
+          "example_fr": "Le code minier comprend des règles de contenu local."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "We must process our raw materials here",
+          "fr": "Nous devons transformer nos matières premières ici"
+        },
+        {
+          "en": "Depending on one product is risky",
+          "fr": "Dépendre d'un seul produit est risqué"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Oil discovery",
+          "lines": [
+            {
+              "speaker": "Journalist",
+              "text": "Oil was discovered offshore. Will the country become rich?"
+            }
+          ],
+          "options": [
+            "Maybe, but only if it avoids the resource curse: transparent contracts, local content and economic diversification.",
+            "Yes, automatically.",
+            "Oil always destroys countries."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "Les ressources naturelles enrichissent seulement avec de bonnes institutions et une stratégie de diversification."
+        }
+      ]
+    },
+    {
+      "title_en": "Development finance",
+      "terms": [
+        {
+          "term": "development bank",
+          "pos": "noun",
+          "translation_fr": "banque de développement",
+          "definition_en": "A bank that finances long-term projects for development.",
+          "explanation_fr": "Très courant. La « development bank » (BAD, BOAD, Banque mondiale) finance routes, énergie, agriculture…",
+          "example_en": "The development bank financed the new road.",
+          "example_fr": "La banque de développement a financé la nouvelle route."
+        },
+        {
+          "term": "concessional loan",
+          "pos": "noun",
+          "translation_fr": "prêt concessionnel",
+          "definition_en": "A loan with lower interest and longer repayment than market loans.",
+          "explanation_fr": "Plus rare, mais utile. Le « concessional loan » est accordé à des conditions très favorables aux pays à faible revenu.",
+          "example_en": "The country received a concessional loan from the World Bank.",
+          "example_fr": "Le pays a reçu un prêt concessionnel de la Banque mondiale."
+        },
+        {
+          "term": "technical assistance",
+          "pos": "noun",
+          "translation_fr": "assistance technique",
+          "definition_en": "Expert help and training given to a country or institution.",
+          "explanation_fr": "Très courant. La « technical assistance » transfère des compétences (fiscalité, statistiques, santé…).",
+          "example_en": "The IMF provides technical assistance on tax collection.",
+          "example_fr": "Le FMI fournit une assistance technique sur le recouvrement des impôts."
+        },
+        {
+          "term": "public-private partnership",
+          "pos": "noun",
+          "translation_fr": "partenariat public-privé (PPP)",
+          "definition_en": "A project where the state and a private company share investment and risks.",
+          "explanation_fr": "Très courant. Le « public-private partnership » finance des infrastructures : le privé construit et exploite, l'État contrôle.",
+          "example_en": "The new airport is a public-private partnership.",
+          "example_fr": "Le nouvel aéroport est un partenariat public-privé."
+        },
+        {
+          "term": "budget support",
+          "pos": "noun",
+          "translation_fr": "appui budgétaire",
+          "definition_en": "Aid paid directly into a government's budget.",
+          "explanation_fr": "Plus rare, mais utile. Le « budget support » renforce les systèmes nationaux, mais exige confiance et transparence.",
+          "example_en": "The EU suspended budget support after the coup.",
+          "example_fr": "L'UE a suspendu l'appui budgétaire après le coup d'État."
+        },
+        {
+          "term": "aid effectiveness",
+          "pos": "noun",
+          "translation_fr": "efficacité de l'aide",
+          "definition_en": "How well aid achieves real results.",
+          "explanation_fr": "Plus rare, mais utile. L'« aid effectiveness » repose sur l'appropriation nationale, l'alignement et la mesure des résultats.",
+          "example_en": "Aid effectiveness improves when countries lead their own plans.",
+          "example_fr": "L'efficacité de l'aide s'améliore quand les pays pilotent leurs propres plans."
+        },
+        {
+          "term": "conditionality",
+          "pos": "noun",
+          "translation_fr": "conditionnalité",
+          "definition_en": "Conditions that a borrower must meet to receive a loan or aid.",
+          "explanation_fr": "Plus rare, mais utile. La « conditionality » des prêts du FMI (réformes, réduction des déficits) est souvent débattue.",
+          "example_en": "IMF conditionality required cuts in fuel subsidies.",
+          "example_fr": "La conditionnalité du FMI exigeait une réduction des subventions au carburant."
+        },
+        {
+          "term": "South-South cooperation",
+          "pos": "noun",
+          "translation_fr": "coopération Sud-Sud",
+          "definition_en": "Cooperation between developing countries.",
+          "explanation_fr": "Plus rare, mais utile. La « South-South cooperation » : échanges d'expériences et de financements entre pays du Sud.",
+          "example_en": "South-South cooperation helped train our nurses.",
+          "example_fr": "La coopération Sud-Sud a aidé à former nos infirmiers."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Aid works best with local ownership",
+          "fr": "L'aide fonctionne mieux quand le pays se l'approprie"
+        },
+        {
+          "en": "The loan has very low interest",
+          "fr": "Le prêt a un taux d'intérêt très faible"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Financing a power plant",
+          "lines": [
+            {
+              "speaker": "Minister",
+              "text": "We need a solar plant, but the budget is tight."
+            }
+          ],
+          "options": [
+            "A public-private partnership could work, with a concessional loan from a development bank to reduce the cost.",
+            "Borrow at any rate from anyone.",
+            "Forget the project."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "Combiner PPP et financement concessionnel est une voie courante pour les infrastructures."
+        }
+      ]
+    }
+  ]
+}

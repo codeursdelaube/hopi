@@ -1,0 +1,324 @@
+{
+  "level": "B1",
+  "title_en": "Torts, liability & insurance",
+  "title_fr": "Responsabilité civile et assurance",
+  "lessons": [
+    {
+      "title_en": "Civil liability",
+      "terms": [
+        {
+          "term": "tort",
+          "pos": "noun",
+          "translation_fr": "délit civil (fait dommageable)",
+          "definition_en": "A wrongful act that causes harm and allows the victim to sue.",
+          "explanation_fr": "Plus rare, mais utile. Le « tort » est le cœur de la responsabilité civile extracontractuelle en common law.",
+          "example_en": "Defamation is a tort.",
+          "example_fr": "La diffamation est un délit civil."
+        },
+        {
+          "term": "negligence",
+          "pos": "noun",
+          "translation_fr": "négligence (faute d'imprudence)",
+          "definition_en": "Failing to take reasonable care, causing harm to others.",
+          "explanation_fr": "Très courant. La « negligence » : ne pas faire ce qu'une personne raisonnable aurait fait.",
+          "example_en": "The hospital was sued for negligence.",
+          "example_fr": "L'hôpital a été poursuivi pour négligence."
+        },
+        {
+          "term": "duty of care",
+          "pos": "noun",
+          "translation_fr": "devoir de prudence (obligation de vigilance)",
+          "definition_en": "The legal duty to avoid causing harm to others.",
+          "explanation_fr": "Plus rare, mais utile. Le « duty of care » : un médecin envers son patient, un employeur envers ses salariés.",
+          "example_en": "Teachers have a duty of care towards pupils.",
+          "example_fr": "Les enseignants ont un devoir de vigilance envers les élèves."
+        },
+        {
+          "term": "causation",
+          "pos": "noun",
+          "translation_fr": "lien de causalité",
+          "definition_en": "The link between an act and the harm it caused.",
+          "explanation_fr": "Plus rare, mais utile. La « causation » doit être prouvée : la faute a-t-elle réellement causé le dommage ?",
+          "example_en": "The victim must prove causation.",
+          "example_fr": "La victime doit prouver le lien de causalité."
+        },
+        {
+          "term": "personal injury",
+          "pos": "noun",
+          "translation_fr": "dommage corporel",
+          "definition_en": "Physical or mental harm to a person.",
+          "explanation_fr": "Très courant. La « personal injury » ouvre droit à indemnisation (soins, perte de revenus, souffrance).",
+          "example_en": "She claimed for personal injury after the fall.",
+          "example_fr": "Elle a demandé réparation de son dommage corporel après la chute."
+        },
+        {
+          "term": "vicarious liability",
+          "pos": "noun",
+          "translation_fr": "responsabilité du fait d'autrui",
+          "definition_en": "Liability for harm caused by someone else, such as an employee.",
+          "explanation_fr": "Plus rare, mais utile. La « vicarious liability » : l'employeur répond des fautes de ses salariés dans leur travail.",
+          "example_en": "The bus company has vicarious liability for its drivers.",
+          "example_fr": "La compagnie de bus est responsable du fait de ses chauffeurs."
+        },
+        {
+          "term": "strict liability",
+          "pos": "noun",
+          "translation_fr": "responsabilité sans faute (objective)",
+          "definition_en": "Liability even without proof of fault.",
+          "explanation_fr": "Plus rare, mais utile. La « strict liability » s'applique par exemple aux produits défectueux ou aux animaux dangereux.",
+          "example_en": "Manufacturers face strict liability for dangerous products.",
+          "example_fr": "Les fabricants sont soumis à une responsabilité sans faute pour les produits dangereux."
+        },
+        {
+          "term": "contributory negligence",
+          "pos": "noun",
+          "translation_fr": "faute de la victime (partage de responsabilité)",
+          "definition_en": "When the victim's own carelessness partly caused the harm.",
+          "explanation_fr": "Plus rare, mais utile. La « contributory negligence » réduit l'indemnisation de la victime.",
+          "example_en": "Not wearing a helmet was contributory negligence.",
+          "example_fr": "Ne pas porter de casque constituait une faute de la victime."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "The person at fault must repair the damage",
+          "fr": "La personne fautive doit réparer le dommage"
+        },
+        {
+          "en": "He fell because the floor was wet",
+          "fr": "Il est tombé parce que le sol était mouillé"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Slippery floor",
+          "lines": [
+            {
+              "speaker": "Shop owner",
+              "text": "A customer slipped on the wet floor. It's not my fault, he should look where he walks."
+            }
+          ],
+          "options": [
+            "You have a duty of care. A warning sign could have prevented it. Inform your insurer and stay polite with the customer.",
+            "Blame the customer publicly.",
+            "Clean the floor and say nothing."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "Le commerçant a un devoir de vigilance ; il faut prévenir l'assureur."
+        }
+      ]
+    },
+    {
+      "title_en": "Insurance",
+      "terms": [
+        {
+          "term": "insurer",
+          "pos": "noun",
+          "translation_fr": "assureur",
+          "definition_en": "The company that provides insurance.",
+          "explanation_fr": "Très courant. L'« insurer » indemnise l'assuré en échange de la prime.",
+          "example_en": "Call your insurer right after the accident.",
+          "example_fr": "Appelle ton assureur juste après l'accident."
+        },
+        {
+          "term": "policyholder",
+          "pos": "noun",
+          "translation_fr": "assuré (souscripteur)",
+          "definition_en": "The person who owns an insurance policy.",
+          "explanation_fr": "Très courant. Le « policyholder » paie la prime et bénéficie de la garantie.",
+          "example_en": "The policyholder must declare any change of address.",
+          "example_fr": "L'assuré doit déclarer tout changement d'adresse."
+        },
+        {
+          "term": "insurance policy",
+          "pos": "noun",
+          "translation_fr": "police d'assurance (contrat d'assurance)",
+          "definition_en": "The contract between an insurer and a policyholder.",
+          "explanation_fr": "Très courant. L'« insurance policy » précise garanties, exclusions et franchises.",
+          "example_en": "Read your insurance policy carefully.",
+          "example_fr": "Lis attentivement ta police d'assurance."
+        },
+        {
+          "term": "premium",
+          "pos": "noun",
+          "translation_fr": "prime (cotisation)",
+          "definition_en": "The amount paid regularly for insurance.",
+          "explanation_fr": "Très courant. La « premium » est le prix de l'assurance, payé chaque mois ou chaque année.",
+          "example_en": "The premium rose by 10 percent this year.",
+          "example_fr": "La prime a augmenté de 10 pour cent cette année."
+        },
+        {
+          "term": "deductible",
+          "pos": "noun",
+          "translation_fr": "franchise",
+          "definition_en": "The part of a loss that the policyholder pays before the insurer pays.",
+          "explanation_fr": "Très courant. Le « deductible » (UK : excess) reste à ta charge à chaque sinistre.",
+          "example_en": "The deductible is 50,000 francs.",
+          "example_fr": "La franchise est de 50 000 francs.",
+          "accept": ["excess"]
+        },
+        {
+          "term": "coverage",
+          "pos": "noun",
+          "translation_fr": "couverture (garantie)",
+          "definition_en": "What an insurance policy protects against.",
+          "explanation_fr": "Très courant. La « coverage » (UK : cover) définit ce qui est assuré et jusqu'à quel montant.",
+          "example_en": "This policy offers coverage against fire and theft.",
+          "example_fr": "Cette police offre une couverture contre l'incendie et le vol.",
+          "accept": ["cover"]
+        },
+        {
+          "term": "exclusion",
+          "pos": "noun",
+          "translation_fr": "exclusion (de garantie)",
+          "definition_en": "A situation that an insurance policy does not cover.",
+          "explanation_fr": "Plus rare, mais utile. L'« exclusion » est un cas non couvert : à lire avant de signer.",
+          "example_en": "Flooding is an exclusion in this policy.",
+          "example_fr": "L'inondation est une exclusion de cette police."
+        },
+        {
+          "term": "loss adjuster",
+          "pos": "noun",
+          "translation_fr": "expert en assurance",
+          "definition_en": "An expert who assesses the amount of a loss for the insurer.",
+          "explanation_fr": "Plus rare, mais utile. Le « loss adjuster » évalue les dommages et le montant de l'indemnité.",
+          "example_en": "The loss adjuster visited the damaged shop.",
+          "example_fr": "L'expert en assurance a visité la boutique endommagée."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Read the exclusions before signing",
+          "fr": "Lis les exclusions avant de signer"
+        },
+        {
+          "en": "The insurer will send an expert",
+          "fr": "L'assureur enverra un expert"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Flooded shop",
+          "lines": [
+            {
+              "speaker": "Shopkeeper",
+              "text": "My shop flooded, but the insurer says it's not covered!"
+            }
+          ],
+          "options": [
+            "Let's check your insurance policy. If flooding is an exclusion, they're right. If not, ask for the loss adjuster's report in writing.",
+            "Insurers always lie.",
+            "Set fire to it to get paid."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "Vérifier la police et demander un rapport écrit : la démarche à suivre en cas de refus."
+        }
+      ]
+    },
+    {
+      "title_en": "Reputation & privacy",
+      "terms": [
+        {
+          "term": "defamation",
+          "pos": "noun",
+          "translation_fr": "diffamation",
+          "definition_en": "Saying or writing false things that harm someone's reputation.",
+          "explanation_fr": "Très courant. La « defamation » couvre l'écrit (libel) et l'oral (slander).",
+          "example_en": "The minister sued the newspaper for defamation.",
+          "example_fr": "Le ministre a poursuivi le journal pour diffamation."
+        },
+        {
+          "term": "libel",
+          "pos": "noun",
+          "translation_fr": "diffamation écrite",
+          "definition_en": "Defamation in written or published form, including online.",
+          "explanation_fr": "Plus rare, mais utile. Le « libel » vise ce qui est publié : journal, post, vidéo.",
+          "example_en": "A false Facebook post can be libel.",
+          "example_fr": "Une fausse publication sur Facebook peut constituer une diffamation écrite."
+        },
+        {
+          "term": "slander",
+          "pos": "noun",
+          "translation_fr": "diffamation verbale (calomnie)",
+          "definition_en": "Defamation spoken aloud.",
+          "explanation_fr": "Plus rare, mais utile. Le « slander » est oral : plus difficile à prouver que le libel.",
+          "example_en": "Spreading lies about a neighbour is slander.",
+          "example_fr": "Répandre des mensonges sur un voisin est de la calomnie."
+        },
+        {
+          "term": "right of reply",
+          "pos": "noun",
+          "translation_fr": "droit de réponse",
+          "definition_en": "The right to answer publicly a statement made about you in the media.",
+          "explanation_fr": "Plus rare, mais utile. Le « right of reply » oblige le média à publier la réponse de la personne mise en cause.",
+          "example_en": "The newspaper published her right of reply.",
+          "example_fr": "Le journal a publié son droit de réponse."
+        },
+        {
+          "term": "invasion of privacy",
+          "pos": "noun",
+          "translation_fr": "atteinte à la vie privée",
+          "definition_en": "Intruding into someone's private life without permission.",
+          "explanation_fr": "Très courant. L'« invasion of privacy » : publier des photos privées, lire des messages, filmer chez autrui…",
+          "example_en": "Posting his medical file online was an invasion of privacy.",
+          "example_fr": "Publier son dossier médical en ligne était une atteinte à la vie privée."
+        },
+        {
+          "term": "retraction",
+          "pos": "noun",
+          "translation_fr": "rétractation (démenti)",
+          "definition_en": "A public statement admitting that something published was wrong.",
+          "explanation_fr": "Plus rare, mais utile. La « retraction » peut réduire les dommages-intérêts en cas de diffamation.",
+          "example_en": "The website published a retraction.",
+          "example_fr": "Le site a publié un démenti."
+        },
+        {
+          "term": "malicious",
+          "pos": "adjective",
+          "translation_fr": "malveillant (intentionnel)",
+          "definition_en": "Done on purpose to cause harm.",
+          "explanation_fr": "Plus rare, mais utile. Une intention « malicious » aggrave la responsabilité.",
+          "example_en": "The rumour was malicious.",
+          "example_fr": "La rumeur était malveillante."
+        },
+        {
+          "term": "public interest",
+          "pos": "noun",
+          "translation_fr": "intérêt public",
+          "definition_en": "What is good for society as a whole.",
+          "explanation_fr": "Très courant. Le « public interest » peut justifier la publication d'informations gênantes mais vraies.",
+          "example_en": "The story was published in the public interest.",
+          "example_fr": "L'article a été publié dans l'intérêt public."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Think before you post",
+          "fr": "Réfléchis avant de publier"
+        },
+        {
+          "en": "Truth is a defence against defamation",
+          "fr": "La vérité est une défense contre la diffamation"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Angry post",
+          "lines": [
+            {
+              "speaker": "Friend",
+              "text": "My ex-boss is a thief! I'll post it on Facebook with his photo."
+            }
+          ],
+          "options": [
+            "Careful: without proof, that could be libel. If he stole from you, file a complaint with the police instead.",
+            "Post it with his address too.",
+            "Write it anonymously, it's safe."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "Accuser publiquement sans preuve expose à des poursuites ; la plainte est la voie légale."
+        }
+      ]
+    }
+  ]
+}

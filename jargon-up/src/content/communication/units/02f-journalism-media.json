@@ -1,0 +1,322 @@
+{
+  "level": "B1",
+  "title_en": "Journalism & media literacy",
+  "title_fr": "Journalisme et éducation aux médias",
+  "lessons": [
+    {
+      "title_en": "Inside the newsroom",
+      "terms": [
+        {
+          "term": "newsroom",
+          "pos": "noun",
+          "translation_fr": "salle de rédaction",
+          "definition_en": "The place where journalists prepare the news.",
+          "explanation_fr": "Très courant. La « newsroom » est le cœur d'un média : on y décide quelles informations publier.",
+          "example_en": "The newsroom is very busy before the evening news.",
+          "example_fr": "La salle de rédaction est très agitée avant le journal du soir."
+        },
+        {
+          "term": "reporter",
+          "pos": "noun",
+          "translation_fr": "reporter (journaliste de terrain)",
+          "definition_en": "A journalist who collects information and writes stories.",
+          "explanation_fr": "Très courant. Le « reporter » va sur le terrain, interroge et vérifie.",
+          "example_en": "A reporter called to ask about the new factory.",
+          "example_fr": "Un journaliste a appelé au sujet de la nouvelle usine."
+        },
+        {
+          "term": "editor",
+          "pos": "noun",
+          "translation_fr": "rédacteur en chef (éditeur)",
+          "definition_en": "The person who decides what is published and checks the stories.",
+          "explanation_fr": "Très courant. L'« editor » relit, corrige et choisit. Attention : ce n'est pas l'éditeur au sens français (publisher).",
+          "example_en": "The editor rejected the article.",
+          "example_fr": "Le rédacteur en chef a refusé l'article."
+        },
+        {
+          "term": "breaking news",
+          "pos": "noun",
+          "translation_fr": "information de dernière minute",
+          "definition_en": "Very recent, important news.",
+          "explanation_fr": "Très courant. Les « breaking news » interrompent les programmes : vitesse et vérification s'opposent.",
+          "example_en": "The fire was breaking news on every channel.",
+          "example_fr": "L'incendie faisait l'objet d'une information de dernière minute sur toutes les chaînes."
+        },
+        {
+          "term": "byline",
+          "pos": "noun",
+          "translation_fr": "signature (d'un article)",
+          "definition_en": "The line that gives the name of the journalist who wrote an article.",
+          "explanation_fr": "Plus rare, mais utile. La « byline » indique l'auteur de l'article.",
+          "example_en": "The byline shows who wrote the story.",
+          "example_fr": "La signature indique qui a écrit l'article."
+        },
+        {
+          "term": "beat",
+          "pos": "noun",
+          "translation_fr": "rubrique (domaine couvert)",
+          "definition_en": "The topic or area a journalist covers regularly.",
+          "explanation_fr": "Plus rare, mais utile. Le « beat » est la spécialité du journaliste : économie, santé, sport…",
+          "example_en": "Her beat is the economy.",
+          "example_fr": "Sa rubrique, c'est l'économie."
+        },
+        {
+          "term": "scoop",
+          "pos": "noun",
+          "translation_fr": "scoop (exclusivité)",
+          "definition_en": "An important story published first by one media.",
+          "explanation_fr": "Très courant. Le « scoop » : être le premier à publier une information importante.",
+          "example_en": "The newspaper got a scoop on the scandal.",
+          "example_fr": "Le journal a obtenu un scoop sur le scandale."
+        },
+        {
+          "term": "editorial",
+          "pos": "noun",
+          "translation_fr": "éditorial",
+          "definition_en": "An article that gives the opinion of the newspaper.",
+          "explanation_fr": "Très courant. L'« editorial » exprime la position du journal, à distinguer des faits.",
+          "example_en": "The editorial criticised the new tax.",
+          "example_fr": "L'éditorial a critiqué le nouvel impôt."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Who wrote this article",
+          "fr": "Qui a écrit cet article"
+        },
+        {
+          "en": "The story was published this morning",
+          "fr": "L'article a été publié ce matin"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Media call",
+          "lines": [
+            {
+              "speaker": "Reporter",
+              "text": "I'm writing a story about your company's new factory. Can you comment?"
+            }
+          ],
+          "options": [
+            "Thank you for calling. Could you send me your questions by email? I will get back to you before your deadline.",
+            "No comment, goodbye.",
+            "Write whatever you want."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "Demander les questions par écrit et promettre une réponse avant le bouclage : professionnel et prudent."
+        }
+      ]
+    },
+    {
+      "title_en": "Sources & ethics",
+      "terms": [
+        {
+          "term": "source",
+          "pos": "noun",
+          "translation_fr": "source",
+          "definition_en": "A person or document that gives information to a journalist.",
+          "explanation_fr": "Très courant. La « source » fournit l'information ; un bon journaliste la vérifie et la protège.",
+          "example_en": "The journalist protected her source.",
+          "example_fr": "La journaliste a protégé sa source."
+        },
+        {
+          "term": "off the record",
+          "pos": "phrase",
+          "translation_fr": "en off (officieusement)",
+          "definition_en": "Said privately, not to be published or quoted.",
+          "explanation_fr": "Très courant. « Off the record » = confidentiel, non publiable. À négocier AVANT de parler, jamais après.",
+          "example_en": "He agreed to speak off the record.",
+          "example_fr": "Il a accepté de parler en off."
+        },
+        {
+          "term": "anonymous source",
+          "pos": "noun",
+          "translation_fr": "source anonyme",
+          "definition_en": "A source whose name is not published.",
+          "explanation_fr": "Très courant. L'« anonymous source » est protégée, mais le journaliste doit pouvoir justifier sa fiabilité.",
+          "example_en": "The story relies on one anonymous source.",
+          "example_fr": "L'article repose sur une source anonyme."
+        },
+        {
+          "term": "verify",
+          "pos": "verb",
+          "translation_fr": "vérifier",
+          "definition_en": "To check that information is true.",
+          "explanation_fr": "Très courant. « Verify » : croiser au moins deux sources avant de publier.",
+          "example_en": "Always verify information before you share it.",
+          "example_fr": "Vérifie toujours une information avant de la partager."
+        },
+        {
+          "term": "bias",
+          "pos": "noun",
+          "translation_fr": "parti pris (biais)",
+          "definition_en": "An unfair preference for or against something.",
+          "explanation_fr": "Très courant. Le « bias » (parti pris) déforme l'information, même involontairement.",
+          "example_en": "The article shows a clear bias against the mayor.",
+          "example_fr": "L'article montre un net parti pris contre le maire."
+        },
+        {
+          "term": "right of reply",
+          "pos": "noun",
+          "translation_fr": "droit de réponse",
+          "definition_en": "The right of a person criticised in the media to answer publicly.",
+          "explanation_fr": "Plus rare, mais utile. Le « right of reply » permet de répondre dans le même média à une mise en cause.",
+          "example_en": "The company used its right of reply in the newspaper.",
+          "example_fr": "L'entreprise a exercé son droit de réponse dans le journal."
+        },
+        {
+          "term": "quote",
+          "pos": "noun",
+          "translation_fr": "citation",
+          "definition_en": "Words copied exactly from what someone said.",
+          "explanation_fr": "Très courant. La « quote » reproduit les mots exacts, entre guillemets.",
+          "example_en": "The journalist used a quote from the minister.",
+          "example_fr": "Le journaliste a utilisé une citation du ministre."
+        },
+        {
+          "term": "plagiarism",
+          "pos": "noun",
+          "translation_fr": "plagiat",
+          "definition_en": "Copying someone else's work and presenting it as your own.",
+          "explanation_fr": "Très courant. Le « plagiarism » est une faute grave en journalisme comme à l'université.",
+          "example_en": "The blogger was accused of plagiarism.",
+          "example_fr": "Le blogueur a été accusé de plagiat."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Check every fact twice",
+          "fr": "Vérifie chaque fait deux fois"
+        },
+        {
+          "en": "This is my personal opinion",
+          "fr": "C'est mon opinion personnelle"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Interview",
+          "lines": [
+            {
+              "speaker": "Journalist",
+              "text": "Off the record, what do you really think of your competitor?"
+            }
+          ],
+          "options": [
+            "I prefer to stay on the record. I will only say that competition is good for customers.",
+            "Off the record, they are terrible.",
+            "They are criminals, you can print it."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "Avec un journaliste, partir du principe que tout peut être publié : la prudence protège l'entreprise."
+        }
+      ]
+    },
+    {
+      "title_en": "Fake news & media literacy",
+      "terms": [
+        {
+          "term": "fake news",
+          "pos": "noun",
+          "translation_fr": "fausses informations (infox)",
+          "definition_en": "False stories presented as real news.",
+          "explanation_fr": "Très courant. Les « fake news » circulent vite, surtout sur WhatsApp : vérifier avant de partager.",
+          "example_en": "This video is fake news, the event never happened.",
+          "example_fr": "Cette vidéo est une fausse information, l'événement n'a jamais eu lieu."
+        },
+        {
+          "term": "misinformation",
+          "pos": "noun",
+          "translation_fr": "information erronée (mésinformation)",
+          "definition_en": "False information shared without the intention to deceive.",
+          "explanation_fr": "Très courant. La « misinformation » est fausse mais partagée de bonne foi.",
+          "example_en": "Misinformation spread quickly during the epidemic.",
+          "example_fr": "La mésinformation s'est propagée rapidement pendant l'épidémie."
+        },
+        {
+          "term": "disinformation",
+          "pos": "noun",
+          "translation_fr": "désinformation",
+          "definition_en": "False information spread on purpose to deceive people.",
+          "explanation_fr": "Plus rare, mais utile. La « disinformation » est volontaire : manipuler l'opinion, nuire, gagner de l'argent.",
+          "example_en": "The disinformation campaign targeted the election.",
+          "example_fr": "La campagne de désinformation visait l'élection."
+        },
+        {
+          "term": "deepfake",
+          "pos": "noun",
+          "translation_fr": "hypertrucage (deepfake)",
+          "definition_en": "A fake video or audio made with AI to look real.",
+          "explanation_fr": "Très courant. Le « deepfake » imite le visage ou la voix d'une personne grâce à l'IA.",
+          "example_en": "The deepfake showed the president saying things he never said.",
+          "example_fr": "L'hypertrucage montrait le président disant des choses qu'il n'a jamais dites."
+        },
+        {
+          "term": "echo chamber",
+          "pos": "noun",
+          "translation_fr": "chambre d'écho (bulle de filtre)",
+          "definition_en": "A space where people only hear opinions that confirm their own.",
+          "explanation_fr": "Plus rare, mais utile. L'« echo chamber » enferme dans ses certitudes : les algorithmes la renforcent.",
+          "example_en": "Social media can become an echo chamber.",
+          "example_fr": "Les réseaux sociaux peuvent devenir une chambre d'écho."
+        },
+        {
+          "term": "media literacy",
+          "pos": "noun",
+          "translation_fr": "éducation aux médias",
+          "definition_en": "The ability to analyse and judge information from the media.",
+          "explanation_fr": "Très courant. La « media literacy » apprend à repérer sources, intentions et manipulations.",
+          "example_en": "Schools should teach media literacy.",
+          "example_fr": "Les écoles devraient enseigner l'éducation aux médias."
+        },
+        {
+          "term": "clickbait",
+          "pos": "noun",
+          "translation_fr": "piège à clics",
+          "definition_en": "A shocking or misleading title written to get clicks.",
+          "explanation_fr": "Très courant. Le « clickbait » (« Vous ne croirez jamais… ») attire les clics au détriment de la vérité.",
+          "example_en": "That title is pure clickbait.",
+          "example_fr": "Ce titre est un pur piège à clics."
+        },
+        {
+          "term": "reverse image search",
+          "pos": "noun",
+          "translation_fr": "recherche d'image inversée",
+          "definition_en": "A search that finds where a picture has appeared online before.",
+          "explanation_fr": "Plus rare, mais utile. La « reverse image search » (Google Lens, TinEye) révèle si une photo « récente » date de plusieurs années.",
+          "example_en": "A reverse image search showed the photo was from 2015.",
+          "example_fr": "Une recherche d'image inversée a montré que la photo datait de 2015."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Check the source before you share",
+          "fr": "Vérifie la source avant de partager"
+        },
+        {
+          "en": "The photo is from another country",
+          "fr": "La photo vient d'un autre pays"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Family WhatsApp group",
+          "lines": [
+            {
+              "speaker": "Uncle",
+              "text": "Look at this video! The bank is closing all accounts tomorrow! Share it!"
+            }
+          ],
+          "options": [
+            "Wait, I checked: no official source says that, and a reverse image search shows the video is old. It's fake news.",
+            "Share it with everyone quickly!",
+            "Go and withdraw all your money now."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "Vérifier la source et l'image avant de partager : le premier réflexe d'éducation aux médias."
+        }
+      ]
+    }
+  ]
+}

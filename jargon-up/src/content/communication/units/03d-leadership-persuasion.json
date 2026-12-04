@@ -1,0 +1,322 @@
+{
+  "level": "B2",
+  "title_en": "Leadership & persuasion",
+  "title_fr": "Leadership et persuasion",
+  "lessons": [
+    {
+      "title_en": "The art of rhetoric",
+      "terms": [
+        {
+          "term": "rhetoric",
+          "pos": "noun",
+          "translation_fr": "rhétorique",
+          "definition_en": "The art of speaking or writing to persuade.",
+          "explanation_fr": "Très courant. La « rhetoric » est l'art de convaincre ; le mot peut aussi être péjoratif (« empty rhetoric »).",
+          "example_en": "Her rhetoric moved the whole audience.",
+          "example_fr": "Sa rhétorique a ému tout le public."
+        },
+        {
+          "term": "ethos",
+          "pos": "noun",
+          "translation_fr": "ethos (crédibilité de l'orateur)",
+          "definition_en": "Persuasion based on the speaker's credibility and character.",
+          "explanation_fr": "Plus rare, mais utile. L'« ethos » : on écoute celui qu'on juge compétent et honnête.",
+          "example_en": "The doctor's ethos made her message convincing.",
+          "example_fr": "La crédibilité de la médecin a rendu son message convaincant."
+        },
+        {
+          "term": "pathos",
+          "pos": "noun",
+          "translation_fr": "pathos (appel aux émotions)",
+          "definition_en": "Persuasion based on emotions.",
+          "explanation_fr": "Plus rare, mais utile. Le « pathos » touche les émotions : une histoire, une image forte.",
+          "example_en": "The speech used pathos with the story of a sick child.",
+          "example_fr": "Le discours a joué sur le pathos avec l'histoire d'un enfant malade."
+        },
+        {
+          "term": "logos",
+          "pos": "noun",
+          "translation_fr": "logos (appel à la raison)",
+          "definition_en": "Persuasion based on logic, facts and numbers.",
+          "explanation_fr": "Plus rare, mais utile. Le « logos » convainc par les faits, les chiffres, le raisonnement.",
+          "example_en": "The report relies on logos: data and clear reasoning.",
+          "example_fr": "Le rapport repose sur le logos : des données et un raisonnement clair."
+        },
+        {
+          "term": "rhetorical question",
+          "pos": "noun",
+          "translation_fr": "question rhétorique",
+          "definition_en": "A question asked for effect, without expecting an answer.",
+          "explanation_fr": "Très courant. La « rhetorical question » fait réfléchir le public : « Qui veut payer plus cher pour moins ? »",
+          "example_en": "He opened with a rhetorical question.",
+          "example_fr": "Il a commencé par une question rhétorique."
+        },
+        {
+          "term": "framing",
+          "pos": "noun",
+          "translation_fr": "cadrage (présentation d'un sujet)",
+          "definition_en": "Presenting information in a way that shapes how people understand it.",
+          "explanation_fr": "Très courant. Le « framing » change la perception : « 90 % de réussite » ou « 10 % d'échec ».",
+          "example_en": "Framing the cost as an investment changed the debate.",
+          "example_fr": "Présenter le coût comme un investissement a changé le débat."
+        },
+        {
+          "term": "repetition",
+          "pos": "noun",
+          "translation_fr": "répétition",
+          "definition_en": "Saying the same word or idea several times for impact.",
+          "explanation_fr": "Très courant. La « repetition » ancre un message (« I have a dream… »).",
+          "example_en": "Repetition helps the audience remember the message.",
+          "example_fr": "La répétition aide le public à retenir le message."
+        },
+        {
+          "term": "rule of three",
+          "pos": "noun",
+          "translation_fr": "règle de trois (rythme ternaire)",
+          "definition_en": "Grouping ideas in threes because it sounds complete and memorable.",
+          "explanation_fr": "Plus rare, mais utile. La « rule of three » : « Liberté, égalité, fraternité ». Trois idées se retiennent mieux.",
+          "example_en": "Use the rule of three in your conclusion.",
+          "example_fr": "Utilise la règle de trois dans ta conclusion."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Facts convince stories move",
+          "fr": "Les faits convainquent, les histoires émeuvent"
+        },
+        {
+          "en": "Say it three times",
+          "fr": "Dis-le trois fois"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Speech coaching",
+          "lines": [
+            {
+              "speaker": "Speaker",
+              "text": "My speech is only statistics. People look bored."
+            }
+          ],
+          "options": [
+            "Keep the key numbers for logos, but add a real story for pathos and end with three clear ideas.",
+            "Add more statistics.",
+            "Speak louder."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "Équilibrer logos (faits) et pathos (émotion), puis conclure avec la règle de trois."
+        }
+      ]
+    },
+    {
+      "title_en": "Difficult conversations",
+      "terms": [
+        {
+          "term": "active listening",
+          "pos": "noun",
+          "translation_fr": "écoute active",
+          "definition_en": "Listening with full attention, asking questions and repeating to check understanding.",
+          "explanation_fr": "Très courant. L'« active listening » : reformuler (« Si je comprends bien… ») avant de répondre.",
+          "example_en": "Active listening calmed the angry client.",
+          "example_fr": "L'écoute active a calmé le client en colère."
+        },
+        {
+          "term": "assertiveness",
+          "pos": "noun",
+          "translation_fr": "affirmation de soi (assertivité)",
+          "definition_en": "Expressing your needs clearly and calmly, while respecting others.",
+          "explanation_fr": "Très courant. L'« assertiveness » est entre passivité et agressivité : clair, ferme et respectueux.",
+          "example_en": "Assertiveness helped her refuse extra work politely.",
+          "example_fr": "L'affirmation de soi l'a aidée à refuser poliment un surcroît de travail."
+        },
+        {
+          "term": "constructive feedback",
+          "pos": "noun",
+          "translation_fr": "retour constructif",
+          "definition_en": "Specific, helpful comments that help someone improve.",
+          "explanation_fr": "Très courant. Le « constructive feedback » porte sur des faits et propose une piste d'amélioration.",
+          "example_en": "Give constructive feedback in private.",
+          "example_fr": "Fais tes retours constructifs en privé."
+        },
+        {
+          "term": "difficult conversation",
+          "pos": "noun",
+          "translation_fr": "conversation difficile",
+          "definition_en": "A sensitive talk about a problem, a conflict or bad news.",
+          "explanation_fr": "Très courant. La « difficult conversation » se prépare : faits, impact, attente, écoute.",
+          "example_en": "Prepare the difficult conversation with facts.",
+          "example_fr": "Prépare la conversation difficile avec des faits."
+        },
+        {
+          "term": "nonverbal communication",
+          "pos": "noun",
+          "translation_fr": "communication non verbale",
+          "definition_en": "Communication through gestures, posture, face and tone.",
+          "explanation_fr": "Très courant. La « nonverbal communication » pèse souvent plus que les mots.",
+          "example_en": "Her nonverbal communication showed she was upset.",
+          "example_fr": "Sa communication non verbale montrait qu'elle était contrariée."
+        },
+        {
+          "term": "de-escalate",
+          "pos": "verb",
+          "translation_fr": "désamorcer (apaiser)",
+          "definition_en": "To reduce the tension in a conflict.",
+          "explanation_fr": "Plus rare, mais utile. « De-escalate » = faire baisser la tension : voix calme, écoute, reconnaissance de l'émotion.",
+          "example_en": "A calm voice can de-escalate the situation.",
+          "example_fr": "Une voix calme peut désamorcer la situation."
+        },
+        {
+          "term": "empathy",
+          "pos": "noun",
+          "translation_fr": "empathie",
+          "definition_en": "The ability to understand and share another person's feelings.",
+          "explanation_fr": "Très courant. L'« empathy » ne signifie pas être d'accord, mais comprendre ce que l'autre ressent.",
+          "example_en": "Show empathy before you explain the rules.",
+          "example_fr": "Montre de l'empathie avant d'expliquer les règles."
+        },
+        {
+          "term": "defensiveness",
+          "pos": "noun",
+          "translation_fr": "attitude défensive",
+          "definition_en": "Reacting to criticism by protecting yourself instead of listening.",
+          "explanation_fr": "Plus rare, mais utile. La « defensiveness » bloque le dialogue : on se justifie au lieu d'écouter.",
+          "example_en": "His defensiveness made the meeting worse.",
+          "example_fr": "Son attitude défensive a aggravé la réunion."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "I hear what you are saying",
+          "fr": "J'entends ce que tu dis"
+        },
+        {
+          "en": "Let's focus on the solution",
+          "fr": "Concentrons-nous sur la solution"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Late employee",
+          "lines": [
+            {
+              "speaker": "You must talk to a team member who has been late every day this week",
+              "text": "You must talk to a team member who has been late every day this week."
+            }
+          ],
+          "options": [
+            "I've noticed you arrived late four times this week, and the team waits for you in the morning. Is something going on? How can we fix it?",
+            "You are lazy and always late.",
+            "Say nothing and hope it stops."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "Des faits, leur impact, une question ouverte : une conversation difficile qui reste respectueuse."
+        }
+      ]
+    },
+    {
+      "title_en": "Leading through communication",
+      "terms": [
+        {
+          "term": "buy-in",
+          "pos": "noun",
+          "translation_fr": "adhésion",
+          "definition_en": "Support and commitment from people for a decision or a plan.",
+          "explanation_fr": "Très courant. Le « buy-in » s'obtient en impliquant les gens tôt, pas en imposant.",
+          "example_en": "We need the team's buy-in before we change the process.",
+          "example_fr": "Il nous faut l'adhésion de l'équipe avant de changer le processus."
+        },
+        {
+          "term": "trust-building",
+          "pos": "noun",
+          "translation_fr": "instauration de la confiance",
+          "definition_en": "Actions that help people trust each other and their leaders.",
+          "explanation_fr": "Très courant. Le « trust-building » passe par la cohérence entre paroles et actes, et par l'honnêteté sur les difficultés.",
+          "example_en": "Trust-building starts with keeping your promises.",
+          "example_fr": "L'instauration de la confiance commence par le respect de ses promesses."
+        },
+        {
+          "term": "delegation",
+          "pos": "noun",
+          "translation_fr": "délégation",
+          "definition_en": "Giving tasks and authority to other people.",
+          "explanation_fr": "Très courant. La « delegation » libère du temps au manager et fait grandir l'équipe.",
+          "example_en": "Good delegation is a key leadership skill.",
+          "example_fr": "Une bonne délégation est une compétence clé du leadership."
+        },
+        {
+          "term": "all-hands meeting",
+          "pos": "noun",
+          "translation_fr": "réunion générale (de tout le personnel)",
+          "definition_en": "A meeting with all the employees of a company.",
+          "explanation_fr": "Très courant. L'« all-hands meeting » réunit toute l'entreprise pour les grandes annonces.",
+          "example_en": "The CEO announced the merger at the all-hands meeting.",
+          "example_fr": "Le PDG a annoncé la fusion lors de la réunion générale."
+        },
+        {
+          "term": "cascade",
+          "pos": "verb",
+          "translation_fr": "faire redescendre (l'information en cascade)",
+          "definition_en": "To pass information down through each level of managers.",
+          "explanation_fr": "Plus rare, mais utile. « Cascade » : chaque manager transmet le message à son équipe, avec les mêmes mots.",
+          "example_en": "Managers will cascade the news to their teams today.",
+          "example_fr": "Les managers transmettront la nouvelle à leurs équipes aujourd'hui."
+        },
+        {
+          "term": "psychological safety",
+          "pos": "noun",
+          "translation_fr": "sécurité psychologique",
+          "definition_en": "A team climate where people can speak up without fear.",
+          "explanation_fr": "Plus rare, mais utile. La « psychological safety » permet de signaler une erreur ou une idée sans crainte d'être puni.",
+          "example_en": "Psychological safety helps people admit mistakes early.",
+          "example_fr": "La sécurité psychologique aide à reconnaître ses erreurs tôt."
+        },
+        {
+          "term": "inspire",
+          "pos": "verb",
+          "translation_fr": "inspirer (motiver)",
+          "definition_en": "To give people the desire and energy to act.",
+          "explanation_fr": "Très courant. « Inspire » : donner envie d'agir par une vision et l'exemple.",
+          "example_en": "A good leader can inspire people in difficult times.",
+          "example_fr": "Un bon leader sait inspirer les gens dans les moments difficiles."
+        },
+        {
+          "term": "open-door policy",
+          "pos": "noun",
+          "translation_fr": "politique de la porte ouverte",
+          "definition_en": "A rule that employees can talk to managers at any time.",
+          "explanation_fr": "Plus rare, mais utile. L'« open-door policy » encourage chacun à venir parler à la direction, sans passer par la hiérarchie.",
+          "example_en": "We have an open-door policy, come and talk to me.",
+          "example_fr": "Nous avons une politique de la porte ouverte : viens me parler."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Explain the why not only the what",
+          "fr": "Explique le pourquoi, pas seulement le quoi"
+        },
+        {
+          "en": "Everyone can speak in this meeting",
+          "fr": "Tout le monde peut parler dans cette réunion"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Big change",
+          "lines": [
+            {
+              "speaker": "Director",
+              "text": "We are changing the work schedule. Just send an email to everyone."
+            }
+          ],
+          "options": [
+            "An email alone won't get buy-in. Let's explain the reasons at an all-hands meeting, answer questions, then have managers cascade it.",
+            "Yes, send it on Friday evening.",
+            "Don't tell them, they will see."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "Expliquer le pourquoi et écouter les questions crée l'adhésion ; un e-mail seul crée la résistance."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,326 @@
+{
+  "level": "A2",
+  "title_en": "Road & traffic law",
+  "title_fr": "Code de la route",
+  "lessons": [
+    {
+      "title_en": "On the road",
+      "terms": [
+        {
+          "term": "driving licence",
+          "pos": "noun",
+          "translation_fr": "permis de conduire",
+          "definition_en": "An official document that allows you to drive.",
+          "explanation_fr": "Très courant. Le « driving licence » (US : driver's license) doit être présenté à chaque contrôle.",
+          "example_en": "Show me your driving licence, please.",
+          "example_fr": "Montrez-moi votre permis de conduire, s'il vous plaît.",
+          "accept": ["driver's license", "driving license"]
+        },
+        {
+          "term": "traffic offence",
+          "pos": "noun",
+          "translation_fr": "infraction au code de la route",
+          "definition_en": "An act that breaks the rules of the road.",
+          "explanation_fr": "Très courant. Le « traffic offence » va du simple stationnement interdit au refus de priorité.",
+          "example_en": "Running a red light is a traffic offence.",
+          "example_fr": "Griller un feu rouge est une infraction au code de la route.",
+          "accept": ["traffic offense"]
+        },
+        {
+          "term": "speeding",
+          "pos": "noun",
+          "translation_fr": "excès de vitesse",
+          "definition_en": "Driving faster than the legal limit.",
+          "explanation_fr": "Très courant. Le « speeding » est l'une des premières causes d'accidents mortels.",
+          "example_en": "He got a fine for speeding.",
+          "example_fr": "Il a eu une amende pour excès de vitesse."
+        },
+        {
+          "term": "speed limit",
+          "pos": "noun",
+          "translation_fr": "limitation de vitesse",
+          "definition_en": "The maximum legal speed on a road.",
+          "explanation_fr": "Très courant. La « speed limit » est souvent de 50 km/h en ville.",
+          "example_en": "The speed limit in town is 50 kilometres per hour.",
+          "example_fr": "La vitesse est limitée à 50 kilomètres à l'heure en ville."
+        },
+        {
+          "term": "seat belt",
+          "pos": "noun",
+          "translation_fr": "ceinture de sécurité",
+          "definition_en": "A belt that holds you in your seat in a vehicle.",
+          "explanation_fr": "Très courant. La « seat belt » est obligatoire à l'avant… et conseillée à l'arrière.",
+          "example_en": "Please fasten your seat belt.",
+          "example_fr": "Merci d'attacher votre ceinture de sécurité."
+        },
+        {
+          "term": "helmet",
+          "pos": "noun",
+          "translation_fr": "casque",
+          "definition_en": "A hard hat that protects the head on a motorbike.",
+          "explanation_fr": "Très courant. Le « helmet » est obligatoire pour les conducteurs et passagers de moto (zémidjan).",
+          "example_en": "The moto-taxi driver must wear a helmet.",
+          "example_fr": "Le conducteur de moto-taxi doit porter un casque."
+        },
+        {
+          "term": "traffic light",
+          "pos": "noun",
+          "translation_fr": "feu de signalisation (feu tricolore)",
+          "definition_en": "Red, orange and green lights that control traffic.",
+          "explanation_fr": "Très courant. Le « traffic light » rouge impose l'arrêt complet.",
+          "example_en": "Stop at the red traffic light.",
+          "example_fr": "Arrête-toi au feu rouge."
+        },
+        {
+          "term": "pedestrian crossing",
+          "pos": "noun",
+          "translation_fr": "passage pour piétons",
+          "definition_en": "A marked place where people can cross the road.",
+          "explanation_fr": "Très courant. Au « pedestrian crossing », le piéton est prioritaire.",
+          "example_en": "Cars must stop at the pedestrian crossing.",
+          "example_fr": "Les voitures doivent s'arrêter au passage pour piétons."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Always carry your papers when you drive",
+          "fr": "Garde toujours tes papiers sur toi quand tu conduis"
+        },
+        {
+          "en": "The road code protects everyone",
+          "fr": "Le code de la route protège tout le monde"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Moto-taxi",
+          "lines": [
+            {
+              "speaker": "Passenger",
+              "text": "I don't need a helmet, it's a short trip."
+            }
+          ],
+          "options": [
+            "The law requires a helmet for passengers too, and most head injuries happen on short trips.",
+            "Fine, hold on to your hat.",
+            "Helmets are only for races."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "Le casque est obligatoire pour le passager comme pour le conducteur, même sur un court trajet."
+        }
+      ]
+    },
+    {
+      "title_en": "Police checks",
+      "terms": [
+        {
+          "term": "checkpoint",
+          "pos": "noun",
+          "translation_fr": "poste de contrôle (barrage)",
+          "definition_en": "A place where police stop vehicles to check them.",
+          "explanation_fr": "Très courant. Au « checkpoint », la police vérifie papiers, assurance et état du véhicule.",
+          "example_en": "The police stopped us at a checkpoint.",
+          "example_fr": "La police nous a arrêtés à un poste de contrôle."
+        },
+        {
+          "term": "breathalyser",
+          "pos": "noun",
+          "translation_fr": "éthylotest (alcootest)",
+          "definition_en": "A device that measures alcohol in a driver's breath.",
+          "explanation_fr": "Plus rare, mais utile. Le « breathalyser » (US : breathalyzer) mesure l'alcool dans l'air expiré.",
+          "example_en": "The officer asked him to blow into the breathalyser.",
+          "example_fr": "L'agent lui a demandé de souffler dans l'éthylotest.",
+          "accept": ["breathalyzer"]
+        },
+        {
+          "term": "drink-driving",
+          "pos": "noun",
+          "translation_fr": "conduite en état d'ivresse",
+          "definition_en": "Driving after drinking too much alcohol.",
+          "explanation_fr": "Très courant. Le « drink-driving » (US : drunk driving) est un délit sévèrement puni.",
+          "example_en": "Drink-driving can cost you your licence.",
+          "example_fr": "La conduite en état d'ivresse peut te coûter ton permis.",
+          "accept": ["drunk driving", "drink driving"]
+        },
+        {
+          "term": "vehicle registration",
+          "pos": "noun",
+          "translation_fr": "carte grise (immatriculation)",
+          "definition_en": "The official record of a vehicle and its owner.",
+          "explanation_fr": "Très courant. La « vehicle registration » prouve que le véhicule est enregistré à ton nom.",
+          "example_en": "Your vehicle registration has expired.",
+          "example_fr": "Votre carte grise a expiré."
+        },
+        {
+          "term": "roadworthiness test",
+          "pos": "noun",
+          "translation_fr": "contrôle technique",
+          "definition_en": "An official check that a vehicle is safe to drive.",
+          "explanation_fr": "Plus rare, mais utile. Le « roadworthiness test » vérifie freins, pneus, éclairage…",
+          "example_en": "The car failed the roadworthiness test.",
+          "example_fr": "La voiture a échoué au contrôle technique."
+        },
+        {
+          "term": "on-the-spot fine",
+          "pos": "noun",
+          "translation_fr": "amende forfaitaire (payée sur place)",
+          "definition_en": "A fine you must pay immediately to an officer.",
+          "explanation_fr": "Très courant. L'« on-the-spot fine » doit toujours donner lieu à un reçu officiel.",
+          "example_en": "Ask for a receipt for any on-the-spot fine.",
+          "example_fr": "Demande un reçu pour toute amende payée sur place."
+        },
+        {
+          "term": "impound",
+          "pos": "verb",
+          "translation_fr": "mettre en fourrière",
+          "definition_en": "To take and keep a vehicle by legal authority.",
+          "explanation_fr": "Plus rare, mais utile. « Impound » : la police peut placer un véhicule en fourrière jusqu'au paiement de l'amende.",
+          "example_en": "The police can impound a car without insurance.",
+          "example_fr": "La police peut mettre en fourrière une voiture sans assurance."
+        },
+        {
+          "term": "proof of insurance",
+          "pos": "noun",
+          "translation_fr": "attestation d'assurance",
+          "definition_en": "A document showing that a vehicle is insured.",
+          "explanation_fr": "Très courant. La « proof of insurance » (vignette, attestation) est exigée à chaque contrôle.",
+          "example_en": "Keep proof of insurance in the car.",
+          "example_fr": "Garde l'attestation d'assurance dans la voiture."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Always ask for an official receipt",
+          "fr": "Demande toujours un reçu officiel"
+        },
+        {
+          "en": "My papers are in order",
+          "fr": "Mes papiers sont en règle"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Roadside check",
+          "lines": [
+            {
+              "speaker": "Officer",
+              "text": "You were going too fast. Pay me 10,000 francs now."
+            }
+          ],
+          "options": [
+            "Of course, officer. Could you please give me the official receipt for the on-the-spot fine?",
+            "Here's 5,000, forget the rest.",
+            "I'll drive away."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "Payer une amende contre un reçu officiel est un droit ; négocier « à l'amiable » est de la corruption."
+        }
+      ]
+    },
+    {
+      "title_en": "Accidents",
+      "terms": [
+        {
+          "term": "road accident",
+          "pos": "noun",
+          "translation_fr": "accident de la route",
+          "definition_en": "A crash involving vehicles on a road.",
+          "explanation_fr": "Très courant. Le « road accident » doit être signalé, même sans blessé, pour l'assurance.",
+          "example_en": "There was a road accident on the highway.",
+          "example_fr": "Il y a eu un accident de la route sur l'autoroute."
+        },
+        {
+          "term": "third-party insurance",
+          "pos": "noun",
+          "translation_fr": "assurance responsabilité civile (au tiers)",
+          "definition_en": "Insurance that pays for damage you cause to others.",
+          "explanation_fr": "Très courant. La « third-party insurance » est le minimum obligatoire pour circuler.",
+          "example_en": "Third-party insurance is compulsory for all vehicles.",
+          "example_fr": "L'assurance au tiers est obligatoire pour tous les véhicules."
+        },
+        {
+          "term": "hit and run",
+          "pos": "noun",
+          "translation_fr": "délit de fuite",
+          "definition_en": "An accident where the driver leaves without stopping.",
+          "explanation_fr": "Très courant. Le « hit and run » est une infraction grave, plus grave que l'accident lui-même.",
+          "example_en": "The police are looking for the hit and run driver.",
+          "example_fr": "La police recherche l'auteur du délit de fuite."
+        },
+        {
+          "term": "accident report",
+          "pos": "noun",
+          "translation_fr": "constat (amiable) d'accident",
+          "definition_en": "A form both drivers fill in after an accident.",
+          "explanation_fr": "Plus rare, mais utile. L'« accident report » décrit les circonstances et sert de base aux assureurs.",
+          "example_en": "Both drivers signed the accident report.",
+          "example_fr": "Les deux conducteurs ont signé le constat d'accident."
+        },
+        {
+          "term": "insurance claim",
+          "pos": "noun",
+          "translation_fr": "déclaration de sinistre",
+          "definition_en": "A request to your insurer to pay for a loss.",
+          "explanation_fr": "Très courant. L'« insurance claim » doit être faite dans un délai court (souvent 5 jours).",
+          "example_en": "I filed an insurance claim after the crash.",
+          "example_fr": "J'ai fait une déclaration de sinistre après l'accident."
+        },
+        {
+          "term": "injured party",
+          "pos": "noun",
+          "translation_fr": "victime (partie lésée)",
+          "definition_en": "The person who suffers harm or loss.",
+          "explanation_fr": "Plus rare, mais utile. L'« injured party » a droit à réparation par l'assurance du responsable.",
+          "example_en": "The injured party was taken to hospital.",
+          "example_fr": "La victime a été emmenée à l'hôpital."
+        },
+        {
+          "term": "at fault",
+          "pos": "adjective",
+          "translation_fr": "responsable (en tort)",
+          "definition_en": "Responsible for an accident or mistake.",
+          "explanation_fr": "Très courant. Être « at fault » : c'est ton assurance qui paie les dégâts de l'autre.",
+          "example_en": "The other driver was at fault.",
+          "example_fr": "L'autre conducteur était en tort."
+        },
+        {
+          "term": "reckless driving",
+          "pos": "noun",
+          "translation_fr": "conduite dangereuse",
+          "definition_en": "Driving in a careless and dangerous way.",
+          "explanation_fr": "Très courant. La « reckless driving » (zigzags, dépassements risqués) est punie même sans accident.",
+          "example_en": "He was arrested for reckless driving.",
+          "example_fr": "Il a été arrêté pour conduite dangereuse."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Nobody was hurt",
+          "fr": "Personne n'a été blessé"
+        },
+        {
+          "en": "Let's fill in the report together",
+          "fr": "Remplissons le constat ensemble"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "After a crash",
+          "lines": [
+            {
+              "speaker": "Driver",
+              "text": "You hit my car! Give me 100,000 francs and we forget it."
+            }
+          ],
+          "options": [
+            "Let's call the police and fill in an accident report. Our insurers will decide who is at fault.",
+            "OK, here's the cash.",
+            "Let's fight about it."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "Le constat et l'assurance protègent les deux parties mieux qu'un arrangement en espèces."
+        }
+      ]
+    }
+  ]
+}

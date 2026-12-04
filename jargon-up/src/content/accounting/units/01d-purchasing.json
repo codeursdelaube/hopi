@@ -1,0 +1,322 @@
+{
+  "level": "A2",
+  "title_en": "Purchasing & suppliers",
+  "title_fr": "Achats et fournisseurs",
+  "lessons": [
+    {
+      "title_en": "Buying for the company",
+      "terms": [
+        {
+          "term": "purchase request",
+          "pos": "noun",
+          "translation_fr": "demande d'achat",
+          "definition_en": "An internal document asking the company to buy something.",
+          "explanation_fr": "Très courant. La « purchase request » est la demande interne, avant le bon de commande au fournisseur.",
+          "example_en": "Fill in a purchase request for the new chairs.",
+          "example_fr": "Remplis une demande d'achat pour les nouvelles chaises."
+        },
+        {
+          "term": "requisition",
+          "pos": "noun",
+          "translation_fr": "réquisition (demande interne)",
+          "definition_en": "A formal internal request for goods or materials.",
+          "explanation_fr": "Plus rare, mais utile. Une « requisition » demande du matériel au magasin ou aux achats ; c'est un mot formel.",
+          "example_en": "The workshop sent a requisition for spare parts.",
+          "example_fr": "L'atelier a envoyé une demande de pièces détachées."
+        },
+        {
+          "term": "tender",
+          "pos": "noun",
+          "translation_fr": "appel d'offres",
+          "definition_en": "A formal invitation to suppliers to offer a price for a contract.",
+          "explanation_fr": "Très courant. Le « tender » met les fournisseurs en concurrence, surtout pour les marchés publics.",
+          "example_en": "The ministry launched a tender for new computers.",
+          "example_fr": "Le ministère a lancé un appel d'offres pour de nouveaux ordinateurs."
+        },
+        {
+          "term": "bid",
+          "pos": "noun",
+          "translation_fr": "offre (soumission)",
+          "definition_en": "A price offered by a supplier to win a contract.",
+          "explanation_fr": "Très courant. Le « bid » est l'offre d'un fournisseur en réponse à un appel d'offres.",
+          "example_en": "The lowest bid is not always the best.",
+          "example_fr": "L'offre la moins chère n'est pas toujours la meilleure."
+        },
+        {
+          "term": "order confirmation",
+          "pos": "noun",
+          "translation_fr": "confirmation de commande",
+          "definition_en": "A document from the supplier confirming they accept your order.",
+          "explanation_fr": "Très courant. L'« order confirmation » valide prix, quantités et date de livraison.",
+          "example_en": "Wait for the order confirmation before paying.",
+          "example_fr": "Attends la confirmation de commande avant de payer."
+        },
+        {
+          "term": "purchasing department",
+          "pos": "noun",
+          "translation_fr": "service des achats",
+          "definition_en": "The team that buys goods and services for a company.",
+          "explanation_fr": "Très courant. Le « purchasing department » négocie avec les fournisseurs et passe les commandes.",
+          "example_en": "The purchasing department negotiated a better price.",
+          "example_fr": "Le service des achats a négocié un meilleur prix."
+        },
+        {
+          "term": "lead time",
+          "pos": "noun",
+          "translation_fr": "délai de livraison (d'approvisionnement)",
+          "definition_en": "The time between ordering something and receiving it.",
+          "explanation_fr": "Très courant. Le « lead time » doit être anticipé : 6 semaines pour une commande importée, par exemple.",
+          "example_en": "The lead time for imported parts is six weeks.",
+          "example_fr": "Le délai pour les pièces importées est de six semaines."
+        },
+        {
+          "term": "approved supplier",
+          "pos": "noun",
+          "translation_fr": "fournisseur agréé (référencé)",
+          "definition_en": "A supplier the company has checked and accepted.",
+          "explanation_fr": "Plus rare, mais utile. L'« approved supplier » a passé les contrôles de l'entreprise (qualité, prix, légalité).",
+          "example_en": "Only buy from an approved supplier.",
+          "example_fr": "N'achète qu'auprès d'un fournisseur agréé."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "We need three quotes for this purchase",
+          "fr": "Il nous faut trois devis pour cet achat"
+        },
+        {
+          "en": "The order arrives next week",
+          "fr": "La commande arrive la semaine prochaine"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "New printer",
+          "lines": [
+            {
+              "speaker": "Colleague",
+              "text": "I need a new printer. Can I buy it at the market and bring the receipt?"
+            }
+          ],
+          "options": [
+            "Please send a purchase request first, so the purchasing department can order from an approved supplier.",
+            "Sure, buy anything you want.",
+            "No, we never buy printers."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "« Send a purchase request first » = « Envoie d'abord une demande d'achat ». Le circuit d'achat évite fraudes et doublons."
+        }
+      ]
+    },
+    {
+      "title_en": "Receiving goods",
+      "terms": [
+        {
+          "term": "shipment",
+          "pos": "noun",
+          "translation_fr": "livraison (envoi, expédition)",
+          "definition_en": "Goods sent together from one place to another.",
+          "explanation_fr": "Très courant. Une « shipment » est un envoi de marchandises. « Shipping » = expédition.",
+          "example_en": "The shipment arrived at the port yesterday.",
+          "example_fr": "La marchandise est arrivée au port hier."
+        },
+        {
+          "term": "goods received note",
+          "pos": "noun",
+          "translation_fr": "bon de réception",
+          "definition_en": "A document that records the goods a company has received.",
+          "explanation_fr": "Plus rare, mais utile. Le « goods received note » (GRN) prouve ce qui a réellement été reçu : à comparer à la facture.",
+          "example_en": "Sign the goods received note after checking the boxes.",
+          "example_fr": "Signe le bon de réception après avoir vérifié les cartons."
+        },
+        {
+          "term": "backorder",
+          "pos": "noun",
+          "translation_fr": "commande en attente (reliquat)",
+          "definition_en": "Part of an order the supplier will deliver later because it is out of stock.",
+          "explanation_fr": "Plus rare, mais utile. Le « backorder » est la partie de la commande livrée plus tard.",
+          "example_en": "Ten chairs are on backorder.",
+          "example_fr": "Dix chaises sont en attente de livraison."
+        },
+        {
+          "term": "damaged goods",
+          "pos": "noun",
+          "translation_fr": "marchandises endommagées",
+          "definition_en": "Products that arrived broken or in bad condition.",
+          "explanation_fr": "Très courant. Les « damaged goods » se signalent tout de suite, avec photos, sur le bon de livraison.",
+          "example_en": "Take photos of the damaged goods.",
+          "example_fr": "Prends des photos des marchandises endommagées."
+        },
+        {
+          "term": "stock level",
+          "pos": "noun",
+          "translation_fr": "niveau de stock",
+          "definition_en": "The quantity of a product available in the warehouse.",
+          "explanation_fr": "Très courant. Le « stock level » indique combien il reste d'un article.",
+          "example_en": "The stock level of paper is very low.",
+          "example_fr": "Le niveau de stock de papier est très bas."
+        },
+        {
+          "term": "reorder point",
+          "pos": "noun",
+          "translation_fr": "seuil de réapprovisionnement",
+          "definition_en": "The stock level at which you must order again.",
+          "explanation_fr": "Plus rare, mais utile. Le « reorder point » déclenche une nouvelle commande avant la rupture.",
+          "example_en": "The reorder point for rice is 50 bags.",
+          "example_fr": "Le seuil de réapprovisionnement du riz est de 50 sacs."
+        },
+        {
+          "term": "stocktaking",
+          "pos": "noun",
+          "translation_fr": "inventaire physique",
+          "definition_en": "Counting all the goods in stock, often at the end of the year.",
+          "explanation_fr": "Très courant. Le « stocktaking » compte physiquement le stock pour le comparer aux chiffres.",
+          "example_en": "The shop closes for stocktaking on 31 December.",
+          "example_fr": "La boutique ferme pour l'inventaire le 31 décembre."
+        },
+        {
+          "term": "packing list",
+          "pos": "noun",
+          "translation_fr": "liste de colisage",
+          "definition_en": "A list of the items inside a shipment.",
+          "explanation_fr": "Très courant. La « packing list » détaille le contenu de chaque carton.",
+          "example_en": "Compare the packing list with the boxes.",
+          "example_fr": "Compare la liste de colisage avec les cartons."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Count the boxes before you sign",
+          "fr": "Compte les cartons avant de signer"
+        },
+        {
+          "en": "Two boxes are missing",
+          "fr": "Il manque deux cartons"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Delivery problem",
+          "lines": [
+            {
+              "speaker": "Driver",
+              "text": "Please sign here for the delivery."
+            }
+          ],
+          "options": [
+            "Just a moment. Let me check the boxes against the packing list before I sign.",
+            "I sign without looking, I trust you.",
+            "Take everything back."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "« Let me check the boxes against the packing list » = « Je vérifie les cartons avec la liste de colisage ». On ne signe qu'après contrôle."
+        }
+      ]
+    },
+    {
+      "title_en": "Paying suppliers",
+      "terms": [
+        {
+          "term": "proforma invoice",
+          "pos": "noun",
+          "translation_fr": "facture proforma",
+          "definition_en": "A preliminary invoice sent before the sale, showing the expected price.",
+          "explanation_fr": "Très courant. La « proforma invoice » sert de devis officiel, souvent pour obtenir un financement ou payer d'avance.",
+          "example_en": "The bank needs a proforma invoice for the loan.",
+          "example_fr": "La banque a besoin d'une facture proforma pour le prêt."
+        },
+        {
+          "term": "cash on delivery",
+          "pos": "noun",
+          "translation_fr": "paiement à la livraison",
+          "definition_en": "Paying for goods when they are delivered.",
+          "explanation_fr": "Très courant. « Cash on delivery » (COD) : on paie au livreur. Courant pour le e-commerce en Afrique.",
+          "example_en": "Most of our online customers pay cash on delivery.",
+          "example_fr": "La plupart de nos clients en ligne paient à la livraison."
+        },
+        {
+          "term": "upfront payment",
+          "pos": "noun",
+          "translation_fr": "paiement d'avance",
+          "definition_en": "Paying before receiving the goods or service.",
+          "explanation_fr": "Très courant. L'« upfront payment » est exigé quand le fournisseur ne connaît pas encore le client.",
+          "example_en": "The supplier wants a 30 percent upfront payment.",
+          "example_fr": "Le fournisseur veut un paiement d'avance de 30 pour cent."
+        },
+        {
+          "term": "partial payment",
+          "pos": "noun",
+          "translation_fr": "paiement partiel",
+          "definition_en": "Paying only part of the amount due.",
+          "explanation_fr": "Très courant. Le « partial payment » laisse un solde restant dû.",
+          "example_en": "We received a partial payment of 200,000 francs.",
+          "example_fr": "Nous avons reçu un paiement partiel de 200 000 francs."
+        },
+        {
+          "term": "outstanding invoice",
+          "pos": "noun",
+          "translation_fr": "facture impayée (en cours)",
+          "definition_en": "An invoice that has not been paid yet.",
+          "explanation_fr": "Très courant. Une « outstanding invoice » est encore due : à suivre de près.",
+          "example_en": "This outstanding invoice is now 60 days old.",
+          "example_fr": "Cette facture impayée date maintenant de 60 jours."
+        },
+        {
+          "term": "debit note",
+          "pos": "noun",
+          "translation_fr": "note de débit",
+          "definition_en": "A document asking a supplier to reduce what you owe, or a customer to pay more.",
+          "explanation_fr": "Plus rare, mais utile. La « debit note » corrige une facture à la hausse ou signale une réclamation au fournisseur.",
+          "example_en": "We sent a debit note for the damaged goods.",
+          "example_fr": "Nous avons envoyé une note de débit pour les marchandises endommagées."
+        },
+        {
+          "term": "payment run",
+          "pos": "noun",
+          "translation_fr": "campagne de paiement",
+          "definition_en": "A scheduled time when a company pays many supplier invoices together.",
+          "explanation_fr": "Plus rare, mais utile. Le « payment run » regroupe les paiements fournisseurs, par exemple chaque vendredi.",
+          "example_en": "Your invoice will be paid in Friday's payment run.",
+          "example_fr": "Ta facture sera payée lors de la campagne de paiement de vendredi."
+        },
+        {
+          "term": "three-way match",
+          "pos": "noun",
+          "translation_fr": "rapprochement à trois voies",
+          "definition_en": "Checking that the order, the delivery and the invoice agree before paying.",
+          "explanation_fr": "Plus rare, mais utile. Le « three-way match » compare bon de commande, bon de réception et facture : un contrôle anti-fraude essentiel.",
+          "example_en": "The invoice failed the three-way match.",
+          "example_fr": "La facture n'a pas passé le rapprochement à trois voies."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Please send us your bank details",
+          "fr": "Merci de nous envoyer vos coordonnées bancaires"
+        },
+        {
+          "en": "We pay suppliers every Friday",
+          "fr": "Nous payons les fournisseurs chaque vendredi"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Supplier on the phone",
+          "lines": [
+            {
+              "speaker": "Supplier",
+              "text": "When will you pay our invoice from last month?"
+            }
+          ],
+          "options": [
+            "It is approved. It will be paid in Friday's payment run.",
+            "We never pay invoices.",
+            "Call the bank, not us."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "« It will be paid in Friday's payment run » = « Elle sera payée lors de la campagne de paiement de vendredi ». Une date précise rassure le fournisseur."
+        }
+      ]
+    }
+  ]
+}

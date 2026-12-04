@@ -1,0 +1,322 @@
+{
+  "level": "B2",
+  "title_en": "Product & tech business",
+  "title_fr": "Produit et business de la tech",
+  "lessons": [
+    {
+      "title_en": "Building the right product",
+      "terms": [
+        {
+          "term": "MVP",
+          "pos": "noun",
+          "translation_fr": "produit minimum viable (MVP)",
+          "definition_en": "Minimum Viable Product: the simplest version that lets you test an idea with real users.",
+          "explanation_fr": "Très courant. Le « MVP » contient le strict nécessaire pour apprendre vite auprès des vrais utilisateurs.",
+          "example_en": "Our MVP had only three features.",
+          "example_fr": "Notre MVP n'avait que trois fonctionnalités."
+        },
+        {
+          "term": "user feedback",
+          "pos": "noun",
+          "translation_fr": "retours utilisateurs",
+          "definition_en": "Comments and opinions from the people who use a product.",
+          "explanation_fr": "Très courant. Le « user feedback » guide les priorités : interviews, avis, statistiques d'usage.",
+          "example_en": "User feedback showed that the signup was too long.",
+          "example_fr": "Les retours utilisateurs ont montré que l'inscription était trop longue."
+        },
+        {
+          "term": "pain point",
+          "pos": "noun",
+          "translation_fr": "point de friction (problème vécu)",
+          "definition_en": "A problem that really bothers your users.",
+          "explanation_fr": "Très courant. Le « pain point » est la douleur du client : un bon produit la soulage.",
+          "example_en": "Slow payments are the main pain point of our clients.",
+          "example_fr": "Les paiements lents sont le principal point de friction de nos clients."
+        },
+        {
+          "term": "feature flag",
+          "pos": "noun",
+          "translation_fr": "interrupteur de fonctionnalité (feature flag)",
+          "definition_en": "A setting that turns a feature on or off without deploying new code.",
+          "explanation_fr": "Très courant. Le « feature flag » active une nouveauté pour 10 % des utilisateurs, puis pour tous.",
+          "example_en": "The new menu is hidden behind a feature flag.",
+          "example_fr": "Le nouveau menu est caché derrière un interrupteur de fonctionnalité."
+        },
+        {
+          "term": "product-market fit",
+          "pos": "noun",
+          "translation_fr": "adéquation produit-marché",
+          "definition_en": "When a product clearly meets a strong need of a market.",
+          "explanation_fr": "Plus rare, mais utile. Le « product-market fit » : les clients en redemandent et le recommandent sans qu'on les pousse.",
+          "example_en": "We reached product-market fit after two years.",
+          "example_fr": "Nous avons atteint l'adéquation produit-marché après deux ans."
+        },
+        {
+          "term": "churn",
+          "pos": "noun",
+          "translation_fr": "attrition (désabonnement)",
+          "definition_en": "The share of customers who stop using a product over a period.",
+          "explanation_fr": "Très courant. Le « churn » mesure les clients perdus. Un churn élevé ruine la croissance.",
+          "example_en": "Our monthly churn fell to 3 percent.",
+          "example_fr": "Notre attrition mensuelle est tombée à 3 pour cent."
+        },
+        {
+          "term": "retention",
+          "pos": "noun",
+          "translation_fr": "rétention (fidélisation)",
+          "definition_en": "The share of users who keep using a product over time.",
+          "explanation_fr": "Très courant. La « retention » est l'inverse du churn : combien d'utilisateurs reviennent.",
+          "example_en": "Retention after 30 days is our key metric.",
+          "example_fr": "La rétention à 30 jours est notre indicateur clé."
+        },
+        {
+          "term": "north star metric",
+          "pos": "noun",
+          "translation_fr": "indicateur étoile du Nord",
+          "definition_en": "The one number that best shows the value a product brings to users.",
+          "explanation_fr": "Plus rare, mais utile. La « north star metric » aligne toute l'équipe (ex. leçons terminées par semaine).",
+          "example_en": "Our north star metric is lessons completed per week.",
+          "example_fr": "Notre indicateur étoile du Nord est le nombre de leçons terminées par semaine."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Talk to your users every week",
+          "fr": "Parle à tes utilisateurs chaque semaine"
+        },
+        {
+          "en": "Launch small and learn fast",
+          "fr": "Lance petit et apprends vite"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Feature request",
+          "lines": [
+            {
+              "speaker": "Salesperson",
+              "text": "A big client wants twenty new features before signing."
+            }
+          ],
+          "options": [
+            "Let's find their main pain point first and build the one or two features that solve it.",
+            "Let's build all twenty features this month.",
+            "Let's refuse the client."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "« Let's find their main pain point first » = « Trouvons d'abord leur principal problème ». On construit ce qui crée de la valeur, pas tout ce qui est demandé."
+        }
+      ]
+    },
+    {
+      "title_en": "Business models",
+      "terms": [
+        {
+          "term": "pricing tier",
+          "pos": "noun",
+          "translation_fr": "palier tarifaire (formule)",
+          "definition_en": "One level of price and features in an offer, such as Basic or Pro.",
+          "explanation_fr": "Très courant. Les « pricing tiers » (Gratuit, Pro, Entreprise) adaptent le prix à chaque type de client.",
+          "example_en": "The Pro pricing tier includes unlimited users.",
+          "example_fr": "Le palier tarifaire Pro inclut des utilisateurs illimités."
+        },
+        {
+          "term": "in-app purchase",
+          "pos": "noun",
+          "translation_fr": "achat intégré",
+          "definition_en": "Something you buy inside an application.",
+          "explanation_fr": "Très courant. L'« in-app purchase » : vies, contenus ou abonnement achetés dans l'appli.",
+          "example_en": "Each in-app purchase costs less than one dollar.",
+          "example_fr": "Chaque achat intégré coûte moins d'un dollar."
+        },
+        {
+          "term": "monthly recurring revenue",
+          "pos": "noun",
+          "translation_fr": "revenu mensuel récurrent (MRR)",
+          "definition_en": "The predictable income a subscription business earns each month.",
+          "explanation_fr": "Plus rare, mais utile. Le « monthly recurring revenue » (MRR) est l'indicateur roi des entreprises à abonnement.",
+          "example_en": "Our monthly recurring revenue grew by 10 percent.",
+          "example_fr": "Notre revenu mensuel récurrent a augmenté de 10 pour cent."
+        },
+        {
+          "term": "customer acquisition cost",
+          "pos": "noun",
+          "translation_fr": "coût d'acquisition client (CAC)",
+          "definition_en": "The average cost to win one new customer.",
+          "explanation_fr": "Plus rare, mais utile. Le « customer acquisition cost » (publicité, ventes) doit rester bien inférieur à ce que rapporte un client.",
+          "example_en": "Our customer acquisition cost is too high on Facebook.",
+          "example_fr": "Notre coût d'acquisition client est trop élevé sur Facebook."
+        },
+        {
+          "term": "lifetime value",
+          "pos": "noun",
+          "translation_fr": "valeur vie client (LTV)",
+          "definition_en": "The total revenue a customer brings during the whole relationship.",
+          "explanation_fr": "Plus rare, mais utile. La « lifetime value » (LTV) se compare au coût d'acquisition : idéalement LTV > 3 × CAC.",
+          "example_en": "The lifetime value of a Pro customer is 600 dollars.",
+          "example_fr": "La valeur vie d'un client Pro est de 600 dollars."
+        },
+        {
+          "term": "go-to-market",
+          "pos": "adjective",
+          "translation_fr": "de mise sur le marché",
+          "definition_en": "Describes the plan to launch a product and reach customers.",
+          "explanation_fr": "Plus rare, mais utile. La « go-to-market strategy » définit cible, prix, canaux et message du lancement.",
+          "example_en": "Our go-to-market plan targets schools first.",
+          "example_fr": "Notre plan de mise sur le marché vise d'abord les écoles."
+        },
+        {
+          "term": "freemium",
+          "pos": "noun",
+          "translation_fr": "freemium",
+          "definition_en": "A model where the basic product is free and extra features are paid.",
+          "explanation_fr": "Très courant. Le « freemium » attire beaucoup d'utilisateurs gratuits, dont une partie passe au payant.",
+          "example_en": "Freemium works if the free version is really useful.",
+          "example_fr": "Le freemium fonctionne si la version gratuite est vraiment utile."
+        },
+        {
+          "term": "monetization",
+          "pos": "noun",
+          "translation_fr": "monétisation",
+          "definition_en": "The way a product earns money.",
+          "explanation_fr": "Très courant. La « monetization » : abonnement, publicité, commissions, achats intégrés…",
+          "example_en": "We will think about monetization after we have users.",
+          "example_fr": "Nous penserons à la monétisation quand nous aurons des utilisateurs."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Free users can become paying customers",
+          "fr": "Les utilisateurs gratuits peuvent devenir clients payants"
+        },
+        {
+          "en": "Each customer must bring more than they cost",
+          "fr": "Chaque client doit rapporter plus qu'il ne coûte"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Investor meeting",
+          "lines": [
+            {
+              "speaker": "Investor",
+              "text": "How much does it cost you to win a customer, and how much do they bring?"
+            }
+          ],
+          "options": [
+            "Our customer acquisition cost is 20 dollars and the lifetime value is 90 dollars.",
+            "We don't know, but users love us.",
+            "Customers are free."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "Les investisseurs veulent des chiffres : CAC (coût d'acquisition) et LTV (valeur vie client)."
+        }
+      ]
+    },
+    {
+      "title_en": "Delivering & learning",
+      "terms": [
+        {
+          "term": "trade-off",
+          "pos": "noun",
+          "translation_fr": "compromis",
+          "definition_en": "A balance between two good things, where you must give up part of one.",
+          "explanation_fr": "Très courant. Un « trade-off » : plus vite ou plus parfait, moins cher ou plus solide… il faut choisir.",
+          "example_en": "There is a trade-off between speed and quality.",
+          "example_fr": "Il y a un compromis entre rapidité et qualité."
+        },
+        {
+          "term": "SLA",
+          "pos": "noun",
+          "translation_fr": "engagement de niveau de service (SLA)",
+          "definition_en": "Service Level Agreement: a contract that promises a level of service, such as 99.9% uptime.",
+          "explanation_fr": "Très courant. Le « SLA » fixe des engagements chiffrés (disponibilité, délai de réponse) et des pénalités.",
+          "example_en": "Our SLA promises a reply within four hours.",
+          "example_fr": "Notre SLA promet une réponse sous quatre heures."
+        },
+        {
+          "term": "OKR",
+          "pos": "noun",
+          "translation_fr": "OKR (objectifs et résultats clés)",
+          "definition_en": "Objectives and Key Results: a method to set goals with measurable results.",
+          "explanation_fr": "Très courant. Les « OKR » fixent un objectif ambitieux et 3 à 5 résultats mesurables pour le trimestre.",
+          "example_en": "Our OKR this quarter is to double retention.",
+          "example_fr": "Notre OKR ce trimestre est de doubler la rétention."
+        },
+        {
+          "term": "post-mortem",
+          "pos": "noun",
+          "translation_fr": "analyse post-incident (post-mortem)",
+          "definition_en": "A meeting and report after a problem, to learn from it without blame.",
+          "explanation_fr": "Très courant. Le « post-mortem » analyse ce qui s'est passé, sans chercher de coupable, pour éviter la récidive.",
+          "example_en": "We wrote a post-mortem after the outage.",
+          "example_fr": "Nous avons rédigé une analyse post-incident après la panne."
+        },
+        {
+          "term": "scope creep",
+          "pos": "noun",
+          "translation_fr": "dérive du périmètre",
+          "definition_en": "When a project keeps growing with new requests and never ends.",
+          "explanation_fr": "Plus rare, mais utile. Le « scope creep » : « juste une petite fonctionnalité de plus »… et le projet n'est jamais livré.",
+          "example_en": "Scope creep delayed the project by three months.",
+          "example_fr": "La dérive du périmètre a retardé le projet de trois mois."
+        },
+        {
+          "term": "dogfooding",
+          "pos": "noun",
+          "translation_fr": "utilisation interne de son propre produit",
+          "definition_en": "When a company uses its own product every day to find problems.",
+          "explanation_fr": "Plus rare, mais utile. Le « dogfooding » (« manger sa propre pâtée ») : l'équipe utilise son produit comme un client.",
+          "example_en": "Dogfooding helped us find many small bugs.",
+          "example_fr": "Utiliser notre propre produit nous a aidés à trouver beaucoup de petits bugs."
+        },
+        {
+          "term": "launch",
+          "pos": "noun",
+          "translation_fr": "lancement",
+          "definition_en": "The moment a product or a feature becomes available to the public.",
+          "explanation_fr": "Très courant. Le « launch » se prépare : communication, support, suivi des indicateurs.",
+          "example_en": "The launch is planned for 15 March.",
+          "example_fr": "Le lancement est prévu pour le 15 mars."
+        },
+        {
+          "term": "beta",
+          "pos": "noun",
+          "translation_fr": "version bêta",
+          "definition_en": "A test version given to some users before the official release.",
+          "explanation_fr": "Très courant. La « beta » est une version de test ouverte à quelques utilisateurs pour recueillir leurs retours.",
+          "example_en": "Join the beta to test new features first.",
+          "example_fr": "Rejoins la version bêta pour tester les nouveautés en premier."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "We learn from every mistake",
+          "fr": "Nous apprenons de chaque erreur"
+        },
+        {
+          "en": "Let's agree on the scope first",
+          "fr": "Mettons-nous d'abord d'accord sur le périmètre"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Endless project",
+          "lines": [
+            {
+              "speaker": "Client",
+              "text": "Can you also add a chat, a shop and a map? We still launch on Friday, right?"
+            }
+          ],
+          "options": [
+            "That is scope creep. Let's launch on Friday with the agreed features and plan the rest for version 2.",
+            "Sure, we can do everything by Friday.",
+            "No, we cancel the project."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "« That is scope creep » = « C'est une dérive du périmètre ». On protège la date de lancement en reportant les ajouts."
+        }
+      ]
+    }
+  ]
+}

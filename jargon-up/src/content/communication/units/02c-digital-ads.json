@@ -1,0 +1,322 @@
+{
+  "level": "B1",
+  "title_en": "Digital marketing & online ads",
+  "title_fr": "Marketing digital et publicité en ligne",
+  "lessons": [
+    {
+      "title_en": "Paid ads",
+      "terms": [
+        {
+          "term": "paid ad",
+          "pos": "noun",
+          "translation_fr": "publicité payante (annonce sponsorisée)",
+          "definition_en": "An advertisement you pay for on a website or a social network.",
+          "explanation_fr": "Très courant. Le « paid ad » touche une audience choisie, contre paiement à la plateforme.",
+          "example_en": "Our paid ad reached 50,000 people in Lomé.",
+          "example_fr": "Notre publicité payante a touché 50 000 personnes à Lomé."
+        },
+        {
+          "term": "ad spend",
+          "pos": "noun",
+          "translation_fr": "dépenses publicitaires",
+          "definition_en": "The money spent on advertising.",
+          "explanation_fr": "Très courant. L'« ad spend » est le budget réellement dépensé en publicité.",
+          "example_en": "We reduced our ad spend on Facebook.",
+          "example_fr": "Nous avons réduit nos dépenses publicitaires sur Facebook."
+        },
+        {
+          "term": "impression",
+          "pos": "noun",
+          "translation_fr": "impression (affichage)",
+          "definition_en": "One time an ad is shown on a screen.",
+          "explanation_fr": "Très courant. Une « impression » = un affichage de l'annonce, même si personne ne clique.",
+          "example_en": "Each impression costs less than one franc.",
+          "example_fr": "Chaque affichage coûte moins d'un franc."
+        },
+        {
+          "term": "cost per click",
+          "pos": "noun",
+          "translation_fr": "coût par clic (CPC)",
+          "definition_en": "The price you pay each time someone clicks on your ad.",
+          "explanation_fr": "Très courant. Le « cost per click » (CPC) mesure combien coûte chaque visite obtenue.",
+          "example_en": "Our cost per click is 50 francs.",
+          "example_fr": "Notre coût par clic est de 50 francs."
+        },
+        {
+          "term": "targeting",
+          "pos": "noun",
+          "translation_fr": "ciblage",
+          "definition_en": "Choosing who will see your ad: age, place, interests.",
+          "explanation_fr": "Très courant. Le « targeting » évite de payer pour des personnes qui ne seront jamais clientes.",
+          "example_en": "Better targeting halved our costs.",
+          "example_fr": "Un meilleur ciblage a divisé nos coûts par deux."
+        },
+        {
+          "term": "lookalike audience",
+          "pos": "noun",
+          "translation_fr": "audience similaire",
+          "definition_en": "People who look like your best customers, found by the platform.",
+          "explanation_fr": "Plus rare, mais utile. La « lookalike audience » : la plateforme trouve des profils proches de tes clients actuels.",
+          "example_en": "The lookalike audience gave us new buyers.",
+          "example_fr": "L'audience similaire nous a apporté de nouveaux acheteurs."
+        },
+        {
+          "term": "boost",
+          "pos": "verb",
+          "translation_fr": "booster (sponsoriser)",
+          "definition_en": "To pay to show an existing post to more people.",
+          "explanation_fr": "Très courant. « Boost a post » = payer pour qu'une publication touche plus de monde. Simple, mais moins précis qu'une vraie campagne.",
+          "example_en": "Let's boost the post about the sale.",
+          "example_fr": "Boostons la publication sur les soldes."
+        },
+        {
+          "term": "CPM",
+          "pos": "noun",
+          "translation_fr": "coût pour mille affichages (CPM)",
+          "definition_en": "The cost of showing an ad 1,000 times.",
+          "explanation_fr": "Plus rare, mais utile. Le « CPM » sert à comparer les prix entre plateformes pour la notoriété.",
+          "example_en": "The CPM on Instagram is higher than on Facebook.",
+          "example_fr": "Le CPM sur Instagram est plus élevé que sur Facebook."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Show the ad only in Lomé",
+          "fr": "Montre l'annonce seulement à Lomé"
+        },
+        {
+          "en": "We pay only when people click",
+          "fr": "Nous payons seulement quand les gens cliquent"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Ad budget",
+          "lines": [
+            {
+              "speaker": "Boss",
+              "text": "We spent 200,000 francs on ads. Did it work?"
+            }
+          ],
+          "options": [
+            "We got 4,000 clicks at a cost per click of 50 francs, and 120 orders. Better targeting can reduce the cost.",
+            "Yes, many people saw it, probably.",
+            "Ads never work."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "On répond avec des chiffres (clics, coût par clic, commandes) et une piste d'amélioration."
+        }
+      ]
+    },
+    {
+      "title_en": "Funnels & leads",
+      "terms": [
+        {
+          "term": "lead",
+          "pos": "noun",
+          "translation_fr": "prospect (contact commercial)",
+          "definition_en": "A person who has shown interest and may become a customer.",
+          "explanation_fr": "Très courant. Un « lead » a laissé ses coordonnées ou montré son intérêt.",
+          "example_en": "Each lead must be called within 24 hours.",
+          "example_fr": "Chaque prospect doit être appelé sous 24 heures."
+        },
+        {
+          "term": "lead magnet",
+          "pos": "noun",
+          "translation_fr": "aimant à prospects (contenu gratuit)",
+          "definition_en": "Something free offered in exchange for contact details.",
+          "explanation_fr": "Plus rare, mais utile. Le « lead magnet » (guide, essai, réduction) attire les coordonnées des prospects.",
+          "example_en": "Our free guide is a strong lead magnet.",
+          "example_fr": "Notre guide gratuit est un excellent aimant à prospects."
+        },
+        {
+          "term": "conversion rate",
+          "pos": "noun",
+          "translation_fr": "taux de conversion",
+          "definition_en": "The percentage of people who do the action you want, such as buying.",
+          "explanation_fr": "Très courant. Le « conversion rate » : sur 100 visiteurs, combien achètent ?",
+          "example_en": "The new page doubled our conversion rate.",
+          "example_fr": "La nouvelle page a doublé notre taux de conversion."
+        },
+        {
+          "term": "drop-off",
+          "pos": "noun",
+          "translation_fr": "abandon (déperdition)",
+          "definition_en": "The point where people leave a process without finishing it.",
+          "explanation_fr": "Plus rare, mais utile. Le « drop-off » montre où les clients abandonnent : au paiement, au formulaire…",
+          "example_en": "There is a big drop-off at the payment step.",
+          "example_fr": "Il y a beaucoup d'abandons à l'étape du paiement."
+        },
+        {
+          "term": "nurturing",
+          "pos": "noun",
+          "translation_fr": "maturation des prospects (nurturing)",
+          "definition_en": "Keeping contact with leads until they are ready to buy.",
+          "explanation_fr": "Plus rare, mais utile. Le « nurturing » entretient la relation (e-mails utiles, conseils) jusqu'à l'achat.",
+          "example_en": "Email nurturing turns cold leads into clients.",
+          "example_fr": "La maturation par e-mail transforme les prospects froids en clients."
+        },
+        {
+          "term": "free trial",
+          "pos": "noun",
+          "translation_fr": "essai gratuit",
+          "definition_en": "A period when people can use a product for free before paying.",
+          "explanation_fr": "Très courant. Le « free trial » réduit la peur d'acheter : on teste d'abord.",
+          "example_en": "Start your 14-day free trial today.",
+          "example_fr": "Commence ton essai gratuit de 14 jours aujourd'hui."
+        },
+        {
+          "term": "funnel",
+          "pos": "noun",
+          "translation_fr": "entonnoir (tunnel de vente)",
+          "definition_en": "The steps customers go through, from discovering a product to buying it.",
+          "explanation_fr": "Très courant. Le « funnel » : découverte → intérêt → décision → achat. À chaque étape, des gens partent.",
+          "example_en": "Most people leave at the top of the funnel.",
+          "example_fr": "La plupart des gens partent en haut de l'entonnoir."
+        },
+        {
+          "term": "sign-up",
+          "pos": "noun",
+          "translation_fr": "inscription",
+          "definition_en": "The act of registering for a service.",
+          "explanation_fr": "Très courant. La « sign-up » est l'inscription ; « sign up » (verbe) = s'inscrire.",
+          "example_en": "The sign-up form is too long.",
+          "example_fr": "Le formulaire d'inscription est trop long."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Make the form shorter",
+          "fr": "Raccourcis le formulaire"
+        },
+        {
+          "en": "Call every new contact the same day",
+          "fr": "Appelle chaque nouveau contact le jour même"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Losing customers",
+          "lines": [
+            {
+              "speaker": "Marketing manager",
+              "text": "1,000 people start the order, but only 100 finish."
+            }
+          ],
+          "options": [
+            "There is a big drop-off. Let's look at each step of the funnel and simplify the payment page.",
+            "Let's buy more ads.",
+            "It's normal, ignore it."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "« Let's look at each step of the funnel » = « Examinons chaque étape du tunnel ». On corrige la fuite avant d'acheter plus de trafic."
+        }
+      ]
+    },
+    {
+      "title_en": "Measuring results",
+      "terms": [
+        {
+          "term": "metric",
+          "pos": "noun",
+          "translation_fr": "indicateur (mesure)",
+          "definition_en": "A number used to measure performance.",
+          "explanation_fr": "Très courant. Un « metric » suit un résultat : clics, ventes, taux d'ouverture…",
+          "example_en": "Choose one main metric for each campaign.",
+          "example_fr": "Choisis un indicateur principal pour chaque campagne."
+        },
+        {
+          "term": "bounce rate",
+          "pos": "noun",
+          "translation_fr": "taux de rebond",
+          "definition_en": "The percentage of visitors who leave a website after one page.",
+          "explanation_fr": "Très courant. Un « bounce rate » élevé signale une page qui déçoit ou charge trop lentement.",
+          "example_en": "The bounce rate of the landing page is 80 percent.",
+          "example_fr": "Le taux de rebond de la page d'atterrissage est de 80 pour cent."
+        },
+        {
+          "term": "cost per lead",
+          "pos": "noun",
+          "translation_fr": "coût par prospect",
+          "definition_en": "The average cost to get one new lead.",
+          "explanation_fr": "Très courant. Le « cost per lead » mesure l'efficacité d'une campagne de prospection.",
+          "example_en": "LinkedIn has a high cost per lead but good quality.",
+          "example_fr": "LinkedIn a un coût par prospect élevé mais une bonne qualité."
+        },
+        {
+          "term": "benchmark",
+          "pos": "noun",
+          "translation_fr": "référence (point de comparaison)",
+          "definition_en": "A standard used to compare performance.",
+          "explanation_fr": "Très courant. Le « benchmark » situe tes résultats par rapport au secteur ou à tes concurrents.",
+          "example_en": "A 2 percent click rate is above the benchmark.",
+          "example_fr": "Un taux de clic de 2 pour cent dépasse la référence du secteur."
+        },
+        {
+          "term": "attribution",
+          "pos": "noun",
+          "translation_fr": "attribution (des ventes)",
+          "definition_en": "Deciding which channel or ad caused a sale.",
+          "explanation_fr": "Plus rare, mais utile. L'« attribution » répond à : ce client vient-il de Facebook, de Google ou du bouche-à-oreille ?",
+          "example_en": "Attribution is hard when customers see many ads.",
+          "example_fr": "L'attribution est difficile quand les clients voient beaucoup d'annonces."
+        },
+        {
+          "term": "ROAS",
+          "pos": "noun",
+          "translation_fr": "retour sur dépenses publicitaires (ROAS)",
+          "definition_en": "Return On Ad Spend: revenue earned for each franc spent on ads.",
+          "explanation_fr": "Plus rare, mais utile. Le « ROAS » : 4 = 4 francs de ventes pour 1 franc de publicité.",
+          "example_en": "Our ROAS is 4 on Google ads.",
+          "example_fr": "Notre ROAS est de 4 sur les annonces Google."
+        },
+        {
+          "term": "ad fatigue",
+          "pos": "noun",
+          "translation_fr": "lassitude publicitaire",
+          "definition_en": "When people see an ad too often and stop reacting.",
+          "explanation_fr": "Plus rare, mais utile. L'« ad fatigue » fait chuter les résultats : il faut renouveler les visuels.",
+          "example_en": "Ad fatigue started after two weeks.",
+          "example_fr": "La lassitude publicitaire a commencé après deux semaines."
+        },
+        {
+          "term": "UTM parameter",
+          "pos": "noun",
+          "translation_fr": "paramètre UTM (lien traqué)",
+          "definition_en": "Code added to a link to track where visitors come from.",
+          "explanation_fr": "Plus rare, mais utile. Le « UTM parameter » identifie la source d'une visite dans les statistiques.",
+          "example_en": "Add a UTM parameter to each link in the newsletter.",
+          "example_fr": "Ajoute un paramètre UTM à chaque lien de la newsletter."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Measure before you spend more",
+          "fr": "Mesure avant de dépenser plus"
+        },
+        {
+          "en": "The results are better than last month",
+          "fr": "Les résultats sont meilleurs que le mois dernier"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Campaign review",
+          "lines": [
+            {
+              "speaker": "Director",
+              "text": "Facebook or Google, where should we put more money?"
+            }
+          ],
+          "options": [
+            "Google brings a ROAS of 5, Facebook only 2. I suggest we move part of the budget to Google.",
+            "Facebook, because I like it.",
+            "Both, double everything."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "Une recommandation appuyée sur un indicateur comparable (ROAS) convainc la direction."
+        }
+      ]
+    }
+  ]
+}

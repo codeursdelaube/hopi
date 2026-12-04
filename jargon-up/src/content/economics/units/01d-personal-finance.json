@@ -1,0 +1,322 @@
+{
+  "level": "A2",
+  "title_en": "Personal finance",
+  "title_fr": "Finances personnelles",
+  "lessons": [
+    {
+      "title_en": "Managing your money",
+      "terms": [
+        {
+          "term": "personal finance",
+          "pos": "noun",
+          "translation_fr": "finances personnelles",
+          "definition_en": "Managing your own money: income, spending, saving and debt.",
+          "explanation_fr": "Très courant. La « personal finance » : gagner, dépenser, épargner, emprunter… intelligemment.",
+          "example_en": "Personal finance should be taught at school.",
+          "example_fr": "Les finances personnelles devraient être enseignées à l'école."
+        },
+        {
+          "term": "financial goal",
+          "pos": "noun",
+          "translation_fr": "objectif financier",
+          "definition_en": "Something you want to achieve with your money.",
+          "explanation_fr": "Très courant. Un « financial goal » précis (montant, date) aide à épargner.",
+          "example_en": "My financial goal is to buy a motorbike next year.",
+          "example_fr": "Mon objectif financier est d'acheter une moto l'an prochain."
+        },
+        {
+          "term": "emergency fund",
+          "pos": "noun",
+          "translation_fr": "épargne de précaution",
+          "definition_en": "Money saved for unexpected problems.",
+          "explanation_fr": "Très courant. L'« emergency fund » couvre les imprévus (santé, panne) : idéalement trois mois de dépenses.",
+          "example_en": "An emergency fund protects you from debt.",
+          "example_fr": "Une épargne de précaution te protège de l'endettement."
+        },
+        {
+          "term": "spending habits",
+          "pos": "noun",
+          "translation_fr": "habitudes de dépense",
+          "definition_en": "The way you usually spend money.",
+          "explanation_fr": "Très courant. Les « spending habits » se révèlent en notant toutes ses dépenses pendant un mois.",
+          "example_en": "Write down your spending habits for one month.",
+          "example_fr": "Note tes habitudes de dépense pendant un mois."
+        },
+        {
+          "term": "impulse buying",
+          "pos": "noun",
+          "translation_fr": "achat impulsif",
+          "definition_en": "Buying something suddenly without planning.",
+          "explanation_fr": "Plus rare, mais utile. L'« impulse buying » fait exploser le budget : attendre 24 heures avant d'acheter aide.",
+          "example_en": "Impulse buying ruined my budget.",
+          "example_fr": "Les achats impulsifs ont ruiné mon budget."
+        },
+        {
+          "term": "net worth",
+          "pos": "noun",
+          "translation_fr": "patrimoine net (valeur nette)",
+          "definition_en": "What you own minus what you owe.",
+          "explanation_fr": "Plus rare, mais utile. Le « net worth » = tout ce que tu possèdes – toutes tes dettes.",
+          "example_en": "His net worth is higher than people think.",
+          "example_fr": "Son patrimoine net est plus élevé qu'on ne le pense."
+        },
+        {
+          "term": "pocket money",
+          "pos": "noun",
+          "translation_fr": "argent de poche",
+          "definition_en": "A small amount of money given regularly to children.",
+          "explanation_fr": "Très courant. Le « pocket money » apprend aux enfants à gérer l'argent.",
+          "example_en": "My daughter saves half of her pocket money.",
+          "example_fr": "Ma fille épargne la moitié de son argent de poche."
+        },
+        {
+          "term": "financial literacy",
+          "pos": "noun",
+          "translation_fr": "éducation financière",
+          "definition_en": "Knowledge and skills to manage money well.",
+          "explanation_fr": "Très courant. La « financial literacy » protège contre les arnaques et le surendettement.",
+          "example_en": "Financial literacy helps people avoid scams.",
+          "example_fr": "L'éducation financière aide les gens à éviter les arnaques."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Pay yourself first",
+          "fr": "Paie-toi en premier"
+        },
+        {
+          "en": "Write down every expense",
+          "fr": "Note chaque dépense"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "End of the month",
+          "lines": [
+            {
+              "speaker": "Friend",
+              "text": "Every month, my salary is finished after two weeks."
+            }
+          ],
+          "options": [
+            "Try writing down all your spending for a month. Then set a financial goal and save a little first, on pay day.",
+            "Borrow more money.",
+            "Stop eating."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "Suivre ses dépenses puis épargner dès le jour de paie : deux habitudes simples et efficaces."
+        }
+      ]
+    },
+    {
+      "title_en": "Saving & borrowing",
+      "terms": [
+        {
+          "term": "tontine",
+          "pos": "noun",
+          "translation_fr": "tontine",
+          "definition_en": "A savings group where members pay in regularly and each one receives the total in turn.",
+          "explanation_fr": "Très courant. La « tontine » est très répandue en Afrique : épargne et entraide sans banque.",
+          "example_en": "Our tontine collects 10,000 francs from each member every week.",
+          "example_fr": "Notre tontine collecte 10 000 francs auprès de chaque membre chaque semaine."
+        },
+        {
+          "term": "simple interest",
+          "pos": "noun",
+          "translation_fr": "intérêt simple",
+          "definition_en": "Interest calculated only on the original amount.",
+          "explanation_fr": "Très courant. Le « simple interest » se calcule sur le capital de départ uniquement.",
+          "example_en": "With simple interest, you earn the same amount every year.",
+          "example_fr": "Avec l'intérêt simple, tu gagnes le même montant chaque année."
+        },
+        {
+          "term": "compound interest",
+          "pos": "noun",
+          "translation_fr": "intérêts composés",
+          "definition_en": "Interest calculated on the original amount and on the interest already earned.",
+          "explanation_fr": "Très courant. Le « compound interest » fait grossir l'épargne… et les dettes : les intérêts produisent des intérêts.",
+          "example_en": "Compound interest makes savings grow faster.",
+          "example_fr": "Les intérêts composés font croître l'épargne plus vite."
+        },
+        {
+          "term": "borrow",
+          "pos": "verb",
+          "translation_fr": "emprunter",
+          "definition_en": "To take money that you must pay back later.",
+          "explanation_fr": "Très courant. « Borrow » = emprunter (recevoir). « Lend » = prêter (donner). On confond souvent !",
+          "example_en": "I want to borrow money to start a business.",
+          "example_fr": "Je veux emprunter de l'argent pour créer une entreprise."
+        },
+        {
+          "term": "lend",
+          "pos": "verb",
+          "translation_fr": "prêter",
+          "definition_en": "To give money that must be paid back later.",
+          "explanation_fr": "Très courant. « Lend » = prêter. « Can you lend me 5,000? » = peux-tu me prêter 5 000 ?",
+          "example_en": "Banks lend money to businesses.",
+          "example_fr": "Les banques prêtent de l'argent aux entreprises."
+        },
+        {
+          "term": "loan shark",
+          "pos": "noun",
+          "translation_fr": "usurier",
+          "definition_en": "A person who lends money at very high, often illegal, interest rates.",
+          "explanation_fr": "Plus rare, mais utile. Le « loan shark » prête à des taux abusifs et use parfois de menaces.",
+          "example_en": "Never borrow from a loan shark.",
+          "example_fr": "N'emprunte jamais à un usurier."
+        },
+        {
+          "term": "repayment",
+          "pos": "noun",
+          "translation_fr": "remboursement",
+          "definition_en": "Paying back money you borrowed.",
+          "explanation_fr": "Très courant. La « repayment » se fait souvent par mensualités.",
+          "example_en": "The first repayment is due next month.",
+          "example_fr": "Le premier remboursement est dû le mois prochain."
+        },
+        {
+          "term": "credit score",
+          "pos": "noun",
+          "translation_fr": "score de crédit",
+          "definition_en": "A number that shows how likely a person is to repay debts.",
+          "explanation_fr": "Plus rare, mais utile. Le « credit score » résume ton historique de remboursement : il influence l'accès au crédit.",
+          "example_en": "A good credit score helps you get a loan.",
+          "example_fr": "Un bon score de crédit t'aide à obtenir un prêt."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Save a little every week",
+          "fr": "Épargne un peu chaque semaine"
+        },
+        {
+          "en": "Do not borrow more than you can repay",
+          "fr": "N'emprunte pas plus que tu ne peux rembourser"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Urgent need",
+          "lines": [
+            {
+              "speaker": "Cousin",
+              "text": "A man in the neighbourhood offers to lend me money at 30 percent per month."
+            }
+          ],
+          "options": [
+            "That is a loan shark. Try your tontine or a microfinance institution instead, the interest is much lower.",
+            "Take it, it's fast.",
+            "Borrow from him and two others."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "30 % par mois, c'est plus de 300 % par an : un piège. La tontine ou la microfinance sont bien plus sûres."
+        }
+      ]
+    },
+    {
+      "title_en": "Insurance & protection",
+      "terms": [
+        {
+          "term": "insurance",
+          "pos": "noun",
+          "translation_fr": "assurance",
+          "definition_en": "Protection against financial loss in exchange for regular payments.",
+          "explanation_fr": "Très courant. L'« insurance » transforme un gros risque incertain en petit coût régulier.",
+          "example_en": "Insurance protects your family if something bad happens.",
+          "example_fr": "L'assurance protège ta famille si un malheur arrive."
+        },
+        {
+          "term": "insurance policy",
+          "pos": "noun",
+          "translation_fr": "police d'assurance (contrat)",
+          "definition_en": "The contract between you and an insurance company.",
+          "explanation_fr": "Très courant. L'« insurance policy » détaille ce qui est couvert, et ce qui ne l'est pas.",
+          "example_en": "Read the insurance policy before you sign.",
+          "example_fr": "Lis la police d'assurance avant de signer."
+        },
+        {
+          "term": "risk",
+          "pos": "noun",
+          "translation_fr": "risque",
+          "definition_en": "The possibility that something bad will happen.",
+          "explanation_fr": "Très courant. Le « risk » est la possibilité d'une perte : on peut l'éviter, le réduire ou l'assurer.",
+          "example_en": "Farming has a high risk because of the weather.",
+          "example_fr": "L'agriculture comporte un risque élevé à cause de la météo."
+        },
+        {
+          "term": "life insurance",
+          "pos": "noun",
+          "translation_fr": "assurance-vie (assurance décès)",
+          "definition_en": "Insurance that pays money to your family when you die.",
+          "explanation_fr": "Très courant. La « life insurance » protège les proches qui dépendent de tes revenus.",
+          "example_en": "He took life insurance when his first child was born.",
+          "example_fr": "Il a souscrit une assurance décès à la naissance de son premier enfant."
+        },
+        {
+          "term": "microinsurance",
+          "pos": "noun",
+          "translation_fr": "micro-assurance",
+          "definition_en": "Low-cost insurance for people with small incomes.",
+          "explanation_fr": "Plus rare, mais utile. La « microinsurance » (santé, récoltes) s'adresse aux ménages modestes, souvent via le mobile.",
+          "example_en": "Microinsurance protects farmers against bad harvests.",
+          "example_fr": "La micro-assurance protège les agriculteurs contre les mauvaises récoltes."
+        },
+        {
+          "term": "beneficiary",
+          "pos": "noun",
+          "translation_fr": "bénéficiaire",
+          "definition_en": "The person who receives the money from an insurance or a will.",
+          "explanation_fr": "Plus rare, mais utile. Le « beneficiary » touche l'indemnité prévue par le contrat.",
+          "example_en": "My wife is the beneficiary of the policy.",
+          "example_fr": "Ma femme est la bénéficiaire du contrat."
+        },
+        {
+          "term": "premium",
+          "pos": "noun",
+          "translation_fr": "prime (cotisation d'assurance)",
+          "definition_en": "The amount you pay regularly for insurance.",
+          "explanation_fr": "Très courant. La « premium » est ce que tu paies à l'assureur, chaque mois ou chaque année.",
+          "example_en": "The monthly premium is 3,000 francs.",
+          "example_fr": "La prime mensuelle est de 3 000 francs."
+        },
+        {
+          "term": "insurance claim",
+          "pos": "noun",
+          "translation_fr": "déclaration de sinistre (demande d'indemnisation)",
+          "definition_en": "A request to the insurer to pay for a loss.",
+          "explanation_fr": "Très courant. L'« insurance claim » doit être faite vite, avec preuves et photos.",
+          "example_en": "She made an insurance claim after the accident.",
+          "example_fr": "Elle a fait une déclaration de sinistre après l'accident."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Protect your family against risk",
+          "fr": "Protège ta famille contre le risque"
+        },
+        {
+          "en": "Read what the insurance covers",
+          "fr": "Lis ce que couvre l'assurance"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Shop fire",
+          "lines": [
+            {
+              "speaker": "Shop owner",
+              "text": "A fire destroyed half my stock last night. What do I do?"
+            }
+          ],
+          "options": [
+            "If you have insurance, make an insurance claim today with photos and the list of damaged goods.",
+            "Wait a few months.",
+            "Throw away everything."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "Déclarer vite, avec des preuves, accélère l'indemnisation."
+        }
+      ]
+    }
+  ]
+}

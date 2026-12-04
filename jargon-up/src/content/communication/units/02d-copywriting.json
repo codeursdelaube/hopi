@@ -1,0 +1,322 @@
+{
+  "level": "B1",
+  "title_en": "Copywriting & storytelling",
+  "title_fr": "Rédaction persuasive et storytelling",
+  "lessons": [
+    {
+      "title_en": "Persuasive writing",
+      "terms": [
+        {
+          "term": "copywriting",
+          "pos": "noun",
+          "translation_fr": "rédaction publicitaire",
+          "definition_en": "Writing texts that make people act, such as buying or signing up.",
+          "explanation_fr": "Très courant. Le « copywriting » écrit pour faire agir : publicités, pages de vente, e-mails.",
+          "example_en": "Good copywriting sells without shouting.",
+          "example_fr": "Une bonne rédaction publicitaire vend sans crier."
+        },
+        {
+          "term": "copywriter",
+          "pos": "noun",
+          "translation_fr": "concepteur-rédacteur",
+          "definition_en": "A person who writes advertising and marketing texts.",
+          "explanation_fr": "Très courant. Le « copywriter » trouve les mots qui font vendre.",
+          "example_en": "The copywriter found a great slogan.",
+          "example_fr": "Le concepteur-rédacteur a trouvé un excellent slogan."
+        },
+        {
+          "term": "hook",
+          "pos": "noun",
+          "translation_fr": "accroche",
+          "definition_en": "The first words that catch the reader's attention.",
+          "explanation_fr": "Très courant. Le « hook » doit arrêter le défilement en une seconde.",
+          "example_en": "Your hook must work in the first line.",
+          "example_fr": "Ton accroche doit fonctionner dès la première ligne."
+        },
+        {
+          "term": "benefit",
+          "pos": "noun",
+          "translation_fr": "bénéfice (avantage client)",
+          "definition_en": "What the customer gains from a product.",
+          "explanation_fr": "Très courant. Le « benefit » parle du client (« gagnez 2 heures par jour »), la « feature » parle du produit.",
+          "example_en": "Talk about the benefit, not the technology.",
+          "example_fr": "Parle du bénéfice, pas de la technologie."
+        },
+        {
+          "term": "value proposition",
+          "pos": "noun",
+          "translation_fr": "proposition de valeur",
+          "definition_en": "A clear statement of why a customer should choose you.",
+          "explanation_fr": "Très courant. La « value proposition » dit en une phrase pourquoi toi plutôt qu'un autre.",
+          "example_en": "Our value proposition is fast delivery at a fair price.",
+          "example_fr": "Notre proposition de valeur : une livraison rapide à un prix juste."
+        },
+        {
+          "term": "pain point",
+          "pos": "noun",
+          "translation_fr": "point de douleur (problème du client)",
+          "definition_en": "A real problem that bothers your customers.",
+          "explanation_fr": "Très courant. Le « pain point » : partir du problème du client rend le message pertinent.",
+          "example_en": "Start your ad with the customer's pain point.",
+          "example_fr": "Commence ton annonce par le problème du client."
+        },
+        {
+          "term": "urgency",
+          "pos": "noun",
+          "translation_fr": "urgence (sentiment d'urgence)",
+          "definition_en": "A feeling that you must act now.",
+          "explanation_fr": "Très courant. L'« urgency » (offre limitée, derniers stocks) pousse à agir, mais doit rester honnête.",
+          "example_en": "A deadline creates urgency.",
+          "example_fr": "Une date limite crée un sentiment d'urgence."
+        },
+        {
+          "term": "USP",
+          "pos": "noun",
+          "translation_fr": "argument de vente unique (USP)",
+          "definition_en": "Unique Selling Proposition: what makes your product different from all others.",
+          "explanation_fr": "Plus rare, mais utile. L'« USP » est ce que toi seul offres : « livré en 30 minutes ou gratuit ».",
+          "example_en": "Our USP is delivery in 30 minutes.",
+          "example_fr": "Notre argument unique est la livraison en 30 minutes."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Write for one person not for everyone",
+          "fr": "Écris pour une personne, pas pour tout le monde"
+        },
+        {
+          "en": "Tell them what they gain",
+          "fr": "Dis-leur ce qu'ils gagnent"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Ad text",
+          "lines": [
+            {
+              "speaker": "Colleague",
+              "text": "My ad says \"Our software uses advanced cloud technology\". Is it good?"
+            }
+          ],
+          "options": [
+            "Talk about the benefit instead, for example: \"Do your accounts in 10 minutes a day\".",
+            "Yes, people love technical words.",
+            "Add more technical words."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "Le client achète un bénéfice (gagner du temps), pas une technologie."
+        }
+      ]
+    },
+    {
+      "title_en": "Clear writing",
+      "terms": [
+        {
+          "term": "plain language",
+          "pos": "noun",
+          "translation_fr": "langage clair",
+          "definition_en": "Simple words and short sentences that everyone can understand.",
+          "explanation_fr": "Très courant. Le « plain language » rend un texte accessible au plus grand nombre.",
+          "example_en": "Write the contract summary in plain language.",
+          "example_fr": "Rédige le résumé du contrat en langage clair."
+        },
+        {
+          "term": "jargon",
+          "pos": "noun",
+          "translation_fr": "jargon",
+          "definition_en": "Technical words used by a group, hard for others to understand.",
+          "explanation_fr": "Très courant. Le « jargon » rassure les experts mais perd tous les autres : à expliquer ou éviter.",
+          "example_en": "Avoid jargon when you write to customers.",
+          "example_fr": "Évite le jargon quand tu écris aux clients."
+        },
+        {
+          "term": "active voice",
+          "pos": "noun",
+          "translation_fr": "voix active",
+          "definition_en": "A sentence where the subject does the action: \"We sent the order\".",
+          "explanation_fr": "Très courant. L'« active voice » est plus directe et plus claire que la voix passive.",
+          "example_en": "Use the active voice to sound clear and direct.",
+          "example_fr": "Utilise la voix active pour paraître clair et direct."
+        },
+        {
+          "term": "passive voice",
+          "pos": "noun",
+          "translation_fr": "voix passive",
+          "definition_en": "A sentence where the subject receives the action: \"The order was sent\".",
+          "explanation_fr": "Très courant. La « passive voice » cache parfois qui est responsable : « mistakes were made ».",
+          "example_en": "The passive voice can hide who made the mistake.",
+          "example_fr": "La voix passive peut cacher qui a fait l'erreur."
+        },
+        {
+          "term": "wordy",
+          "pos": "adjective",
+          "translation_fr": "verbeux",
+          "definition_en": "Using more words than needed.",
+          "explanation_fr": "Très courant. Un texte « wordy » fatigue le lecteur : coupe les mots inutiles.",
+          "example_en": "This paragraph is too wordy.",
+          "example_fr": "Ce paragraphe est trop verbeux."
+        },
+        {
+          "term": "readability",
+          "pos": "noun",
+          "translation_fr": "lisibilité",
+          "definition_en": "How easy a text is to read and understand.",
+          "explanation_fr": "Plus rare, mais utile. La « readability » s'améliore avec des phrases courtes, des titres et des listes.",
+          "example_en": "Short sentences improve readability.",
+          "example_fr": "Les phrases courtes améliorent la lisibilité."
+        },
+        {
+          "term": "concise",
+          "pos": "adjective",
+          "translation_fr": "concis",
+          "definition_en": "Saying a lot in few words.",
+          "explanation_fr": "Très courant. Être « concise » : dire l'essentiel, sans détour. Qualité très recherchée en anglais professionnel.",
+          "example_en": "Keep your email concise.",
+          "example_fr": "Garde ton e-mail concis."
+        },
+        {
+          "term": "microcopy",
+          "pos": "noun",
+          "translation_fr": "micro-texte (microcopy)",
+          "definition_en": "The small texts in an app or a website, such as button labels and error messages.",
+          "explanation_fr": "Plus rare, mais utile. La « microcopy » (« Envoyer », « Mot de passe oublié ? ») guide l'utilisateur à chaque clic.",
+          "example_en": "Clear microcopy reduced support questions.",
+          "example_fr": "Des micro-textes clairs ont réduit les questions au support."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "One idea per sentence",
+          "fr": "Une idée par phrase"
+        },
+        {
+          "en": "Cut every word you do not need",
+          "fr": "Coupe chaque mot inutile"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Customer letter",
+          "lines": [
+            {
+              "speaker": "Manager",
+              "text": "Read my letter: \"Pursuant to the aforementioned agreement, remittance is hereby requested.\""
+            }
+          ],
+          "options": [
+            "It's correct, but full of jargon. In plain language: \"As agreed, please pay the invoice.\"",
+            "Perfect, add more formal words.",
+            "Customers love long sentences."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "Le langage clair dit la même chose en cinq mots et se comprend du premier coup."
+        }
+      ]
+    },
+    {
+      "title_en": "Storytelling techniques",
+      "terms": [
+        {
+          "term": "narrative",
+          "pos": "noun",
+          "translation_fr": "récit (narration)",
+          "definition_en": "A story or a description of events.",
+          "explanation_fr": "Très courant. La « narrative » donne du sens : une marque, un projet, une crise se racontent.",
+          "example_en": "Our brand narrative starts with a small shop in Kara.",
+          "example_fr": "Le récit de notre marque commence par une petite boutique à Kara."
+        },
+        {
+          "term": "character",
+          "pos": "noun",
+          "translation_fr": "personnage",
+          "definition_en": "A person in a story.",
+          "explanation_fr": "Très courant. Le « character » (client, fondateur, utilisateur) rend l'histoire humaine et mémorable.",
+          "example_en": "The main character of the ad is a young farmer.",
+          "example_fr": "Le personnage principal de la pub est un jeune agriculteur."
+        },
+        {
+          "term": "conflict",
+          "pos": "noun",
+          "translation_fr": "conflit (obstacle)",
+          "definition_en": "The problem or obstacle in a story.",
+          "explanation_fr": "Très courant. Le « conflict » crée la tension : sans obstacle, pas d'histoire.",
+          "example_en": "Every good story needs a conflict.",
+          "example_fr": "Toute bonne histoire a besoin d'un obstacle."
+        },
+        {
+          "term": "plot",
+          "pos": "noun",
+          "translation_fr": "intrigue (trame)",
+          "definition_en": "The main events of a story.",
+          "explanation_fr": "Très courant. Le « plot » est la suite d'événements : situation, problème, solution.",
+          "example_en": "The plot of the video is simple and clear.",
+          "example_fr": "L'intrigue de la vidéo est simple et claire."
+        },
+        {
+          "term": "emotional appeal",
+          "pos": "noun",
+          "translation_fr": "appel aux émotions",
+          "definition_en": "Using feelings such as hope or fear to persuade.",
+          "explanation_fr": "Très courant. L'« emotional appeal » touche le cœur : fierté, peur, espoir… à utiliser avec éthique.",
+          "example_en": "The ad uses emotional appeal to raise money.",
+          "example_fr": "La publicité fait appel aux émotions pour collecter des fonds."
+        },
+        {
+          "term": "AIDA",
+          "pos": "noun",
+          "translation_fr": "AIDA (attention, intérêt, désir, action)",
+          "definition_en": "A classic model: Attention, Interest, Desire, Action.",
+          "explanation_fr": "Plus rare, mais utile. Le modèle « AIDA » structure un message persuasif en quatre étapes.",
+          "example_en": "We built the landing page on the AIDA model.",
+          "example_fr": "Nous avons construit la page d'atterrissage sur le modèle AIDA."
+        },
+        {
+          "term": "anecdote",
+          "pos": "noun",
+          "translation_fr": "anecdote",
+          "definition_en": "A short, interesting story about a real event.",
+          "explanation_fr": "Très courant. L'« anecdote » rend une présentation vivante et crédible.",
+          "example_en": "Start your speech with a personal anecdote.",
+          "example_fr": "Commence ton discours par une anecdote personnelle."
+        },
+        {
+          "term": "cliffhanger",
+          "pos": "noun",
+          "translation_fr": "suspense (fin en suspens)",
+          "definition_en": "An ending that leaves the audience waiting to know what happens next.",
+          "explanation_fr": "Plus rare, mais utile. Le « cliffhanger » donne envie de voir la suite (série, épisodes sur les réseaux).",
+          "example_en": "Each episode ends with a cliffhanger.",
+          "example_fr": "Chaque épisode se termine sur un suspense."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Facts tell stories sell",
+          "fr": "Les faits informent, les histoires vendent"
+        },
+        {
+          "en": "Show the problem then the solution",
+          "fr": "Montre le problème, puis la solution"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Annual report",
+          "lines": [
+            {
+              "speaker": "CEO",
+              "text": "Our annual report is only tables and numbers. Nobody reads it."
+            }
+          ],
+          "options": [
+            "Let's add a narrative: the story of one customer whose business grew thanks to us, with real numbers.",
+            "Let's add more tables.",
+            "Let's not publish it."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "Une histoire vraie, appuyée par des chiffres, rend un rapport lisible et mémorable."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,322 @@
+{
+  "level": "A2",
+  "title_en": "Family law & protection",
+  "title_fr": "Droit de la famille et protection",
+  "lessons": [
+    {
+      "title_en": "Marriage & property",
+      "terms": [
+        {
+          "term": "bride price",
+          "pos": "noun",
+          "translation_fr": "dot",
+          "definition_en": "Money or goods given by the groom's family to the bride's family.",
+          "explanation_fr": "Plus rare, mais utile. La « bride price » (dot) est une coutume ; son montant est parfois limité par la loi.",
+          "example_en": "The bride price was paid before the ceremony.",
+          "example_fr": "La dot a été versée avant la cérémonie."
+        },
+        {
+          "term": "civil marriage",
+          "pos": "noun",
+          "translation_fr": "mariage civil",
+          "definition_en": "A marriage performed by a public official at the town hall.",
+          "explanation_fr": "Très courant. Le « civil marriage » est le seul à produire tous les effets juridiques dans de nombreux pays.",
+          "example_en": "Only a civil marriage gives full legal rights.",
+          "example_fr": "Seul le mariage civil donne tous les droits légaux."
+        },
+        {
+          "term": "customary marriage",
+          "pos": "noun",
+          "translation_fr": "mariage coutumier",
+          "definition_en": "A marriage celebrated according to local tradition.",
+          "explanation_fr": "Plus rare, mais utile. Le « customary marriage » doit souvent être enregistré à l'état civil pour être reconnu.",
+          "example_en": "Their customary marriage was registered later.",
+          "example_fr": "Leur mariage coutumier a été enregistré plus tard."
+        },
+        {
+          "term": "polygamy",
+          "pos": "noun",
+          "translation_fr": "polygamie",
+          "definition_en": "Being married to more than one person at the same time.",
+          "explanation_fr": "Plus rare, mais utile. La « polygamy » est autorisée sous conditions dans certains pays, interdite dans d'autres.",
+          "example_en": "The couple chose monogamy, not polygamy.",
+          "example_fr": "Le couple a choisi la monogamie, pas la polygamie."
+        },
+        {
+          "term": "matrimonial regime",
+          "pos": "noun",
+          "translation_fr": "régime matrimonial",
+          "definition_en": "The rules that decide who owns what in a marriage.",
+          "explanation_fr": "Plus rare, mais utile. Le « matrimonial regime » se choisit au moment du mariage.",
+          "example_en": "They chose their matrimonial regime at the town hall.",
+          "example_fr": "Ils ont choisi leur régime matrimonial à la mairie."
+        },
+        {
+          "term": "community property",
+          "pos": "noun",
+          "translation_fr": "communauté de biens",
+          "definition_en": "Property owned jointly by a married couple.",
+          "explanation_fr": "Très courant. La « community property » : les biens acquis pendant le mariage appartiennent aux deux.",
+          "example_en": "The house is community property.",
+          "example_fr": "La maison est un bien commun."
+        },
+        {
+          "term": "separate property",
+          "pos": "noun",
+          "translation_fr": "séparation de biens (bien propre)",
+          "definition_en": "Property that belongs to only one spouse.",
+          "explanation_fr": "Plus rare, mais utile. La « separate property » : chacun garde ses biens et ses dettes.",
+          "example_en": "Her shop remains her separate property.",
+          "example_fr": "Sa boutique reste son bien propre."
+        },
+        {
+          "term": "prenuptial agreement",
+          "pos": "noun",
+          "translation_fr": "contrat de mariage",
+          "definition_en": "A contract signed before marriage about property.",
+          "explanation_fr": "Très courant. Le « prenuptial agreement » organise le patrimoine avant le mariage, devant notaire.",
+          "example_en": "They signed a prenuptial agreement.",
+          "example_fr": "Ils ont signé un contrat de mariage."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Register your marriage at the town hall",
+          "fr": "Enregistre ton mariage à la mairie"
+        },
+        {
+          "en": "The house belongs to both of us",
+          "fr": "La maison nous appartient à tous les deux"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Before the wedding",
+          "lines": [
+            {
+              "speaker": "Fiancée",
+              "text": "We had a traditional ceremony. Isn't that enough?"
+            }
+          ],
+          "options": [
+            "It's beautiful, but a civil marriage gives you legal protection for property and inheritance. You can also choose your matrimonial regime.",
+            "Traditions have no value.",
+            "Marriage doesn't need any law."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "Le mariage civil complète la cérémonie traditionnelle et protège juridiquement les époux."
+        }
+      ]
+    },
+    {
+      "title_en": "Children",
+      "terms": [
+        {
+          "term": "adoption",
+          "pos": "noun",
+          "translation_fr": "adoption",
+          "definition_en": "The legal process of taking another person's child as your own.",
+          "explanation_fr": "Très courant. L'« adoption » plénière crée un lien de filiation complet.",
+          "example_en": "The adoption was approved by the court.",
+          "example_fr": "L'adoption a été approuvée par le tribunal."
+        },
+        {
+          "term": "guardian",
+          "pos": "noun",
+          "translation_fr": "tuteur (tutrice)",
+          "definition_en": "A person legally responsible for a child who is not their own.",
+          "explanation_fr": "Très courant. Le « guardian » remplace les parents décédés ou absents.",
+          "example_en": "Her uncle became her legal guardian.",
+          "example_fr": "Son oncle est devenu son tuteur légal."
+        },
+        {
+          "term": "minor",
+          "pos": "noun",
+          "translation_fr": "mineur",
+          "definition_en": "A person under the legal age of adulthood.",
+          "explanation_fr": "Très courant. Le « minor » ne peut pas signer seul certains contrats.",
+          "example_en": "A minor needs parental consent to travel alone.",
+          "example_fr": "Un mineur a besoin de l'autorisation parentale pour voyager seul."
+        },
+        {
+          "term": "legal age",
+          "pos": "noun",
+          "translation_fr": "majorité (âge légal)",
+          "definition_en": "The age at which a person becomes an adult in law.",
+          "explanation_fr": "Très courant. La « legal age » est de 18 ans dans la plupart des pays.",
+          "example_en": "You reach legal age at 18.",
+          "example_fr": "On atteint la majorité à 18 ans."
+        },
+        {
+          "term": "paternity",
+          "pos": "noun",
+          "translation_fr": "paternité",
+          "definition_en": "The legal status of being a child's father.",
+          "explanation_fr": "Plus rare, mais utile. La « paternity » peut être reconnue volontairement ou établie par un test ADN.",
+          "example_en": "He recognised paternity at the town hall.",
+          "example_fr": "Il a reconnu sa paternité à la mairie."
+        },
+        {
+          "term": "birth registration",
+          "pos": "noun",
+          "translation_fr": "déclaration de naissance",
+          "definition_en": "Recording a child's birth with the civil registry.",
+          "explanation_fr": "Très courant. La « birth registration » donne une existence légale à l'enfant (école, examens, papiers).",
+          "example_en": "Birth registration is free in the first weeks.",
+          "example_fr": "La déclaration de naissance est gratuite les premières semaines."
+        },
+        {
+          "term": "parental authority",
+          "pos": "noun",
+          "translation_fr": "autorité parentale",
+          "definition_en": "The legal rights and duties of parents towards their child.",
+          "explanation_fr": "Plus rare, mais utile. La « parental authority » est exercée en principe par les deux parents.",
+          "example_en": "Both parents share parental authority.",
+          "example_fr": "Les deux parents partagent l'autorité parentale."
+        },
+        {
+          "term": "alimony",
+          "pos": "noun",
+          "translation_fr": "pension alimentaire (entre ex-époux)",
+          "definition_en": "Money paid to a former spouse after divorce.",
+          "explanation_fr": "Plus rare, mais utile. L'« alimony » aide l'ex-époux dans le besoin ; elle diffère de la pension pour les enfants.",
+          "example_en": "The judge ordered him to pay alimony.",
+          "example_fr": "Le juge lui a ordonné de verser une pension alimentaire."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Every child has the right to a name",
+          "fr": "Chaque enfant a droit à un nom"
+        },
+        {
+          "en": "Declare the birth quickly",
+          "fr": "Déclare la naissance rapidement"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "New baby",
+          "lines": [
+            {
+              "speaker": "Father",
+              "text": "We'll declare the baby's birth later, there's no rush."
+            }
+          ],
+          "options": [
+            "Birth registration is free early, and without it the child may have problems at school and with exams later.",
+            "Never declare it.",
+            "Only boys need papers."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "La déclaration de naissance rapide garantit l'identité juridique de l'enfant."
+        }
+      ]
+    },
+    {
+      "title_en": "Protection",
+      "terms": [
+        {
+          "term": "domestic violence",
+          "pos": "noun",
+          "translation_fr": "violence conjugale (violences domestiques)",
+          "definition_en": "Violence within a family or between partners.",
+          "explanation_fr": "Très courant. La « domestic violence » est un délit ; elle n'est jamais une « affaire privée ».",
+          "example_en": "Domestic violence must be reported.",
+          "example_fr": "Les violences conjugales doivent être signalées."
+        },
+        {
+          "term": "protection order",
+          "pos": "noun",
+          "translation_fr": "ordonnance de protection",
+          "definition_en": "A court order that keeps an abuser away from a victim.",
+          "explanation_fr": "Plus rare, mais utile. La « protection order » interdit à l'agresseur d'approcher ou de contacter la victime.",
+          "example_en": "The judge issued a protection order.",
+          "example_fr": "Le juge a rendu une ordonnance de protection."
+        },
+        {
+          "term": "social worker",
+          "pos": "noun",
+          "translation_fr": "travailleur social (assistant social)",
+          "definition_en": "A professional who helps people and families in difficulty.",
+          "explanation_fr": "Très courant. Le « social worker » accompagne victimes et familles vers les aides existantes.",
+          "example_en": "A social worker visited the family.",
+          "example_fr": "Un travailleur social a rendu visite à la famille."
+        },
+        {
+          "term": "child abuse",
+          "pos": "noun",
+          "translation_fr": "maltraitance d'enfants",
+          "definition_en": "Physical, emotional or sexual harm done to a child.",
+          "explanation_fr": "Très courant. La « child abuse » doit être signalée ; le signalement est parfois une obligation légale.",
+          "example_en": "Teachers must report child abuse.",
+          "example_fr": "Les enseignants doivent signaler la maltraitance d'enfants."
+        },
+        {
+          "term": "forced marriage",
+          "pos": "noun",
+          "translation_fr": "mariage forcé",
+          "definition_en": "A marriage without the free consent of one or both people.",
+          "explanation_fr": "Très courant. Le « forced marriage » est interdit par la loi et par les conventions internationales.",
+          "example_en": "The NGO helps girls escape forced marriage.",
+          "example_fr": "L'ONG aide des filles à échapper au mariage forcé."
+        },
+        {
+          "term": "shelter",
+          "pos": "noun",
+          "translation_fr": "centre d'hébergement (refuge)",
+          "definition_en": "A safe place for people who need protection.",
+          "explanation_fr": "Très courant. Le « shelter » accueille victimes de violences, souvent avec leurs enfants.",
+          "example_en": "She found a place in a women's shelter.",
+          "example_fr": "Elle a trouvé une place dans un refuge pour femmes."
+        },
+        {
+          "term": "helpline",
+          "pos": "noun",
+          "translation_fr": "numéro d'écoute (ligne d'assistance)",
+          "definition_en": "A free phone number for advice and help.",
+          "explanation_fr": "Très courant. La « helpline » est souvent gratuite et confidentielle.",
+          "example_en": "Call the helpline for free advice.",
+          "example_fr": "Appelle le numéro d'écoute pour un conseil gratuit."
+        },
+        {
+          "term": "abandonment",
+          "pos": "noun",
+          "translation_fr": "abandon (de famille)",
+          "definition_en": "Leaving a spouse or child without support.",
+          "explanation_fr": "Plus rare, mais utile. L'« abandonment » de famille (ne plus subvenir aux besoins) est sanctionné.",
+          "example_en": "He was accused of abandonment of his children.",
+          "example_fr": "Il a été accusé d'abandon de ses enfants."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "You are not alone",
+          "fr": "Tu n'es pas seule"
+        },
+        {
+          "en": "Help is free and confidential",
+          "fr": "L'aide est gratuite et confidentielle"
+        }
+      ],
+      "dialogues": [
+        {
+          "context": "Worried neighbour",
+          "lines": [
+            {
+              "speaker": "Neighbour",
+              "text": "I often hear shouting and crying next door. It's their family business."
+            }
+          ],
+          "options": [
+            "Domestic violence is not private business. You can call the helpline or the police. They will handle it confidentially.",
+            "Turn up the music.",
+            "Go and fight the husband."
+          ],
+          "answerIndex": 0,
+          "explanation_fr": "Signaler par les canaux prévus aide la victime sans se mettre en danger."
+        }
+      ]
+    }
+  ]
+}
