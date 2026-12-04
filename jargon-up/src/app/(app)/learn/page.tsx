@@ -4,6 +4,7 @@ import { redirect } from "next/navigation";
 import { LearnPath } from "@/components/learn/LearnPath";
 import { ReviewCard } from "@/components/learn/ReviewCard";
 import { WordOfDayCard } from "@/components/learn/WordOfDayCard";
+import { ChristmasBanner } from "@/components/game/ChristmasTree";
 import { Mascot } from "@/components/game/Mascot";
 import { requireProfile } from "@/lib/auth/session";
 import { loadPath } from "@/lib/learn/load";
@@ -12,6 +13,7 @@ import { fr } from "@/lib/i18n/fr";
 export default function LearnPage() {
   return (
     <main className="mx-auto flex w-full app-width flex-1 flex-col gap-6 px-4 py-6">
+      <ChristmasBanner />
       {/* Tablette : mot du jour et révision côte à côte (la carte de révision peut être absente). */}
       <div className="flex flex-col gap-6 md:flex-row md:items-stretch md:*:flex-1">
         <Suspense fallback={<div className="h-24 w-full skeleton" />}>

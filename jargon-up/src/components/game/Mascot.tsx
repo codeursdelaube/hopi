@@ -4,6 +4,7 @@ import { useState } from "react";
 import * as m from "motion/react-m";
 import { useReducedMotion, type Transition } from "motion/react";
 import { fr } from "@/lib/i18n/fr";
+import { useChristmas } from "@/lib/useChristmas";
 
 export type MascotMood = "neutral" | "happy" | "sad" | "proud";
 
@@ -26,6 +27,8 @@ const SCARF = "#ff9f1c";
 const SCARF_DARK = "#e07f00";
 const GOLD = "#ffc93c";
 const TEAR = "#7cc7ff";
+const HAT = "#e23b3b";
+const HAT_DARK = "#b82727";
 
 const outline = { stroke: INK, strokeWidth: 3, strokeLinejoin: "round" as const };
 
@@ -45,6 +48,7 @@ const spring: Transition = { type: "spring", stiffness: 260, damping: 14 };
 
 export function Mascot({ mood = "neutral", size = 160, className, label }: MascotProps) {
   const reduce = useReducedMotion();
+  const christmas = useChristmas();
   const [leftEar, rightEar] = EARS[mood];
   const excited = mood === "happy" || mood === "proud";
   const eyesOpen = mood !== "proud";
@@ -64,6 +68,7 @@ export function Mascot({ mood = "neutral", size = 160, className, label }: Masco
       role="img"
       aria-label={label ?? fr.mascot.moods[mood]}
       data-mood={mood}
+      data-christmas={christmas || undefined}
       className={className}
     >
       {/* Ombre au sol */}
@@ -126,6 +131,8 @@ export function Mascot({ mood = "neutral", size = 160, className, label }: Masco
         <ellipse cx="100" cy="143" rx="27" ry="19" fill={BELLY} />
         <circle cx="58" cy="138" r="10" fill={PINK} opacity="0.55" />
         <circle cx="142" cy="138" r="10" fill={PINK} opacity="0.55" />
+
+        {christmas && <SantaHat reduce={reduce} />}
 
         {/* Écharpe orange (couleur de la marque) */}
         <path d="M56 166 Q100 188 144 166 L146 177 Q100 200 54 177 Z" fill={SCARF} {...outline} />
@@ -202,6 +209,35 @@ export function Mascot({ mood = "neutral", size = 160, className, label }: Masco
         )}
       </m.g>
     </m.svg>
+  );
+}
+
+/** Bonnet de Noël posé entre les oreilles ; le pompon se balance au rythme des sauts. */
+function SantaHat({ reduce }: { reduce: boolean | null }) {
+  return (
+    <g data-testid="santa-hat">
+      <path
+        d="M72 76 C76 40 100 16 134 20 C154 23 168 38 170 58 L160 62 C156 48 148 40 138 42 C134 52 132 64 130 76 Z"
+        fill={HAT}
+        {...outline}
+      />
+      <path d="M104 72 C108 54 118 38 134 30" fill="none" stroke={HAT_DARK} strokeWidth="4" />
+      <path
+        d="M62 80 Q100 56 138 80 Q142 92 132 92 Q100 72 68 92 Q58 92 62 80 Z"
+        fill={BELLY}
+        {...outline}
+      />
+      <m.circle
+        cx="166"
+        cy="64"
+        r="11"
+        fill={BELLY}
+        {...outline}
+        style={{ originX: "160px", originY: "56px" }}
+        animate={reduce ? undefined : { rotate: [0, 12, 0, -6, 0] }}
+        transition={{ duration: 2.2, repeat: Infinity, ease: "easeInOut" }}
+      />
+    </g>
   );
 }
 

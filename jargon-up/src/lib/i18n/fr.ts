@@ -9,6 +9,11 @@ export const fr = {
     description:
       "Apprends le vocabulaire anglais de ta filière (informatique, droit, gestion…) en quelques minutes par jour : XP, séries, niveaux et un lapin pour t'encourager.",
   },
+  christmas: {
+    title: "Joyeuses fêtes !",
+    text: "Hopi a sorti son bonnet. Garde ta série pendant les fêtes : 5 minutes par jour suffisent.",
+    treeLabel: "Sapin de Noël décoré",
+  },
   mascot: {
     name: "Hopi",
     moods: {
