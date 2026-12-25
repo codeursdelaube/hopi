@@ -127,7 +127,37 @@ describe("startCheckout", () => {
     expect(createPayment).not.toHaveBeenCalled();
   });
 
-  it("paiement en attente en fait réglé : Premium activé, pas de second débit", async () => {
+  it("paiement en attente d'un autre mode (sandbox → live) : clôturé et remplacé", async () => {
+    const prevKey = process.env.GENIUSPAY_API_KEY;
+    process.env.GENIUSPAY_API_KEY = "pk_live_123456";
+    try {
+      pending = {
+        data: {
+          id: "pay-sandbox",
+          reference: "SANDBOX_1",
+          amount: PREMIUM_PRICE,
+          status: "pending",
+          checkout_url: "https://geniuspay.ci/checkout/SANDBOX_1",
+          environment: "sandbox",
+          created_at: recent(),
+        },
+      };
+      await expect(startCheckout()).rejects.toThrow("REDIRECT:https://geniuspay.ci/checkout/MTX-NEW");
+      expect(syncPayment).not.toHaveBeenCalled();
+      expect(updates[0]).toEqual({
+        values: { status: "failed" },
+        filters: [
+          ["id", "pay-sandbox"],
+          ["status", "pending"],
+        ],
+      });
+    } finally {
+      if (prevKey === undefined) delete process.env.GENIUSPAY_API_KEY;
+      else process.env.GENIUSPAY_API_KEY = prevKey;
+    }
+  });
+
+  it("paiement en attente déjà réglé : Premium activé, pas de second débit", async () => {
     pending = {
       data: {
         id: "pay-1",

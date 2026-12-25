@@ -4,7 +4,7 @@ import { headers } from "next/headers";
 import { redirect, unstable_rethrow } from "next/navigation";
 import { requireProfile } from "@/lib/auth/session";
 import { createPayment, isGeniusPayConfigured } from "@/lib/payments/geniuspay";
-import { PREMIUM_PRICE, reusablePending } from "@/lib/payments/premium";
+import { paymentMode, PREMIUM_PRICE, reusablePending } from "@/lib/payments/premium";
 import { syncPayment } from "@/lib/payments/sync";
 import { SITE_URL } from "@/lib/site";
 import { createAdminClient } from "@/lib/supabase/admin";
@@ -49,21 +49,24 @@ export async function startCheckout(): Promise<CheckoutResult> {
 
     const { data: pending, error: pendingError } = await admin
       .from("payments")
-      .select("id, reference, amount, status, checkout_url, created_at")
+      .select("id, reference, amount, status, checkout_url, environment, created_at")
       .eq("user_id", profile.id)
       .eq("status", "pending")
       .maybeSingle();
     if (pendingError) throw new Error(pendingError.message);
 
     if (pending) {
-      const decision = reusablePending(pending, new Date());
+      const currentMode = paymentMode(process.env.GENIUSPAY_API_KEY);
+      const wrongEnv = Boolean(pending.environment) && pending.environment !== currentMode;
+      const decision = wrongEnv ? "expire" : reusablePending(pending, new Date());
       if (decision === "wait") return { ok: false, reason: "in_progress" };
       if (decision === "check") {
         const outcome = await syncPayment(pending);
         if (outcome === "completed") return redirect(`/upgrade/retour?paiement=${pending.id}`);
         if (outcome === "pending" && pending.checkout_url) return redirect(pending.checkout_url);
       }
-      // Paiement échoué (déjà marqué par syncPayment) ou expiré : on le clôt et on recommence.
+      // Paiement échoué (déjà marqué par syncPayment), expiré ou d'un autre mode (ex. sandbox) :
+      // on le clôt et on en crée un nouveau dans le mode actuel.
       await admin
         .from("payments")
         .update({ status: "failed" })
