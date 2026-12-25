@@ -1,3 +1,4 @@
+import { timingSafeEqual } from "node:crypto";
 import { NextResponse, type NextRequest } from "next/server";
 import {
   buildInactivityMessage,
@@ -19,9 +20,15 @@ import { getWordOfDay, wordDay } from "@/lib/words/daily";
  * c'est l'heure LOCALE reçoivent un rappel, et jamais deux fois dans la même heure.
  * Requiert `Authorization: Bearer <CRON_SECRET>` : toute autre requête est refusée.
  */
+function isAuthorizedCron(header: string | null, secret: string | undefined): boolean {
+  if (!secret || !header) return false;
+  const expected = Buffer.from(`Bearer ${secret}`, "utf8");
+  const given = Buffer.from(header, "utf8");
+  return expected.length === given.length && timingSafeEqual(expected, given);
+}
+
 export async function GET(request: NextRequest) {
-  const secret = process.env.CRON_SECRET;
-  if (!secret || request.headers.get("authorization") !== `Bearer ${secret}`) {
+  if (!isAuthorizedCron(request.headers.get("authorization"), process.env.CRON_SECRET)) {
     return NextResponse.json({ error: "Non autorisé" }, { status: 401 });
   }
 

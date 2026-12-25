@@ -20,10 +20,22 @@ const MAX_CHECKOUTS_PER_HOUR = 5;
 /** Code Postgres d'une violation d'unicité (ici : un paiement est déjà en attente). */
 const UNIQUE_VIOLATION = "23505";
 
-/** Origine du site pour les URL de retour : celle de la requête (local, aperçu), sinon SITE_URL. */
+/**
+ * Origine du site pour les URL de retour. En production, on n'accepte jamais un en-tête
+ * Host arbitraire : on utilise SITE_URL (ou le domaine officiel / aperçu Vercel).
+ */
 async function siteOrigin(): Promise<string> {
+  if (process.env.NODE_ENV === "production") {
+    const h = await headers();
+    const host = (h.get("x-forwarded-host") ?? h.get("host") ?? "").split(",")[0].trim();
+    const siteHost = new URL(SITE_URL).host;
+    if (host === siteHost || /^[a-z0-9-]+\.vercel\.app$/i.test(host)) {
+      return `https://${host}`;
+    }
+    return SITE_URL;
+  }
   const h = await headers();
-  const host = h.get("x-forwarded-host") ?? h.get("host");
+  const host = (h.get("x-forwarded-host") ?? h.get("host") ?? "").split(",")[0].trim();
   if (!host) return SITE_URL;
   const proto = h.get("x-forwarded-proto") ?? (host.startsWith("localhost") ? "http" : "https");
   return `${proto}://${host}`;

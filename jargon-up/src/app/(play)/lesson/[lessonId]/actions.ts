@@ -14,7 +14,7 @@ import { createClient } from "@/lib/supabase/server";
 
 const inputSchema = z.object({
   answers: z.array(z.object({ exerciseId: z.uuid(), answer: answerSchema })).max(60),
-  offsetMinutes: z.number().int(),
+  offsetMinutes: z.number().int().min(-840).max(720),
 });
 
 /**

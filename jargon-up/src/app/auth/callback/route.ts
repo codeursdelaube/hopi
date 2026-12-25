@@ -9,11 +9,16 @@ import { LOGIN_PATH, NEXT_COOKIE, afterLoginPath, safeNextPath } from "@/lib/aut
 export async function GET(request: NextRequest) {
   const { searchParams, origin } = request.nextUrl;
   const code = searchParams.get("code");
-  const next = safeNextPath(
-    request.cookies.get(NEXT_COOKIE)?.value
-      ? decodeURIComponent(request.cookies.get(NEXT_COOKIE)!.value)
-      : null,
-  );
+  const rawNext = request.cookies.get(NEXT_COOKIE)?.value;
+  let decodedNext: string | null = null;
+  if (rawNext) {
+    try {
+      decodedNext = decodeURIComponent(rawNext);
+    } catch {
+      decodedNext = null;
+    }
+  }
+  const next = safeNextPath(decodedNext);
 
   const redirectTo = (path: string) => {
     const response = NextResponse.redirect(new URL(path, origin));

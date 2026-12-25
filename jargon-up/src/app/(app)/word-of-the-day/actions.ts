@@ -12,7 +12,7 @@ export type ClaimResult = { ok: true; summary: GameSummary } | { ok: false };
 
 /** Valide le mot du jour : +3 XP, une seule fois par jour. */
 export async function claimWordOfDay(offsetMinutes: number): Promise<ClaimResult> {
-  const offset = z.number().int().safeParse(offsetMinutes);
+  const offset = z.number().int().min(-840).max(720).safeParse(offsetMinutes);
   if (!offset.success) return { ok: false };
 
   try {

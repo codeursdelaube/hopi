@@ -8,8 +8,19 @@ import { createAdminClient } from "@/lib/supabase/admin";
 import { createClient } from "@/lib/supabase/server";
 import { fr } from "@/lib/i18n/fr";
 
+const httpsUrlSchema = z
+  .url()
+  .max(1000)
+  .refine((value) => {
+    try {
+      return new URL(value).protocol === "https:";
+    } catch {
+      return false;
+    }
+  }, "HTTPS requis");
+
 const subscriptionSchema = z.object({
-  endpoint: z.url().max(1000),
+  endpoint: httpsUrlSchema,
   keys: z.object({ p256dh: z.string().min(1).max(200), auth: z.string().min(1).max(100) }),
   /** Décalage horaire du téléphone (rappels à l'heure locale). */
   offsetMinutes: z.number().int().min(-840).max(720).optional(),

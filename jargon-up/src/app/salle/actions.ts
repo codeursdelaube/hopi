@@ -213,7 +213,7 @@ const submitSchema = z.object({
   placements: z
     .array(z.object({ termId: z.string().min(1).max(64), conceptId: z.string().min(1).max(64) }))
     .max(40),
-  offsetMinutes: z.number().int(),
+  offsetMinutes: z.number().int().min(-840).max(720),
 });
 
 export type SubmitRoomResult =

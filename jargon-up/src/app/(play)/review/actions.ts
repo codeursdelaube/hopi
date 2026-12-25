@@ -14,7 +14,7 @@ const inputSchema = z.object({
     .array(z.object({ exerciseId: z.uuid(), answer: answerSchema }))
     .min(1)
     .max(REVIEW_SESSION_SIZE),
-  offsetMinutes: z.number().int(),
+  offsetMinutes: z.number().int().min(-840).max(720),
 });
 
 /** Fin de révision : correction côté serveur, SM-2, +1 XP par terme juste (plafonné). */
