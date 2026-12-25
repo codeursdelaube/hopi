@@ -214,10 +214,36 @@ export type Database = {
         },
         "user_id" | "amount"
       >;
+      promo_codes: Table<
+        {
+          id: string;
+          code: string;
+          max_uses: number;
+          used_count: number;
+          expires_at: string;
+          is_active: boolean;
+          created_by: string | null;
+          created_at: string;
+        },
+        "code" | "max_uses" | "expires_at"
+      >;
+      promo_redemptions: Table<
+        {
+          id: string;
+          promo_code_id: string;
+          user_id: string;
+          redeemed_at: string;
+        },
+        "promo_code_id" | "user_id"
+      >;
     };
     Views: Record<never, never>;
     Functions: {
       complete_payment: { Args: { p_reference: string }; Returns: boolean };
+      redeem_promo_code: {
+        Args: { p_code: string; p_user_id: string };
+        Returns: string;
+      };
       crown_weekly_champion: { Args: { p_now?: string }; Returns: undefined };
       launch_challenge_room: {
         Args: { p_room_id: string; p_host_id: string; p_countdown_seconds: number };

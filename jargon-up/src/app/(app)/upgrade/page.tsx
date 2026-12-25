@@ -4,6 +4,7 @@ import Link from "next/link";
 import { Lock, Sparkles } from "lucide-react";
 import { Mascot } from "@/components/game/Mascot";
 import { BuyPremiumButton } from "@/components/premium/BuyPremiumButton";
+import { PromoCodeForm } from "@/components/premium/PromoCodeForm";
 import { requireProfile } from "@/lib/auth/session";
 import { fr } from "@/lib/i18n/fr";
 import { isGeniusPayConfigured } from "@/lib/payments/geniuspay";
@@ -53,21 +54,24 @@ async function Offer() {
           <span>{t.active}</span>
         </div>
       ) : (
-        <section className="flex w-full flex-col items-center gap-3 rounded-box border-2 border-warning bg-warning/10 p-4">
-          <p>
-            <span className="font-display text-3xl font-bold">{t.price(PREMIUM_PRICE)}</span>
-            <br />
-            <span className="text-sm text-base-content/70">{t.once}</span>
-          </p>
-          {isGeniusPayConfigured() ? (
-            <BuyPremiumButton />
-          ) : (
-            <p className="text-sm text-base-content/70">{t.unavailable}</p>
-          )}
-          <p className="flex items-center gap-2 text-xs text-base-content/60">
-            <Lock className="size-4 shrink-0" aria-hidden /> {t.secure}
-          </p>
-        </section>
+        <>
+          <section className="flex w-full flex-col items-center gap-3 rounded-box border-2 border-warning bg-warning/10 p-4">
+            <p>
+              <span className="font-display text-3xl font-bold">{t.price(PREMIUM_PRICE)}</span>
+              <br />
+              <span className="text-sm text-base-content/70">{t.once}</span>
+            </p>
+            {isGeniusPayConfigured() ? (
+              <BuyPremiumButton />
+            ) : (
+              <p className="text-sm text-base-content/70">{t.unavailable}</p>
+            )}
+            <p className="flex items-center gap-2 text-xs text-base-content/60">
+              <Lock className="size-4 shrink-0" aria-hidden /> {t.secure}
+            </p>
+          </section>
+          <PromoCodeForm />
+        </>
       )}
 
       <Link href={premium ? "/learn" : "/settings"} className="btn btn-ghost">

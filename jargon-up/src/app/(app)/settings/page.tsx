@@ -4,8 +4,11 @@ import Link from "next/link";
 import { InstallButton } from "@/components/pwa/InstallButton";
 import { DeleteAccount } from "@/components/settings/DeleteAccount";
 import { NotificationSettings } from "@/components/settings/NotificationSettings";
+import { PromoCodeAdmin } from "@/components/settings/PromoCodeAdmin";
 import { SettingsForm } from "@/components/settings/SettingsForm";
+import { getPromoAdminUser } from "@/lib/auth/promo-admin";
 import { requireProfile } from "@/lib/auth/session";
+import { createAdminClient } from "@/lib/supabase/admin";
 import { createClient } from "@/lib/supabase/server";
 import { DAILY_GOALS, type DailyGoal } from "@/lib/learn/options";
 import { fr } from "@/lib/i18n/fr";
@@ -38,6 +41,10 @@ export default function SettingsPage() {
       </section>
 
       <InstallButton />
+
+      <Suspense fallback={null}>
+        <PromoAdminLoader />
+      </Suspense>
 
       <section className="flex flex-col gap-2 rounded-box border-2 border-warning bg-warning/10 p-4">
         <h2 className="font-display text-xl font-bold">
@@ -87,6 +94,24 @@ async function SettingsLoader() {
       }}
     />
   );
+}
+
+async function PromoAdminLoader() {
+  const adminUser = await getPromoAdminUser();
+  if (!adminUser) return null;
+
+  const { data, error } = await createAdminClient()
+    .from("promo_codes")
+    .select("id, code, max_uses, used_count, expires_at, is_active, created_at")
+    .order("created_at", { ascending: false })
+    .limit(50);
+
+  if (error) {
+    console.error("Lecture codes promo :", error);
+    return null;
+  }
+
+  return <PromoCodeAdmin initialCodes={data ?? []} />;
 }
 
 async function NotificationsLoader() {
